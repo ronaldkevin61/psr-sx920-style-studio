@@ -1,0 +1,4237 @@
+{
+  "kbd_harmony_and_arpeggio": [
+    {
+      "category": "Harmony",
+      "name": "Standard Duet 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Standard Duet 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Standard Trio",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Full Chord",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Rock Duet",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Country Duet 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Country Duet 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Country Trio",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Block",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Close 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Close 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Close 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Close 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Open 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Open 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "4-Way Open 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "1+5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Octave",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Strum",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Harmony",
+      "name": "Multi Assign",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Echo",
+      "name": "Echo",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Echo",
+      "name": "Tremolo",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Echo",
+      "name": "Trill",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up Octave 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up Octave 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up Octave 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up Octave 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Down Octave 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Down Octave 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Down Octave 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Down Octave 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down A Octave 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down A Octave 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down A Octave 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down A Octave 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down B Octave 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down B Octave 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down B Octave 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down B Octave 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "2 Octave Up",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "4 Octave Up",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Down 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Random 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Random 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Random 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Up&Down",
+      "name": "Up&Random 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Classic Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Classic Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Classic Arpeggio 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Classic Arpeggio 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Classic Arpeggio 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Synth Riff Arp 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Synth Riff Arp 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Synth Riff Arp 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Synth Riff Arp 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Synth Riff Arp 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Melodic Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Melodic Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Melodic Arpeggio 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Melodic Arpeggio 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 1",
+      "name": "Melodic Arpeggio 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 11",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 12",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Synth Sequence 13",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Octave Sequence 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Octave Sequence 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Octave Sequence 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Octave Sequence 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Octave Sequence 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Mute Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Mute Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Mute Arpeggio 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Sequence S&H 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Sequence S&H 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Poly Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Poly Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Syncopation 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "Syncopation 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "X-Sweep 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "X-Sweep 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Synth Seq 2",
+      "name": "X-Sweep 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 11",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 12",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Arpeggio 13",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Random 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chord Random 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 1",
+      "name": "Chillout 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 11",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 12",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 13",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 14",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Chord Seq 2",
+      "name": "Synth Chord 15",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 11",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 12",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 13",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 14",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 15",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 16",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Trance 17",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Dream Dance 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Dream Dance 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Trance",
+      "name": "Techno",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 11",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 12",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 13",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 14",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 15",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 16",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Electro 17",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Acid 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Acid 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Electro",
+      "name": "Acid 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Filter Control 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Filter&Gate",
+      "name": "Gate Control 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin Swing 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin Swing 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Guitar",
+      "name": "Finger Pickin Swing 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming Swing 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming Swing 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Strumming Swing 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Funk Guitar 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Funk Guitar 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Funk Guitar 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Funk Guitar 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / MegaGuitar",
+      "name": "Funk Guitar 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 8",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 9",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 10",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 11",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 12",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 13",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 14",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Arpeggio 15",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Club 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Piano Club 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Clavi 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Clavi 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / Keyboard",
+      "name": "Clavi 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 1",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 2",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 3",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 4",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 5",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 6",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    },
+    {
+      "category": "Arpeggio / EDM",
+      "name": "EDM Arpeggio 7",
+      "is_additional": false,
+      "source_sheet": "KBD Harmony&Arpeggio Type SX920"
+    }
+  ],
+  "vh_vocal_harmony_types": [
+    {
+      "category": "Vocal Harmony",
+      "name": "DuetHarmony",
+      "description": "Standard setting for lead vocal plus 1 harmony part with vibrato.  Useful for many music genres.",
+      "msb": 12,
+      "lsb": 49,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "StandardHarmony",
+      "description": "Standard setting for lead vocal plus 2 or 3 harmony parts with vibrato.  Useful for many music genres.",
+      "msb": 12,
+      "lsb": 50,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "EasyHarmony",
+      "description": "Standard setting for lead vocal plus 2 simple harmony parts with vibrato.  Useful for many music genres.",
+      "msb": 12,
+      "lsb": 51,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "LightHarmony",
+      "description": "A light sound with 2 or 3 harmony parts on the lead vocal pitch.",
+      "msb": 12,
+      "lsb": 52,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "StudioSingers",
+      "description": "Lead vocal with harmony with suitable EQ and less reverb, good for studio productions.",
+      "msb": 12,
+      "lsb": 57,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "QuartetHarmony",
+      "description": "Standard setting for lead vocal plus 3 harmony parts with vibrato.  Useful for many music genres.",
+      "msb": 12,
+      "lsb": 53,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "BigHarmony",
+      "description": "3 harmony parts overlap the lead vocals, makes a powerful harmony. Useful for many music genres.",
+      "msb": 12,
+      "lsb": 54,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "BigAcapella",
+      "description": "Characteristic acapella sound of lead vocal + ３ voice open harmony (2 voice harmony + bass part.）",
+      "msb": 12,
+      "lsb": 55,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "BigChoir",
+      "description": "A powerful sound with 2 or 3 harmony parts on the lead vocal pitch.",
+      "msb": 12,
+      "lsb": 56,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "VocoderSchlager",
+      "description": "Vocoder sound for harmony in Schlager music.",
+      "msb": 12,
+      "lsb": 58,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "StandardDuet",
+      "description": "Standard setting for lead vocal plus 1 harmony part. Useful for many music genres.",
+      "msb": 12,
+      "lsb": 0,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "StandardTrio",
+      "description": "Standard setting for lead vocal plus 2 harmony parts. Useful for many music genres.",
+      "msb": 12,
+      "lsb": 1,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "StandardQuartet",
+      "description": "Standard setting for lead vocal plus 3 harmony parts. Useful for many music genres.",
+      "msb": 12,
+      "lsb": 2,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "StudioVocals",
+      "description": "Good for studio productions with suitable EQ setting and less Reverb.",
+      "msb": 12,
+      "lsb": 33,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "JazzyQuartet",
+      "description": "Good for Bass, Tenor and Alto singers; for Jazz repertoire. You will hear additional 6th notes.",
+      "msb": 12,
+      "lsb": 3,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "SchlagerTrio",
+      "description": "Good for standard Schlager repertoire with simple harmony chords.",
+      "msb": 12,
+      "lsb": 4,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "SessionVocals",
+      "description": "Good for female singers with lead vocal plus 2 harmony parts above; for female Pop and R&B repertoire.",
+      "msb": 12,
+      "lsb": 5,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "VocalDoubler",
+      "description": "Use this preset to overdub your singing in real time. Turn the “Harmony” button on in the Vocal Harmony display, and it add harmony parts with Vocal Doubler effect.",
+      "msb": 12,
+      "lsb": 34,
+      "default_vh_on": "OFF",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "VocoderVH",
+      "description": "Standard vocoder setting; ideal for controlling harmony notes with “UPPER” part.",
+      "msb": 12,
+      "lsb": 6,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "VocoderMono",
+      "description": "Standard vocoder setting; ideal for controlling with “UPPER” part. You can play mono (single-note) melodies.",
+      "msb": 12,
+      "lsb": 7,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "Rock&Roll",
+      "description": "Good for Rock&Roll songs from the 50’s and 60’s with typical delay sound. Turn the “Harmony” button on in the Vocal Harmony display, and it add harmony parts with Blues chords.",
+      "msb": 12,
+      "lsb": 35,
+      "default_vh_on": "OFF",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "TempoCross",
+      "description": "Tempo Cross Delay on lead vocal. Turn the “Harmony” on the Vocal Harmony display on to add harmony parts; good for Pop songs or special show effects.",
+      "msb": 12,
+      "lsb": 36,
+      "default_vh_on": "OFF",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "HeavyVoice",
+      "description": "Good for Rock and Pop with overdriven vocal. Turn the “Harmony” button on in the Vocal Harmony display, and it add Harmony with 1 octave down.",
+      "msb": 12,
+      "lsb": 37,
+      "default_vh_on": "OFF",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "TelephoneChoir",
+      "description": "Typical Lo-fi vocal ensemble; use as old fashioned ensemble sound or exciting effect in Rock, Pop and Jazz.",
+      "msb": 12,
+      "lsb": 38,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "LikeThe80s",
+      "description": "Good for 80’s Pop with typical reverb image.",
+      "msb": 12,
+      "lsb": 39,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "Gramophone",
+      "description": "Typical 30’s vocal ensemble; use as old fashioned gramophone sound.",
+      "msb": 12,
+      "lsb": 40,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "PhaserVoice",
+      "description": "Good for modern Pop songs using phaser effect for lead vocal.",
+      "msb": 12,
+      "lsb": 41,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "DetuneVoice",
+      "description": "Lead vocal plus two additional detuned harmony parts for exciting detuned sound.",
+      "msb": 12,
+      "lsb": 8,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "PerfectFourth",
+      "description": "Quartet singing only perfect fourths; parallel movement of all parts.",
+      "msb": 12,
+      "lsb": 9,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "SingCMajorScale",
+      "description": "Sing C major scale and the harmony parts will create suitable chord notes based on the C major scale. You can edit the key root and type by “Harmony Assign” setting on the Vocal Harmony display.",
+      "msb": 12,
+      "lsb": 10,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "BalladChoir",
+      "description": "Good for Ballad backing vocals with long reverb time.",
+      "msb": 12,
+      "lsb": 11,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "ChurchChoir",
+      "description": "Good for standard church songs and Christmas songs with long reverb time; recommended for Bass, Tenor and Alto voice.",
+      "msb": 12,
+      "lsb": 12,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "GregorianChoir",
+      "description": "Good for rubato Gregorian-chant-type monophonic songs with large reverb; parallel movement of all parts.",
+      "msb": 12,
+      "lsb": 13,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "GospelChoir",
+      "description": "Good for Gospel songs with long reverb on harmony parts and dominant 7th feel.",
+      "msb": 12,
+      "lsb": 14,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "CosmicChoir",
+      "description": "Extreme phasing vocals; useful for exciting effects in Dance and Modern Music.",
+      "msb": 12,
+      "lsb": 42,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "AlpenGirls",
+      "description": "Good for male singer with 2 female harmony parts above lead vocal.",
+      "msb": 12,
+      "lsb": 15,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "CountryRock",
+      "description": "Typical Country Rock quartet; recommended range is tenor/alto.",
+      "msb": 12,
+      "lsb": 16,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "R&B Diva",
+      "description": "Good for female alto singer for R&B repertoire; also usable with Tenor lead vocal.",
+      "msb": 12,
+      "lsb": 17,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "ClosedPopChicks",
+      "description": "Good for female singers with two harmony parts below. Change volume of Harm.3 for an additional (3rd) part below.",
+      "msb": 12,
+      "lsb": 18,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "DelayPop",
+      "description": "Good for Pop and R&B songs using Tempo Delay. Turn the “Harmony” button on in the Vocal Harmony display, and it add 2nd Voice.",
+      "msb": 12,
+      "lsb": 43,
+      "default_vh_on": "OFF",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "Bob->Mary",
+      "description": "Male singer can sound like Female voice with long romantic reverb. Use “Balance” on the Vocal Harmony display to add a male duet partner.",
+      "msb": 12,
+      "lsb": 19,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "Mary->Bob",
+      "description": "Female singer can sound like Male voice with short reverb. Use “Balance” on the Vocal Harmony display to add a female duet partner.",
+      "msb": 12,
+      "lsb": 20,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "FlangingVocals",
+      "description": "Useful for modern Pop, Rock and Dance music.",
+      "msb": 12,
+      "lsb": 44,
+      "default_vh_on": "OFF",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "JazzySingers",
+      "description": "Good for Bass and Tenor Singers. Harmony parts add 3 female Jazz singers.",
+      "msb": 12,
+      "lsb": 21,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "QuartetOnStage",
+      "description": "Good for Rock and Pop Music. Harmony parts make up a quartet.",
+      "msb": 12,
+      "lsb": 22,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "DelayedHarmony",
+      "description": "Useful in several genres with a tempo-synced delay choir as background.",
+      "msb": 12,
+      "lsb": 45,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "KidsChoir",
+      "description": "Want to be a child again? Use this preset type and sing with your friends…",
+      "msb": 12,
+      "lsb": 23,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "ChorusChoir",
+      "description": "The chorus effect adds a rich and exciting characteristics to your voice and the harmony parts.",
+      "msb": 12,
+      "lsb": 46,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "MixedVocoder",
+      "description": "Tempo flanging Vocoder Type; good for Rock or Pop songs and Intros.",
+      "msb": 12,
+      "lsb": 47,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "RobotVoice",
+      "description": "Do you want to sound like a robot? This is the setting. Use Harm.3 for variation.",
+      "msb": 12,
+      "lsb": 48,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "ChordalXG",
+      "description": "CHORDAL type setting of previous Vocal Harmony system.",
+      "msb": 90,
+      "lsb": 0,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "DetuneXG",
+      "description": "DETUNE type setting of previous Vocal Harmony system.",
+      "msb": 91,
+      "lsb": 0,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "ChromaticXG",
+      "description": "CHROMATIC type setting of previous Vocal Harmony system.",
+      "msb": 92,
+      "lsb": 0,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "VocoderXG",
+      "description": "VOCODER type setting of previous Vocal Harmony system.",
+      "msb": 89,
+      "lsb": 0,
+      "default_vh_on": "ON",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Vocal Harmony",
+      "name": "Thru",
+      "description": "Bypass without any harmonies and effects.",
+      "msb": 64,
+      "lsb": 0,
+      "default_vh_on": "OFF",
+      "default_ve_on": "OFF",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "MonsterPad",
+      "description": "Big vocoder sound with added octave for playing single notes in the lower keyboard range.",
+      "msb": 13,
+      "lsb": 11,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "DigiStack",
+      "description": "Classic soft vocoder sound with added noise for better speech intelligibility.",
+      "msb": 13,
+      "lsb": 18,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "Reflecting",
+      "description": "Strong detuned effect makes atmospheric vocoder sound.",
+      "msb": 13,
+      "lsb": 23,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "MonsterFX",
+      "description": "Vocoder sound with phaser for vocal sound effects.",
+      "msb": 13,
+      "lsb": 28,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "PhatStack",
+      "description": "Strongly detuned vocoder sound with a mixture of natural and electronic vocal sound.",
+      "msb": 13,
+      "lsb": 29,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "UniVCO",
+      "description": "Spacious ensemble vocoder sound with added noise for better speech intelligibility.",
+      "msb": 13,
+      "lsb": 31,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "JP Saw",
+      "description": "Slightly detuned vocoder sound for vocal sound effects.",
+      "msb": 13,
+      "lsb": 34,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "PulseWave10",
+      "description": "Classic vocoder sound with a mixture of natural and electronic vocal sound.",
+      "msb": 13,
+      "lsb": 35,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "PulseWave25",
+      "description": "Classic vocoder sound with phaser.",
+      "msb": 13,
+      "lsb": 36,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "DigiWave",
+      "description": "Classic vocoder sound with upshifted formants for vocal sound effects.",
+      "msb": 13,
+      "lsb": 37,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "FatSaw",
+      "description": "Fat synth vocoder sound with fat saw tooth wave sound.",
+      "msb": 13,
+      "lsb": 1,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "SimpleSaw",
+      "description": "Simple synth vocoder sound with simple saw tooth wave sound.",
+      "msb": 13,
+      "lsb": 0,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "SyncSaw",
+      "description": "Sync sound image. You can feel the phaser sound as well.",
+      "msb": 13,
+      "lsb": 2,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "StrongDetune",
+      "description": "Strong detuned Sound.",
+      "msb": 13,
+      "lsb": 3,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "VP Pad",
+      "description": "Pad oriented synth vocoder sound.",
+      "msb": 13,
+      "lsb": 4,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "ChoirWithYou",
+      "description": "Choir oriented synth vocoder. You can hear your own voice as well.",
+      "msb": 13,
+      "lsb": 5,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "Organ",
+      "description": "Organ oriented synth vocoder sound.",
+      "msb": 13,
+      "lsb": 6,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "Sweeping",
+      "description": "Produces a sweeping sound image.",
+      "msb": 13,
+      "lsb": 7,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "Atmosphere",
+      "description": "Pad oriented synth vocoder sound with soft pad sound.",
+      "msb": 13,
+      "lsb": 8,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    },
+    {
+      "category": "Synth Vocoder",
+      "name": "AmbientFX",
+      "description": "Richly textured sound.",
+      "msb": 13,
+      "lsb": 9,
+      "default_vh_on": "ON",
+      "default_ve_on": "ON",
+      "source_sheet": "VH (Vocal Harmony Type) SX920"
+    }
+  ],
+  "vh_chordal_types": [
+    {
+      "name": "2Abv&1Blw.Simple",
+      "description": "Harmony based on 3-tone chord, 2 above and 1 below; suitable for backing chorus parts. Basically it generates harmonies within an octave.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.Simple",
+      "description": "Harmony based on 3-tone chord, 1 above and 2 below; suitable for backing chorus parts. Basically it generates harmonies within an octave.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.Open",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Basically it generates open harmonies of an octave or more.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.OpenPara",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Basically it generates open harmonies of an octave or more. It includes the effect of creating parallel motion of a half tone in certain conditions.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.OpenBlues",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Basically it generates open harmonies of an octave or more. Since it adds a major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues or for country rock in major keys. There are cases where it is not suitable during 7th chord in minor keys.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&1Blw+UnsD.Simple",
+      "description": "Harmony suitable for a trio based on 2-tone chord, 1 above and 1 below (+ Oct. below the input pitch); it is suitable for backing chorus parts.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Blw.Closed",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 below; it can produce a feeling of movement. Basically it generates harmonies within an octave. It is unsuitable for low input pitch, because the harmonies are low.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Blw.ClosedPara",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 below; it can produce a feeling of movement. Basically it generates harmonies within an octave. It is unsuitable for low input pitch, because the harmonies are low. It includes the effect of creating parallel motion of a half tone in certain conditions.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Blw.ClosedBlues",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 below; it can produce a feeling of movement. Basically it generates harmonies within an octave. It is unsuitable for low input pitch, because the harmonies are low. Because it adds the major second as the scale tone to harmony during 7th chord, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues in major keys or for country rock. There are cases where it is not suitable during 7th chord in minor keys.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Blw+Bass.Chordal",
+      "description": "Harmony based on 3-tone chord, 2 below and a chord root; it is suited for backing chorus parts.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Blw+UnsD.Modal",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, 2 below (+ Oct. below the input pitch); it can produce a feeling of movement.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Blw+UnsD.ModalBlues",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, 2 below (+ Oct. below the input pitch); it can produce a feeling of movement. Because it adds a major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues or for country rock in major keys. There are cases where it is not suitable during 7th chord in minor keys.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Blw+UnsD+Bass",
+      "description": "Harmony suitable for a duet based on 1 total tone from chord and scale, the nearby 1 below (+ Oct. below the input pitch and chord root); it can produce a feeling of movement.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Blw.Far+UnsD+Bass",
+      "description": "Harmony suitable for a duet based on 1-tone chord, 1 below, (priority on character) (+ Oct. below the input pitch and chord root). This setting skillfully expresses the chord character.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Abv.Jazz",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 above; it can produce a feeling of movement. Basically it generates harmonies within an octave. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Abv.Chordal",
+      "description": "Harmony based on 3-tone chord, 3 above; it is suitable for backing chorus parts. It is also good for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Abv.JazzPara",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 above; it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Basically it generates harmonies within an octave. It includes the effect of creating parallel motion of a half tone in certain conditions. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Abv.JazzBluesPara",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 above; it handles a major triad as add 6th chord. Since it handles the major second as a scale tone in major triads, it can also provide passing tones. Because it adds a major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues or for country rock in major keys. Basically it generates harmonies within an octave. It includes the effect of creating parallel motion of a half tone in certain conditions. There are cases where it is not suitable during 7th chord in minor keys. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Abv&1Blw.WideH",
+      "description": "Harmony based on 3 total tones from chords and scales, 2 above and 1 below; it can produce a feeling of movement. Basically it generates open harmonies of an octave or more. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Abv&1Blw.forDuo",
+      "description": "Harmony based on 3 total tones from chords and scales, 2 above and 1 below; it can produce a feeling of movement. Because it combines elements suited for duets, HARM. 1, 2 and 3 can be independently selected for use for duets. It can also be used for octave transposing. Basically, the highest tone (HARM.1) is an octave above the lowest tone (HARM.3), and this tone (HARM.1 or HARM.3) handles the major second as the scale tone in major triads. (You should be careful, however, depending on the song.) It is suited for low pitched vocals in situations where all harmonies are used for a quartet.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Abv&1Blw.Jazz",
+      "description": "Harmony based on 3 total tones from chords and scales, 2 above and 1 below; it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Basically, the highest tone (HARM.1) is an octave above the lowest tone (HARM.3). Each of its tones is treated as an element, so it can be used for duets or trios. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Abv&1Blw.WideL",
+      "description": "Harmony based on 3 total tones from chords and scales, 2 above and 1 below; it can produce a feeling of movement. Its harmony range tends to be lower than that of 2Abv&1Blw.WideH. Basically it generates open harmonies of an octave or more. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Abv+UnsD.Modal6th",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, 2 above (+ Oct. below the input pitch); it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Abv+Bass.Modal6th",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, 2 above (+ chord root); it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. It is suitable for low pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "UnsU+1Abv+Bass.Open",
+      "description": "Harmony suitable for a duet based on 1 total tone from chord and scale, the nearby 1 above (+ Oct. below the input pitch and chord root); it can produce a feeling of movement.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.Jazz",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Basically it is a closed harmony within an octave.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.80s",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Because it handles the major second as a scale tone in major triads, it can also provide passing tone. With priority on the chord’s character, it is good for broadening the sound in which Maj7 and m7 chords are often used. Basically it generates closed harmonies within an octave.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.Blues",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Since it handles the major second as a scale tone in major triads, it can also provide passing tones. Because it adds the major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues in major keys or for country rock. Basically it generates closed harmonies within an octave.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.ChordalBlues",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Because it adds the major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues in major keys or for country rock. With priority on the chord’s character, it is good for broadening the sound in which Maj7 and m7 chords are often used. Basically it generates closed harmonies within an octave.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.Chordal",
+      "description": "Harmony based on tone chords and scale tones used as duet, 1 above and 2 below; it can produce a feeling of movement. HARM.1 is a tone above and nearest the input pitch. HARM.2, tone which is below the input pitch and nearest the input pitch, handles a major triad as add 6th chord. HARM.3 is harmony with priority on the chord character of the lower notes. Because it handles the major second as a scale tone in major triads, it can also provide passing tones.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.Wide",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. It handles a major triad as add 6th chord. Since it handles the major second as a scale tone, it can also provide passing tones. Basically it generates open harmonies of an octave or more.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&2Blw.WideBlues",
+      "description": "Harmony based on 3 total tones from chords and scales, 1 above and 2 below; it can produce a feeling of movement. Since it handles a major triad as add 6th chord, and handles the major second as a scale tone, it can also provide passing tones. Because it adds the major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord in major keys or for country rock. Basically it generates open harmonies of an octave or more.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&1Blw+Bass",
+      "description": "Harmony based on tone chords and scale tones used as duet, 1 above and 1 below; (+ chord root); it can produce a feeling of movement. HARM.1 is a tone above and nearest the input pitch. HARM.2, tone which is below the input pitch and nearest the input pitch, handles a major triad as add 6th chord, and since it handles the major second as a scale tone in major triads, it can provide passing tones.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&1Blw+UnsD.Modal6th",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, a above and below (+ Oct. below the input pitch); it can produce a feeling of movement. Because it handles a major triad as add 6th chord, and handles the major second as a scale tone, it can provide passing tones.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "1Abv&1Blw+Bass.Modal6th",
+      "description": "Harmony based on tone chords and scale tones used as duet, 1 above and 1 below (+ chord root); it can produce a feeling of movement. HARM.1 is harmony of above tone with priority on the chord character. HARM.2, harmony near the below side, handles a major triad as add 6th chord, and since it handles the major second as a scale tone, it can provide passing tones.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Blw.Jazz",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 below; it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Basically it generates harmonies within an octave. It is suitable for high pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "3Blw.JazzBlues",
+      "description": "Harmony based on 3 total tones from chords and scales, 3 below; it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Because it adds the major second as a scale tone to harmony during 7th chords, it provides a passing tone during 7th chords. Suitable for 3-tone chord blues or for country rock in major keys. Basically it generates harmonies within an octave. It is suitable for high pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Blw+UnsD.Modal6th",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, 2 below (+ Oct. below input pitch); it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Basically it generates harmonies within an octave. It is suitable for high pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "2Blw+Bass.Modal6th",
+      "description": "Harmony suitable for a trio based on 2 total tones from chords and scales, 2 below (+ chord root); it handles a major triad as add 6th chord. Because it handles the major second as a scale tone in major triads, it can also provide passing tones. Basically it generates harmonies within an octave. It is suitable for high pitched vocals.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "ScaleDiatonic",
+      "description": "This generates harmonies based on the scale specified by the KEY ROOT/TYPE value and the degree specified by the DEGREE value. The harmonies are not dependent on a chord. If there are many notes, the chord feeling intensifies, so it is suitable for use as duets, fixed at a third above. This setting is good for modal church music or modal jazz.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    },
+    {
+      "name": "Parallel",
+      "description": "This can reproduce harmonies for which semitone pitches are fixed 4th build or diminished sounds, for example. This setting is good, for example, in modal jazz scales (when you want to eliminate chordal feeling) or in progressive music.",
+      "display": null,
+      "source_sheet": "VH (Chordal Type) SX920"
+    }
+  ],
+  "vh_vocal_effects": [
+    {
+      "name": "Romantic Reverb",
+      "description": "Long reverb for vocal part. Romantic image.",
+      "msb": 1,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "80s Pop Reverb",
+      "description": "Long reverb for vocal part. 80's pop image.",
+      "msb": 1,
+      "lsb": 16,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Room",
+      "description": "Reverb simulating the acoustics of a room.",
+      "msb": 2,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Concert Stage",
+      "description": "Reverb simulating the concert stage.",
+      "msb": 3,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Plate",
+      "description": "Reverb simulating a plate reverb unit.",
+      "msb": 4,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Vocal Doubler",
+      "description": "Immediate delay with center focused feeling.",
+      "msb": 5,
+      "lsb": 16,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Stereo Spread",
+      "description": "Immediate delay with spread feeling.",
+      "msb": 5,
+      "lsb": 17,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Delay",
+      "description": "Produces simple delayed sounds: L,R, and C (center).",
+      "msb": 5,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Short Delay",
+      "description": "Produces short delayed sound with narrow image.",
+      "msb": 5,
+      "lsb": 1,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Rock & Roll Delay",
+      "description": "Produces slap back echo sound. Good for Rock&Roll music.",
+      "msb": 5,
+      "lsb": 18,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Cross Delay",
+      "description": "The feedback of the two delayed sounds is crossed.",
+      "msb": 8,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Tempo Delay",
+      "description": "Tempo-synchronized delay.",
+      "msb": 21,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Tempo Cross Delay",
+      "description": "Tempo-synchronized cross delay.",
+      "msb": 22,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Chorus",
+      "description": "Conventional chorus program with rich, warm chorusing.",
+      "msb": 66,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "EQ Hi-Fi",
+      "description": "Equalizer effect that boosts both high and low frequencies.",
+      "msb": 76,
+      "lsb": 16,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "EQ TEL",
+      "description": "Equalizer effect that cuts both high and low frequencies.",
+      "msb": 76,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Gramophone",
+      "description": "Produces Lo-Fi sound with gramophone image.",
+      "msb": 94,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Robot",
+      "description": "Produces Lo-Fi sound with robotic image.",
+      "msb": 94,
+      "lsb": 16,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Overdriven",
+      "description": "Produces overdriven sound. Good for rock and dance music.",
+      "msb": 98,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Scream & Shout",
+      "description": "Produces heavy distorted sound.",
+      "msb": 98,
+      "lsb": 16,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Tempo Flanger",
+      "description": "Tempo-synchronized flanger.",
+      "msb": 107,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Tempo Phaser",
+      "description": "Tempo-synchronized phaser.",
+      "msb": 108,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "Tempo Auto Pan",
+      "description": "Tempo-synchronized auto pan.",
+      "msb": 121,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    },
+    {
+      "name": "No Effect",
+      "description": "No effect.",
+      "msb": 0,
+      "lsb": 0,
+      "source_sheet": "VH (Vocal Effect) SX920"
+    }
+  ],
+  "vh_parameters": [
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "0",
+      "description": "Assigns the harmony to the octave range centered around the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "Auto",
+      "description": "Assigns the harmony to the same octave range as the vocal (microphone) input.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "-3",
+      "description": "Assigns the harmony to a range roughly 3 octaves below the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "-2",
+      "description": "Assigns the harmony to a range roughly 2 octaves below the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "-1",
+      "description": "Assigns the harmony to a range roughly 1 octave below the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "1",
+      "description": "Assigns the harmony to a range roughly 1 octave above the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "2",
+      "description": "Assigns the harmony to a range roughly 2 octaves above the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Transpose Mode",
+      "value": "3",
+      "description": "Assigns the harmony to a range roughly 3 octaves above the pitch of the played note.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "Normal",
+      "description": "The chord designation is used as shown. This is for general use in conventional music genres.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "Simple",
+      "description": "Tends to add a simpler harmony. Use this when you need simple accompaniment.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "R&R",
+      "description": "Tends to add harmony with a strong major 6th in both major and minor triads. This is good with rock ‘n’ roll music.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "UrbanA",
+      "description": "Tends to add harmony with a strong major 6th to the major triad and a minor 7th to the minor triad. This is good for a sophisticated, urban feel.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "UrbanB",
+      "description": "Tends to add harmony with a strong major 7th to the major triad and a minor 7th to the minor triad. This is good for a sophisticated, urban feel.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "Blues7",
+      "description": "Tends to add harmony with a strong minor 7th. This is good for blues music.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Session Table",
+      "value": "UrbanC",
+      "description": "Tends to add harmony with a strong major 9th to both the major and minor triads. This is good for a sophisticated, urban feel.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "C",
+      "description": "*Determines the root key for the transposition. Refer to the Reference Manual.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "C#",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "D",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "D#",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "E",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "F",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "F#",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "G",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "G#",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "A",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "A#",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Root",
+      "value": "B",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Type",
+      "value": "Maj",
+      "description": "*Determines the scale type for the transposition. Refer to the Reference Manual.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Type",
+      "value": "min(Natural)",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Harmony Assign Parameters (for Vocal Harmony Types)",
+      "parameter": "Key Type",
+      "value": "min(Harmonic)",
+      "description": "",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Pitch Correct Mode",
+      "value": "OFF",
+      "description": "The input sound is not pitch corrected. Since the harmony has a more natural sound, this setting is good for duets, etc.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Pitch Correct Mode",
+      "value": "SOFT1",
+      "description": "The input sound is almost without pitch correction. Since the pitches of the harmony are more accurate, this setting is good for backing chorus parts, etc.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Pitch Correct Mode",
+      "value": "SOFT2",
+      "description": "The input sound is slightly pitch corrected. Since the harmony has a more natural sound, this setting is good for duets, etc.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Pitch Correct Mode",
+      "value": "HARD",
+      "description": "The input sound is pitch corrected. Since the pitches of the harmony are more accurate, this setting is good for backing chorus parts, etc.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Humanize",
+      "value": "Off",
+      "description": "The harmony will not be humanized.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Humanize",
+      "value": "1",
+      "description": "The harmony will be humanized so as to feel more natural. An authentic-sounding widening impression of more people playing.effect will be applied, giving the impression of more people playing.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Humanize",
+      "value": "2",
+      "description": "The harmony will be humanized so as to have a more distinct groove. Even faster passages will retain their rhythmic essence.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Humanize",
+      "value": "3",
+      "description": "The harmony will reflect the way in which vocalist and back chorus interact, with the lead be slightly relaxed.vocal out front. In addition, the timing will be slightly relaxed.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "as Mic Setting",
+      "description": "This setting gives priority to the speed which is set on the VOCAL page of the MIC SETTING display.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "1(Slow)",
+      "description": "This setting responds most slowly to pitch changes, and even if the vocal is slightly off pitch, the harmony easily follows.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "2",
+      "description": "This setting responds relatively slowly to pitch changes, and even if the vocal is slightly off pitch, the harmony easily follows.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "3",
+      "description": "This setting responds relatively quickly to pitch changes, and even if the vocal is slightly off pitch, the harmony easily follows.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "4(Normal)",
+      "description": "This setting responds relatively quickly to pitch changes, and pitch detection is moderately precise.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "5",
+      "description": "This setting responds a little quickly to pitch changes, and even if the vocal is slightly off pitch, the harmony easily follows.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "6",
+      "description": "This setting responds a little quickly to pitch changes, and pitch detection is moderately precise.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "7",
+      "description": "This setting responds a little quickly to pitch changes, and sensitivity of pitch detection is slightly low.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "8",
+      "description": "This setting responds a little quickly to pitch changes, and sensitivity of pitch detection is slightly high.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "9",
+      "description": "This setting responds fairly quickly to pitch changes, and even if the vocal is slightly off pitch, the harmony easily follows.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "10",
+      "description": "This setting responds a little quickly to pitch changes, and pitch detection is moderately precise.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "11",
+      "description": "This setting responds a little quickly to pitch changes, and sensitivity of pitch detection is slightly low.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "12",
+      "description": "This setting responds a little quickly to pitch changes, and sensitivity of pitch detection is slightly high.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "13",
+      "description": "This setting responds quickly to pitch changes, and sensitivity of pitch detection is slightly high.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "14",
+      "description": "This setting responds even more quickly to pitch changes, and sensitivity of pitch detection is slightly high.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Pitch Detect Speed\n/Harm Pitch Detect Speed",
+      "value": "15(Fast)",
+      "description": "This setting responds even more quickly to pitch changes, and even if the vocal is slightly off however, sensitivity is high.pitch, the harmony easily follows; however, sensitivity is high.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Thru",
+      "description": "This is a bypass setting. It has no harmony effect.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Basic",
+      "description": "This setting is suited for male vocalists.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Lite",
+      "description": "This setting is suited for male vocalists. It attenuates the bass range and provides a light image.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Female",
+      "description": "This setting is suited for female vocalists.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Female Lite",
+      "description": "This setting is suited for female vocalists. It attenuates the bass range and provides a light image.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "EQ Hi",
+      "description": "This EQ setting emphasizes the treble range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "EQ HiLo",
+      "description": "This EQ setting emphasizes the treble and bass ranges.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "EQ Heavy",
+      "description": "This EQ setting has a heavy feeling.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "EQ Lite",
+      "description": "This EQ setting has a light feeling, while emphasizing the bass range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "EQ Mid",
+      "description": "This EQ setting emphasizes the mid range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "EQ Wide",
+      "description": "This is a well-balanced EQ setting which covers a wide spectrum range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp",
+      "description": "This compresses strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ Hi",
+      "description": "This EQ setting emphasizes the treble range. It also compresses strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ HiLo",
+      "description": "This EQ setting emphasizes the treble and bass ranges. It also compresses strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ Heavy",
+      "description": "This EQ setting has a heavy feel. It also uses compresses strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ Lite",
+      "description": "This EQ setting has a light feel, while emphasizing the bass range. It also compresses strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ Mid",
+      "description": "An EQ setting which emphasizes the mid range, it also compresses strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ Wide",
+      "description": "This is a well-balanced EQ setting covering a wide range. It also compress strong peaks for a narrower dynamic range.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Effect",
+      "value": "Cmp&EQ Solid",
+      "description": "This compresses strong peaks and consonant sounds, etc.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Stability",
+      "value": "Dynamic",
+      "description": "This tends to add harmony with motion according to the input sound.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harmony Stability",
+      "value": "Stable",
+      "description": "This has a relatively stable sound with little harmony motion.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Lead Vibrato Depth",
+      "value": "0 – 127",
+      "description": "This specifies the vibrato depth of the lead sound.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Harm Vibrato Depth",
+      "value": "0 – 127",
+      "description": "This specifies the vibrato depth of the harmony sound.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Vibrato Speed",
+      "value": "0 – 127",
+      "description": "It specifies the vibrato speed of both the lead and harmony sounds.",
+      "source_sheet": "VH (Parameters) SX920"
+    },
+    {
+      "section": "Detail Setting Parameters (for Vocal Harmony Types)",
+      "parameter": "Vibrato Delay",
+      "value": "0 – 127",
+      "description": "It specifies the vibrato delay of both the lead and harmony sounds.",
+      "source_sheet": "VH (Parameters) SX920"
+    }
+  ],
+  "vh_carriers": [
+    "Monster Pad",
+    "Digi Stack",
+    "Reflecting",
+    "Monster FX",
+    "Phat Stack",
+    "Uni VCO",
+    "JP Saw",
+    "Pulse Wave 10",
+    "Pulse Wave 25",
+    "Digi Wave",
+    "Fat Saw",
+    "Simple Saw",
+    "Sync Saw",
+    "Strong Detuned",
+    "VP Pad",
+    "Choir",
+    "Organ",
+    "Sweeping",
+    "Atmosphere",
+    "Ambient FX"
+  ],
+  "vh_vocal_effect_param_groups": [
+    {
+      "name": "Romantic Reverb, 80s Pop Reverb, Room, Concert Stage, Plate",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "Reverb Time",
+          "display": "0.3s ～ 30.0s",
+          "min": 0,
+          "max": 69,
+          "table": "Table#1"
+        },
+        {
+          "no": 2,
+          "parameter": "Diffusion",
+          "display": "0 ～ 10",
+          "min": 0,
+          "max": 10,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Initial Delay Time",
+          "display": "0.1ms ～ 99.3ms",
+          "min": 0,
+          "max": 63,
+          "table": "Table#2"
+        },
+        {
+          "no": 4,
+          "parameter": "HPF Cutoff Frequency",
+          "display": "Thru, 22Hz ～ 8.0kHz",
+          "min": 0,
+          "max": 52,
+          "table": "Table#3"
+        },
+        {
+          "no": 5,
+          "parameter": "LPF Cutoff Frequency",
+          "display": "1.0kHz ～ 18kHz, Thru",
+          "min": 34,
+          "max": 60,
+          "table": "Table#3"
+        },
+        {
+          "no": 11,
+          "parameter": "Reverb Delay Time",
+          "display": "0.1ms ～ 99.3ms",
+          "min": 0,
+          "max": 63,
+          "table": "Table#2"
+        },
+        {
+          "no": 12,
+          "parameter": "Density",
+          "display": "0 ～ 4",
+          "min": 0,
+          "max": 4,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "ER/Reverb Balance",
+          "display": "E63>R ～ E=R ～ E<R63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 14,
+          "parameter": "High Damp",
+          "display": "0.1 ～ 1.0",
+          "min": 1,
+          "max": 10,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Vocal Doubler, Stereo Spread, Delay, Short Delay, Rock & Roll Delay",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "Lch Delay Time",
+          "display": "0.1ms ～ 1.4860s",
+          "min": 1,
+          "max": 14860,
+          "table": null
+        },
+        {
+          "no": 2,
+          "parameter": "Rch Delay Time",
+          "display": "0.1ms ～ 1.4860s",
+          "min": 1,
+          "max": 14860,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Cch Delay Time",
+          "display": "0.1ms ～ 1.4860s",
+          "min": 1,
+          "max": 14860,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Feedback Delay Time",
+          "display": "0.1ms ～ 1.4860s",
+          "min": 1,
+          "max": 14860,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 6,
+          "parameter": "Cch Level",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 7,
+          "parameter": "Feedback High Damp",
+          "display": "0.1 ～ 1.0",
+          "min": 1,
+          "max": 10,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 14,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 16,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Delay",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "L->R Delay Time",
+          "display": "0.1ms ～ 743.0ms",
+          "min": 1,
+          "max": 7430,
+          "table": null
+        },
+        {
+          "no": 2,
+          "parameter": "R->L Delay Time",
+          "display": "0.1ms ～ 743.0ms",
+          "min": 1,
+          "max": 7430,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Input Select",
+          "display": "L, R, L&R",
+          "min": 0,
+          "max": 2,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "Feedback High Damp",
+          "display": "0.1 ～ 1.0",
+          "min": 1,
+          "max": 10,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 14,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 16,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Tempo Delay",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "Delay Time",
+          "display": "32nd/3 ～ 4thx6",
+          "min": 0,
+          "max": 19,
+          "table": "Table#5"
+        },
+        {
+          "no": 2,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Feedback High Damp",
+          "display": "0.1 ～ 1.0",
+          "min": 1,
+          "max": 10,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "L/R Diffusion",
+          "display": "-63ms ～ +0ms ～ 63ms",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "Lag",
+          "display": "-63ms ～ +0ms ～ 63ms",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 14,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 16,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Tempo Cross Delay",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "Delay Time L>R",
+          "display": "32nd/3 ～ 4thx6",
+          "min": 0,
+          "max": 19,
+          "table": "Table#5"
+        },
+        {
+          "no": 2,
+          "parameter": "Delay Time R>L",
+          "display": "32nd/3 ～ 4thx6",
+          "min": 0,
+          "max": 19,
+          "table": "Table#5"
+        },
+        {
+          "no": 3,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Input Select",
+          "display": "L, R, L&R",
+          "min": 0,
+          "max": 2,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "Feedback High Damp",
+          "display": "0.1 ～ 1.0",
+          "min": 1,
+          "max": 10,
+          "table": null
+        },
+        {
+          "no": 6,
+          "parameter": "Lag",
+          "display": "-63ms ～ +0ms ～ 63ms",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 14,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 16,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Chorus",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "LFO Frequency",
+          "display": "0.00Hz ～ 39.7Hz",
+          "min": 0,
+          "max": 127,
+          "table": "Table#8"
+        },
+        {
+          "no": 2,
+          "parameter": "LFO Depth",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Delay Offset",
+          "display": "0.0ms ～ 50.0ms",
+          "min": 0,
+          "max": 127,
+          "table": "Table#9"
+        },
+        {
+          "no": 6,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 7,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 8,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 9,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 11,
+          "parameter": "EQ Mid Frequency",
+          "display": "100Hz ～ 10kHz",
+          "min": 14,
+          "max": 54,
+          "table": "Table#3"
+        },
+        {
+          "no": 12,
+          "parameter": "EQ Mid Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Mid Width",
+          "display": "0.1 ～ 12.0",
+          "min": 1,
+          "max": 120,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "Input Mode",
+          "display": "Mono, Stereo",
+          "min": 0,
+          "max": 1,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "EQ Hi-Fi, EQ TEL",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 2,
+          "parameter": "EQ Mid Frequency",
+          "display": "100Hz ～ 16kHz",
+          "min": 14,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 3,
+          "parameter": "EQ Mid Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "EQ Mid Width",
+          "display": "0.1 ～ 12.0",
+          "min": 1,
+          "max": 120,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 6,
+          "parameter": "EQ Low Frequency",
+          "display": "50Hz ～ 2.0kHz",
+          "min": 8,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 7,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 15,
+          "parameter": "Input Mode",
+          "display": "Mono, Stereo",
+          "min": 0,
+          "max": 1,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Gramophone, Robot",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "Sampling Freq Control",
+          "display": "44.1kHz ～ 345.0Hz",
+          "min": 0,
+          "max": 127,
+          "table": "Table#39"
+        },
+        {
+          "no": 2,
+          "parameter": "Word Length",
+          "display": "1 ～ 127",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Output Gain",
+          "display": "-6dB ～ +0dB～ +6dB",
+          "min": 0,
+          "max": 12,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "LPF Cutoff Frequency",
+          "display": "63Hz ～ 18kHz, Thru",
+          "min": 10,
+          "max": 60,
+          "table": "Table#3"
+        },
+        {
+          "no": 5,
+          "parameter": "Filter Type",
+          "display": "Thru, PowerBass, Radio, Tel, Clean, Low",
+          "min": 0,
+          "max": 5,
+          "table": null
+        },
+        {
+          "no": 6,
+          "parameter": "LPF Resonance",
+          "display": "1.0 ～ 12.0",
+          "min": 10,
+          "max": 120,
+          "table": null
+        },
+        {
+          "no": 7,
+          "parameter": "Bit Assign",
+          "display": "0 ～ 6",
+          "min": 0,
+          "max": 6,
+          "table": null
+        },
+        {
+          "no": 8,
+          "parameter": "Emphasis",
+          "display": "Off, On",
+          "min": 0,
+          "max": 1,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "Input Mode",
+          "display": "Mono, Stereo",
+          "min": 0,
+          "max": 1,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Overdriven, Scream & Shout",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "Overdrive",
+          "display": "0% ～ 100%",
+          "min": 0,
+          "max": 100,
+          "table": null
+        },
+        {
+          "no": 2,
+          "parameter": "Device",
+          "display": "Transistor, Vintage Tube, Dist1, Dist2, Fuzz",
+          "min": 0,
+          "max": 4,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Speaker Type",
+          "display": "Flat, Stack, Combo, Twin, Radio, Megaphone",
+          "min": 0,
+          "max": 5,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Presence",
+          "display": "0 ～ 20",
+          "min": 0,
+          "max": 20,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "Output Level",
+          "display": "0% ～ 100%",
+          "min": 0,
+          "max": 100,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Tempo Flanger",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "LFO Frequency",
+          "display": "16th ～ 4thx16",
+          "min": 5,
+          "max": 29,
+          "table": "Table#5"
+        },
+        {
+          "no": 2,
+          "parameter": "LFO Depth",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Delay Offset",
+          "display": "0.0ms ～ 50.0ms",
+          "min": 0,
+          "max": 127,
+          "table": "Table#9"
+        },
+        {
+          "no": 6,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 7,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 8,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 9,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 11,
+          "parameter": "EQ Mid Frequency",
+          "display": "100Hz ～ 10kHz",
+          "min": 14,
+          "max": 54,
+          "table": "Table#3"
+        },
+        {
+          "no": 12,
+          "parameter": "EQ Mid Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Mid Width",
+          "display": "0.1 ～ 12.0",
+          "min": 1,
+          "max": 120,
+          "table": null
+        },
+        {
+          "no": 14,
+          "parameter": "LFO Phase Difference",
+          "display": "-180deg ～ +0deg ～ +180deg",
+          "min": 4,
+          "max": 124,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Tempo Phaser",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "LFO Frequency",
+          "display": "16th ～ 4thx16",
+          "min": 5,
+          "max": 29,
+          "table": "Table#5"
+        },
+        {
+          "no": 2,
+          "parameter": "LFO Depth",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "Phase Shift Offset",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Feedback Level",
+          "display": "-63 ～ +0 ～ +63",
+          "min": 1,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 6,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 7,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 8,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 9,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 11,
+          "parameter": "Stage",
+          "display": "3 ～ 11",
+          "min": 3,
+          "max": 11,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "LFO Phase Difference",
+          "display": "-180deg ～ +0deg ～ +180deg",
+          "min": 4,
+          "max": 124,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "Tempo Auto Pan",
+      "parameters": [
+        {
+          "no": 1,
+          "parameter": "LFO Frequency",
+          "display": "16th ～ 4thx16",
+          "min": 5,
+          "max": 29,
+          "table": "Table#5"
+        },
+        {
+          "no": 2,
+          "parameter": "L/R Depth",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 3,
+          "parameter": "F/R Depth",
+          "display": "0 ～ 127",
+          "min": 0,
+          "max": 127,
+          "table": null
+        },
+        {
+          "no": 4,
+          "parameter": "Pan Direction",
+          "display": "L<->R, L->R, L<-R, Lturn, Rturn, L/R",
+          "min": 0,
+          "max": 5,
+          "table": null
+        },
+        {
+          "no": 5,
+          "parameter": "LFO Wave",
+          "display": "0 ～ 28",
+          "min": 0,
+          "max": 28,
+          "table": null
+        },
+        {
+          "no": 6,
+          "parameter": "EQ Low Frequency",
+          "display": "32Hz ～ 2.0kHz",
+          "min": 4,
+          "max": 40,
+          "table": "Table#3"
+        },
+        {
+          "no": 7,
+          "parameter": "EQ Low Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 8,
+          "parameter": "EQ High Frequency",
+          "display": "500Hz ～ 16kHz",
+          "min": 28,
+          "max": 58,
+          "table": "Table#3"
+        },
+        {
+          "no": 9,
+          "parameter": "EQ High Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 11,
+          "parameter": "EQ Mid Frequency",
+          "display": "100Hz ～ 10kHz",
+          "min": 14,
+          "max": 54,
+          "table": "Table#3"
+        },
+        {
+          "no": 12,
+          "parameter": "EQ Mid Gain",
+          "display": "-12dB ～ +0dB ～ +12dB",
+          "min": 52,
+          "max": 76,
+          "table": null
+        },
+        {
+          "no": 13,
+          "parameter": "EQ Mid Width",
+          "display": "0.1 ～ 12.0",
+          "min": 1,
+          "max": 120,
+          "table": null
+        },
+        {
+          "no": 15,
+          "parameter": "Input Mode",
+          "display": "Mono, Stereo",
+          "min": 0,
+          "max": 1,
+          "table": null
+        }
+      ]
+    },
+    {
+      "name": "No Effect",
+      "parameters": []
+    }
+  ]
+}

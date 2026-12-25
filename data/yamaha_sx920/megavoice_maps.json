@@ -1,0 +1,7921 @@
+[
+  {
+    "id": "megavoice_8_0_1_nylonguitar",
+    "name": "NylonGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 1,
+    "pc_midi": 0,
+    "bank_label": "MSB 008 / LSB 000 / PC 001",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_2_steelguitar",
+    "name": "SteelGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 000 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_3_histringguitar",
+    "name": "HiStringGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 3,
+    "pc_midi": 2,
+    "bank_label": "MSB 008 / LSB 000 / PC 003",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 89,
+        "articulation": "soft"
+      },
+      {
+        "vel_min": 90,
+        "vel_max": 127,
+        "articulation": "hard"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_3_12stringguitar",
+    "name": "12StringGuitar",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 3,
+    "pc_midi": 2,
+    "bank_label": "MSB 008 / LSB 001 / PC 003",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 71,
+        "articulation": "soft",
+        "element": "Element1(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 72,
+        "vel_max": 115,
+        "articulation": "med",
+        "element": "Element1(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 116,
+        "vel_max": 127,
+        "articulation": "hard",
+        "element": "Element1(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 89,
+        "articulation": "soft",
+        "element": "Element2(HiString)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 90,
+        "vel_max": 127,
+        "articulation": "hard",
+        "element": "Element2(HiString)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(Steel)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 71,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 72,
+            "vel_max": 115,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 116,
+            "vel_max": 127,
+            "articulation": "hard"
+          }
+        ]
+      },
+      {
+        "label": "Element2(HiString)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 89,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 90,
+            "vel_max": 127,
+            "articulation": "hard"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_4_cleanguitar",
+    "name": "CleanGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 000 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "slap"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_4_solidguitar1",
+    "name": "SolidGuitar1",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 001 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "slap"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_2_4_solidguitar2",
+    "name": "SolidGuitar2",
+    "msb": 8,
+    "lsb": 2,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 002 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_3_4_singlecoilguitar",
+    "name": "SingleCoilGuitar",
+    "msb": 8,
+    "lsb": 3,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 003 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_4_50svintagefinger",
+    "name": "50sVintageFinger",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 004 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_4_50svintagefingerslap",
+    "name": "50sVintageFingerSlap",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 005 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_6_4_50svintagepick",
+    "name": "50sVintagePick",
+    "msb": 8,
+    "lsb": 6,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 006 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_7_4_50svintageslap",
+    "name": "50sVintageSlap",
+    "msb": 8,
+    "lsb": 7,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 007 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_8_4_slapampguitar",
+    "name": "SlapAmpGuitar",
+    "msb": 8,
+    "lsb": 8,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 008 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "open slap amp"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "open slap line"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead mp"
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead mf"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 82,
+        "articulation": "mute mp"
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_5_overdriveguitar",
+    "name": "OverdriveGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 5,
+    "pc_midi": 4,
+    "bank_label": "MSB 008 / LSB 000 / PC 005",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 55,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 55,
+        "articulation": "open"
+      },
+      {
+        "vel_min": 56,
+        "vel_max": 120,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_6_distortionguitar",
+    "name": "DistortionGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 6,
+    "pc_midi": 5,
+    "bank_label": "MSB 008 / LSB 000 / PC 006",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 55,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 55,
+        "articulation": "open"
+      },
+      {
+        "vel_min": 56,
+        "vel_max": 120,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_7_jazzguitar",
+    "name": "JazzGuitar",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 7,
+    "pc_midi": 6,
+    "bank_label": "MSB 008 / LSB 000 / PC 007",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead soft"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "dead hard"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_17_acousticbass",
+    "name": "AcousticBass",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 17,
+    "pc_midi": 16,
+    "bank_label": "MSB 008 / LSB 000 / PC 017",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_18_electricbass",
+    "name": "ElectricBass",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 18,
+    "pc_midi": 17,
+    "bank_label": "MSB 008 / LSB 000 / PC 018",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "slap"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_18_vintageroundbass",
+    "name": "VintageRoundBass",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 18,
+    "pc_midi": 17,
+    "bank_label": "MSB 008 / LSB 001 / PC 018",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_2_18_vintageflatbass",
+    "name": "VintageFlatBass",
+    "msb": 8,
+    "lsb": 2,
+    "pc_display": 18,
+    "pc_midi": 17,
+    "bank_label": "MSB 008 / LSB 002 / PC 018",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_19_pickbass",
+    "name": "PickBass",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 19,
+    "pc_midi": 18,
+    "bank_label": "MSB 008 / LSB 000 / PC 019",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 40,
+        "articulation": "open"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 80,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_19_vintagepickbass",
+    "name": "VintagePickBass",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 19,
+    "pc_midi": 18,
+    "bank_label": "MSB 008 / LSB 001 / PC 019",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 40,
+        "articulation": "open"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 80,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_20_fretlessbass",
+    "name": "FretlessBass",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 20,
+    "pc_midi": 19,
+    "bank_label": "MSB 008 / LSB 000 / PC 020",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 80,
+        "articulation": "open"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_49_smallstrings",
+    "name": "SmallStrings",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 49,
+    "pc_midi": 48,
+    "bank_label": "MSB 008 / LSB 000 / PC 049",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato ff"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_49_classicalstrings",
+    "name": "ClassicalStrings",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 49,
+    "pc_midi": 48,
+    "bank_label": "MSB 008 / LSB 001 / PC 049",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato ff"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_50_largestrings",
+    "name": "LargeStrings",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 000 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato ff"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_50_seattlestrings",
+    "name": "SeattleStrings",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 001 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato ff"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_52_malevoicechoir",
+    "name": "MaleVoiceChoir",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 52,
+    "pc_midi": 51,
+    "bank_label": "MSB 008 / LSB 000 / PC 052",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 15,
+        "articulation": "Ooh p"
+      },
+      {
+        "vel_min": 16,
+        "vel_max": 30,
+        "articulation": "Ooh p legato"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 45,
+        "articulation": "Ooh mf"
+      },
+      {
+        "vel_min": 46,
+        "vel_max": 60,
+        "articulation": "Ooh mf legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "Aah p"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "Aah p legato"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "Aah mf"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 127,
+        "articulation": "Aah mf legato"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_55_gospelchoir",
+    "name": "GospelChoir",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 55,
+    "pc_midi": 54,
+    "bank_label": "MSB 008 / LSB 000 / PC 055",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 15,
+        "articulation": "Hmm"
+      },
+      {
+        "vel_min": 16,
+        "vel_max": 30,
+        "articulation": "Hmm legato"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 45,
+        "articulation": "Wow"
+      },
+      {
+        "vel_min": 46,
+        "vel_max": 60,
+        "articulation": "Wow legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "Hey"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "Hey legato"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "Aaa"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 127,
+        "articulation": "Aaa legato"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "ad libs SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_57_brass",
+    "name": "Brass",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 57,
+    "pc_midi": 56,
+    "bank_label": "MSB 008 / LSB 000 / PC 057",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 90,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "attack"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "scoop"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "shake"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "fall fast mf"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "fall fast f"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando up"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_65_trumpet",
+    "name": "Trumpet",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 65,
+    "pc_midi": 64,
+    "bank_label": "MSB 008 / LSB 000 / PC 065",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 100,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "ff"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 100,
+        "articulation": "straight"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "shake"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "fall"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando up"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "valve noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "breath noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_83_tenorsax",
+    "name": "TenorSax",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 83,
+    "pc_midi": 82,
+    "bank_label": "MSB 008 / LSB 000 / PC 083",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "mp"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 100,
+        "articulation": "growl"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 127,
+        "articulation": "fall"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "valve noise\n(C6 - B6 key on noise\n C7 - B7 key off noise)",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "breath noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_101_pophaa",
+    "name": "PopHaa",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 101,
+    "pc_midi": 100,
+    "bank_label": "MSB 008 / LSB 000 / PC 101",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Haa p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Aa p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Haa vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Aa vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Haa f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Aa f legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Haa vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Aa vib f legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Waa p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Waa vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Waa f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Waa vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_102_popdaa",
+    "name": "PopDaa",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 102,
+    "pc_midi": 101,
+    "bank_label": "MSB 008 / LSB 000 / PC 102",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Daa p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Aa p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Daa vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Aa vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Daa f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Aa f legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Daa vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Aa vib f legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Waa p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Waa vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Waa f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Waa vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_103_popbaa",
+    "name": "PopBaa",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 103,
+    "pc_midi": 102,
+    "bank_label": "MSB 008 / LSB 000 / PC 103",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Baa p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Aa p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Baa vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Aa vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Baa f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Aa f legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Baa vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Aa vib f legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Yaa p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Yaa vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Yaa f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Yaa vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_106_pophoo",
+    "name": "PopHoo",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 106,
+    "pc_midi": 105,
+    "bank_label": "MSB 008 / LSB 000 / PC 106",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Hoo p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Oo p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Hoo vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Oo vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Hoo f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Oo f legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Hoo vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Oo vib f legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Yoo p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Yoo vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Yoo f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Yoo vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_107_popdoo",
+    "name": "PopDoo",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 107,
+    "pc_midi": 106,
+    "bank_label": "MSB 008 / LSB 000 / PC 107",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Doo p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Oo p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Doo vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Oo vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Doo f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Oo f legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Doo vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Oo vib f legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Yoo p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Yoo vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Yoo f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Yoo vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_104_popshoo",
+    "name": "PopShoo",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 104,
+    "pc_midi": 103,
+    "bank_label": "MSB 008 / LSB 000 / PC 104",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Shoo p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Oo p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Shoo vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Oo vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Shoo f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Oo f legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Shoo vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Oo vib f legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Yoo p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Yoo vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Yoo f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Yoo vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_111_pophee",
+    "name": "PopHee",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 111,
+    "pc_midi": 110,
+    "bank_label": "MSB 008 / LSB 000 / PC 111",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Wee vib p"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_108_popbee",
+    "name": "PopBee",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 108,
+    "pc_midi": 107,
+    "bank_label": "MSB 008 / LSB 000 / PC 108",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Bee vib p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Bee vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Bee vib p"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Bee vib p"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Ee vib p legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Wee vib p"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_116_pophaalegato",
+    "name": "PopHaaLegato",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 116,
+    "pc_midi": 115,
+    "bank_label": "MSB 008 / LSB 000 / PC 116",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Haa p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Aa p legato2"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Haa vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Aa vib p legato2"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Haa f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Aa f legato2"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Haa vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Aa vib f legato2"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Waa p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Waa p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Waa vib p"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Waa vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_121_pophoolegato",
+    "name": "PopHooLegato",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 121,
+    "pc_midi": 120,
+    "bank_label": "MSB 008 / LSB 000 / PC 121",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Hoo p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Oo p legato2"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Hoo vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Oo vib p legato2"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Hoo f"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Oo f legato2"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Hoo vib f"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Oo vib f legato2"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Yoo p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Yoo p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Yoo vib p"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Yoo vib f"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_126_popheelegato",
+    "name": "PopHeeLegato",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 126,
+    "pc_midi": 125,
+    "bank_label": "MSB 008 / LSB 000 / PC 126",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 127,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 10,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 11,
+        "vel_max": 20,
+        "articulation": "Ee vib p legato2"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 30,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 31,
+        "vel_max": 40,
+        "articulation": "Ee vib p legato2"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "Ee vib p legato2"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "Hee vib p"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "Ee vib p legato2"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "Wee vib p"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 127,
+        "articulation": "Wee vib p"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_2_steelacousticpick",
+    "name": "SteelAcousticPick",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 001 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "pick hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p"
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft"
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "pick noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_2_2_steelacousticslap",
+    "name": "SteelAcousticSlap",
+    "msb": 8,
+    "lsb": 2,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 002 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 50,
+        "articulation": "slap soft"
+      },
+      {
+        "vel_min": 51,
+        "vel_max": 60,
+        "articulation": "slap hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p"
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft"
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "pick noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_3_1_flamencoguitar",
+    "name": "FlamencoGuitar",
+    "msb": 8,
+    "lsb": 3,
+    "pc_display": 1,
+    "pc_midi": 0,
+    "bank_label": "MSB 008 / LSB 003 / PC 001",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "finger soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "finger soft/med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "finger med"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "finger hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "slide down"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "slide up"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "key off"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 45,
+        "articulation": "noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 46,
+        "vel_max": 90,
+        "articulation": "noise 2",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 127,
+        "articulation": "shout",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_1_spanishmedium",
+    "name": "SpanishMedium",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 1,
+    "pc_midi": 0,
+    "bank_label": "MSB 008 / LSB 004 / PC 001",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "finger soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "finger soft/med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "finger med"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_1_spanishhard",
+    "name": "SpanishHard",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 1,
+    "pc_midi": 0,
+    "bank_label": "MSB 008 / LSB 005 / PC 001",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "finger soft/med"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "finger med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "finger hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_2_steelguitartwin1",
+    "name": "SteelGuitarTwin1",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 005 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick med",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "pick hard",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "pick soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "pick med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "pick hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "pick noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_6_2_steelguitartwin2",
+    "name": "SteelGuitarTwin2",
+    "msb": 8,
+    "lsb": 6,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 006 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick med",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "pick hard",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "pick soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "pick med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "pick hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "pick noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_7_2_12stringpicktwin1",
+    "name": "12StringPickTwin1",
+    "msb": 8,
+    "lsb": 7,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 007 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick med",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "pick hard",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "pick soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "pick med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "pick hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "pick noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_8_2_12stringpicktwin2",
+    "name": "12StringPickTwin2",
+    "msb": 8,
+    "lsb": 8,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 008 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick med",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "pick hard",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(SteelAc)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "pick soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "pick med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "pick hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(Steel)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "pick noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_1_57_pophorns1",
+    "name": "PopHorns1",
+    "msb": 8,
+    "lsb": 1,
+    "pc_display": 57,
+    "pc_midi": 56,
+    "bank_label": "MSB 008 / LSB 001 / PC 057",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 90,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mp"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "attack"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "scoop"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "shake"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "fall mf"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "fall f"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "doit"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_2_57_pophorns2",
+    "name": "PopHorns2",
+    "msb": 8,
+    "lsb": 2,
+    "pc_display": 57,
+    "pc_midi": 56,
+    "bank_label": "MSB 008 / LSB 002 / PC 057",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 100,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mp"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 70,
+        "articulation": "sus ff"
+      },
+      {
+        "vel_min": 71,
+        "vel_max": 80,
+        "articulation": "legato p"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "legato mp"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 100,
+        "articulation": "legato mf"
+      },
+      {
+        "vel_min": 101,
+        "vel_max": 110,
+        "articulation": "shake"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "fall"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "doit"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_13_mandolin",
+    "name": "Mandolin",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 13,
+    "pc_midi": 12,
+    "bank_label": "MSB 008 / LSB 004 / PC 013",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_14_uklelethumbdown",
+    "name": "UkleleThumbDown",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 14,
+    "pc_midi": 13,
+    "bank_label": "MSB 008 / LSB 000 / PC 014",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "S1-3 soft",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "S1-3 soft/med",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "S1-3 med",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "S1-3 dead",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "S1-3 mute",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "S1-3 hammer",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "S1-3 harmonics",
+        "element": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "S4 soft",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "S4 soft/med",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "S4 med",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "S4 dead",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "S4 mute",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "S4 hammer",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "S4 harmonics",
+        "element": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Note 60 - 95",
+        "note_min": 60,
+        "note_max": 95,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "S1-3 soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "S1-3 soft/med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "S1-3 med"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "S1-3 dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "S1-3 mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "S1-3 hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide up"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "S1-3 harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Note 0- 71",
+        "note_min": 0,
+        "note_max": 71,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "S4 soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "S4 soft/med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "S4 med"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "S4 dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "S4 mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "S4 hammer"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "S4 harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_11_2_steelacousticfinger",
+    "name": "SteelAcousticFinger",
+    "msb": 8,
+    "lsb": 11,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 011 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "finger soft/med"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "finger med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "finger hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_12_2_steelacthumbpick",
+    "name": "SteelAcThumbPick",
+    "msb": 8,
+    "lsb": 12,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 012 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "finger soft/med",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "finger med",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "finger hard",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "finger dead",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "finger mute",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "finger hammer",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "finger harmonics",
+        "element": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "thmb pick soft/med",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "thmb pick med",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "thmb pick hard",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "thmb pick dead",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "thmb pick mute",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "thmb pick hammer",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "thmb harmonics",
+        "element": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Note 52 - 95",
+        "note_min": 52,
+        "note_max": 95,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "finger soft/med"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "finger med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "finger hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "finger dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "finger mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "finger hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide up"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "finger harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Note 0 - 51",
+        "note_min": 0,
+        "note_max": 51,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "thmb pick soft/med"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "thmb pick med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "thmb pick hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "thmb pick dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "thmb pick mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "thmb pick hammer"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "thmb harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_18_activebassfingharm",
+    "name": "ActiveBassFingHarm",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 18,
+    "pc_midi": 17,
+    "bank_label": "MSB 008 / LSB 004 / PC 018",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_18_activebassfingslap",
+    "name": "ActiveBassFingSlap",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 18,
+    "pc_midi": 17,
+    "bank_label": "MSB 008 / LSB 005 / PC 018",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "slap"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_3_19_activebasspick",
+    "name": "ActiveBassPick",
+    "msb": 8,
+    "lsb": 3,
+    "pc_display": 19,
+    "pc_midi": 18,
+    "bank_label": "MSB 008 / LSB 003 / PC 019",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "mute soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "mute hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_19_activebasspickopen",
+    "name": "ActiveBassPickOpen",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 19,
+    "pc_midi": 18,
+    "bank_label": "MSB 008 / LSB 004 / PC 019",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 80,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_19_activebasspickmute",
+    "name": "ActiveBassPickMute",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 19,
+    "pc_midi": 18,
+    "bank_label": "MSB 008 / LSB 005 / PC 019",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 1,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 60,
+        "articulation": "mute soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "mute hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 120,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_3_18_activebassfinghmron",
+    "name": "ActiveBassFingHmrOn",
+    "msb": 8,
+    "lsb": 3,
+    "pc_display": 18,
+    "pc_midi": 17,
+    "bank_label": "MSB 008 / LSB 003 / PC 018",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 80,
+        "articulation": "finger mute"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "open hammer on"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "mute hammer on"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_2_19_activebasspickhmron",
+    "name": "ActiveBassPickHmrOn",
+    "msb": 8,
+    "lsb": 2,
+    "pc_display": 19,
+    "pc_midi": 18,
+    "bank_label": "MSB 008 / LSB 002 / PC 019",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "pick soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "pick hard"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "pick mute soft"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "pick mute hard"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 90,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "open hammer on"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "mute hammer on"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_0_21_activebassslap",
+    "name": "ActiveBassSlap",
+    "msb": 8,
+    "lsb": 0,
+    "pc_display": 21,
+    "pc_midi": 20,
+    "bank_label": "MSB 008 / LSB 000 / PC 021",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "thumb -> B2 -> pop med"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "thumb -> C#1 -> pop med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "thumb -> C#1 -> pop hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "thumb dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "pop dead"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "thumb hammer on \n-> B2 -> \npop hammer on"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "thumb hammer on\n -> C#1 ->\n pop hammer on"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "SE",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_10_2_d_folkguitar",
+    "name": "D-FolkGuitar",
+    "msb": 8,
+    "lsb": 10,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 010 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_13_2_d_hardfolktwin1",
+    "name": "D&HardFolkTwin1",
+    "msb": 8,
+    "lsb": 13,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 013 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide up"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_14_2_d_warmfolktwin1",
+    "name": "D&WarmFolkTwin1",
+    "msb": 8,
+    "lsb": 14,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 014 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide up"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_15_2_d_hardfolktwin2",
+    "name": "D&HardFolkTwin2",
+    "msb": 8,
+    "lsb": 15,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 015 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide up"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(HardFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_16_2_d_warmfolktwin2",
+    "name": "D&WarmFolkTwin2",
+    "msb": 8,
+    "lsb": 16,
+    "pc_display": 2,
+    "pc_midi": 1,
+    "bank_label": "MSB 008 / LSB 016 / PC 002",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide up",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "soft",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "med",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "hard",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 67,
+        "articulation": "dead p",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 68,
+        "vel_max": 75,
+        "articulation": "dead f",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 83,
+        "articulation": "mute soft",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 83,
+        "vel_max": 90,
+        "articulation": "mute mf",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "harmonics",
+        "element": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Element1(DFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 75,
+            "articulation": "dead"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 90,
+            "articulation": "mute"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide up"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      },
+      {
+        "label": "Element2(WarmFolk)",
+        "note_min": 0,
+        "note_max": 83,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "soft"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "med"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "hard"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 67,
+            "articulation": "dead p"
+          },
+          {
+            "vel_min": 68,
+            "vel_max": 75,
+            "articulation": "dead f"
+          },
+          {
+            "vel_min": 76,
+            "vel_max": 83,
+            "articulation": "mute soft"
+          },
+          {
+            "vel_min": 83,
+            "vel_max": 90,
+            "articulation": "mute mf"
+          },
+          {
+            "vel_min": 91,
+            "vel_max": 105,
+            "articulation": "hammer"
+          },
+          {
+            "vel_min": 106,
+            "vel_max": 120,
+            "articulation": "slide"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "harmonics"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_3_49_kinosmall",
+    "name": "KinoSmall",
+    "msb": 8,
+    "lsb": 3,
+    "pc_display": 49,
+    "pc_midi": 48,
+    "bank_label": "MSB 008 / LSB 003 / PC 049",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_49_kinosmallcomp",
+    "name": "KinoSmallComp",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 49,
+    "pc_midi": 48,
+    "bank_label": "MSB 008 / LSB 004 / PC 049",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_49_kinosmallcompoctcb",
+    "name": "KinoSmallCompOctCb",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 49,
+    "pc_midi": 48,
+    "bank_label": "MSB 008 / LSB 005 / PC 049",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "octave shifted Cb p",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "octave shifted Cb mf",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "octave shifted Cb f",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "octave shifted Cb legato",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "oct shifted Cb spiccato mf",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "oct shifted Cb spiccato f",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "oct shifted Cb tremolo",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "p"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "mf"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "f"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 80,
+            "articulation": "legato"
+          },
+          {
+            "vel_min": 81,
+            "vel_max": 95,
+            "articulation": "spiccato mf"
+          },
+          {
+            "vel_min": 96,
+            "vel_max": 110,
+            "articulation": "spiccato f"
+          },
+          {
+            "vel_min": 111,
+            "vel_max": 120,
+            "articulation": "tremolo"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "glissando down"
+          }
+        ]
+      },
+      {
+        "label": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "octave shifted Cb p"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "octave shifted Cb mf"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "octave shifted Cb f"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 80,
+            "articulation": "octave shifted Cb legato"
+          },
+          {
+            "vel_min": 81,
+            "vel_max": 95,
+            "articulation": "oct shifted Cb spiccato mf"
+          },
+          {
+            "vel_min": 96,
+            "vel_max": 110,
+            "articulation": "oct shifted Cb spiccato f"
+          },
+          {
+            "vel_min": 111,
+            "vel_max": 120,
+            "articulation": "oct shifted Cb tremolo"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "glissando down"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_2_50_kinolarge",
+    "name": "KinoLarge",
+    "msb": 8,
+    "lsb": 2,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 002 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_3_50_kinolargecomp",
+    "name": "KinoLargeComp",
+    "msb": 8,
+    "lsb": 3,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 003 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_4_50_kinolargeoctcb",
+    "name": "KinoLargeOctCb",
+    "msb": 8,
+    "lsb": 4,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 004 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "octave shifted Cb p",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "octave shifted Cb mf",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "octave shifted Cb f",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "octave shifted Cb legato",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "oct shifted Cb spiccato mf",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "oct shifted Cb spiccato f",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "oct shifted Cb tremolo",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "p"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "mf"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "f"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 80,
+            "articulation": "legato"
+          },
+          {
+            "vel_min": 81,
+            "vel_max": 95,
+            "articulation": "spiccato mf"
+          },
+          {
+            "vel_min": 96,
+            "vel_max": 110,
+            "articulation": "spiccato f"
+          },
+          {
+            "vel_min": 111,
+            "vel_max": 120,
+            "articulation": "tremolo"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "glissando down"
+          }
+        ]
+      },
+      {
+        "label": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "octave shifted Cb p"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "octave shifted Cb mf"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "octave shifted Cb f"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 80,
+            "articulation": "octave shifted Cb legato"
+          },
+          {
+            "vel_min": 81,
+            "vel_max": 95,
+            "articulation": "oct shifted Cb spiccato mf"
+          },
+          {
+            "vel_min": 96,
+            "vel_max": 110,
+            "articulation": "oct shifted Cb spiccato f"
+          },
+          {
+            "vel_min": 111,
+            "vel_max": 120,
+            "articulation": "oct shifted Cb tremolo"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "glissando down"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_5_50_kinolargeambioctcb",
+    "name": "KinoLargeAmbiOctCb",
+    "msb": 8,
+    "lsb": 5,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 005 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down",
+        "element": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "octave shifted Cb p",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "octave shifted Cb mf",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "octave shifted Cb f",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "octave shifted Cb legato",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "oct shifted Cb spiccato mf",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "oct shifted Cb spiccato f",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "oct shifted Cb tremolo",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down",
+        "element": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35
+      }
+    ],
+    "elements_or_splits": [
+      {
+        "label": "Note 36 - 95",
+        "note_min": 36,
+        "note_max": 95,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "p"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "mf"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "f"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 80,
+            "articulation": "legato"
+          },
+          {
+            "vel_min": 81,
+            "vel_max": 95,
+            "articulation": "spiccato mf"
+          },
+          {
+            "vel_min": 96,
+            "vel_max": 110,
+            "articulation": "spiccato f"
+          },
+          {
+            "vel_min": 111,
+            "vel_max": 120,
+            "articulation": "tremolo"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "glissando down"
+          }
+        ]
+      },
+      {
+        "label": "Note 0 - 35",
+        "note_min": 0,
+        "note_max": 35,
+        "velocity_layers": [
+          {
+            "vel_min": 1,
+            "vel_max": 20,
+            "articulation": "octave shifted Cb p"
+          },
+          {
+            "vel_min": 21,
+            "vel_max": 40,
+            "articulation": "octave shifted Cb mf"
+          },
+          {
+            "vel_min": 41,
+            "vel_max": 60,
+            "articulation": "octave shifted Cb f"
+          },
+          {
+            "vel_min": 61,
+            "vel_max": 80,
+            "articulation": "octave shifted Cb legato"
+          },
+          {
+            "vel_min": 81,
+            "vel_max": 95,
+            "articulation": "oct shifted Cb spiccato mf"
+          },
+          {
+            "vel_min": 96,
+            "vel_max": 110,
+            "articulation": "oct shifted Cb spiccato f"
+          },
+          {
+            "vel_min": 111,
+            "vel_max": 120,
+            "articulation": "oct shifted Cb tremolo"
+          },
+          {
+            "vel_min": 121,
+            "vel_max": 127,
+            "articulation": "glissando down"
+          }
+        ]
+      }
+    ],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_6_49_kinosmallambi",
+    "name": "KinoSmallAmbi",
+    "msb": 8,
+    "lsb": 6,
+    "pc_display": 49,
+    "pc_midi": 48,
+    "bank_label": "MSB 008 / LSB 006 / PC 049",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_6_50_kinolargeambi",
+    "name": "KinoLargeAmbi",
+    "msb": 8,
+    "lsb": 6,
+    "pc_display": 50,
+    "pc_midi": 49,
+    "bank_label": "MSB 008 / LSB 006 / PC 050",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 120,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "p"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "mf"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "f"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 80,
+        "articulation": "legato"
+      },
+      {
+        "vel_min": 81,
+        "vel_max": 95,
+        "articulation": "spiccato mf"
+      },
+      {
+        "vel_min": 96,
+        "vel_max": 110,
+        "articulation": "spiccato f"
+      },
+      {
+        "vel_min": 111,
+        "vel_max": 120,
+        "articulation": "tremolo"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "glissando down"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_10_4_60svintage",
+    "name": "60sVintage",
+    "msb": 8,
+    "lsb": 10,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 010 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 60,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "open hard"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  },
+  {
+    "id": "megavoice_8_11_4_60svintageslap",
+    "name": "60sVintageSlap",
+    "msb": 8,
+    "lsb": 11,
+    "pc_display": 4,
+    "pc_midi": 3,
+    "bank_label": "MSB 008 / LSB 011 / PC 004",
+    "safe_max_note_below_c6": 83,
+    "safe_open_velocity_max": 40,
+    "velocity_layers": [
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "open soft"
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 40,
+        "articulation": "open med"
+      },
+      {
+        "vel_min": 41,
+        "vel_max": 60,
+        "articulation": "slap"
+      },
+      {
+        "vel_min": 61,
+        "vel_max": 75,
+        "articulation": "dead"
+      },
+      {
+        "vel_min": 76,
+        "vel_max": 90,
+        "articulation": "mute"
+      },
+      {
+        "vel_min": 91,
+        "vel_max": 105,
+        "articulation": "hammer"
+      },
+      {
+        "vel_min": 106,
+        "vel_max": 120,
+        "articulation": "slide"
+      },
+      {
+        "vel_min": 121,
+        "vel_max": 127,
+        "articulation": "pick harmonics"
+      }
+    ],
+    "elements_or_splits": [],
+    "high_note_sfx": [
+      {
+        "vel_min": 1,
+        "vel_max": 127,
+        "articulation": "strum noise",
+        "note_range_label": "C6 and higher",
+        "note_min": 84,
+        "note_max": 107
+      },
+      {
+        "vel_min": 1,
+        "vel_max": 20,
+        "articulation": "SE",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      },
+      {
+        "vel_min": 21,
+        "vel_max": 127,
+        "articulation": "fret noise",
+        "note_range_label": "C8 and higher",
+        "note_min": 108,
+        "note_max": 127
+      }
+    ],
+    "source_sheet": "MegaVoice Map SX920"
+  }
+]
