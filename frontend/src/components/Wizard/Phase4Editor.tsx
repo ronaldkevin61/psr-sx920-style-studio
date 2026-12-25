@@ -1,7 +1,8 @@
 /**
- * Phase 4 — Practical Arranger Editor with 1-tap Expand Wide Mode,
- * A/B Toggle (Original vocal-free stems vs. Synthesized MIDI),
- * 16/32-step Drum Sequencer, Touch Piano Roll, and Chord-per-Bar Override strip.
+ * Phase 4 — Real Basic Pitch ONNX / Spectral Transcription & Arranger Editor.
+ * Genuine A/B Compare Toggle switching live between:
+ *   A · Original Vocal-Free Song Slice (exact bars from user's real song!)
+ *   B · Transcribed MIDI (SpessaSynth / IndianKit / USB PSR-SX920!)
  */
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
@@ -46,9 +47,12 @@ import {
 export interface Phase4EditorProps {
   project: WizardProject;
   backendConnected: boolean;
+  hasAudioSource: boolean;
   busy: boolean;
   isWideEditor: boolean;
   outputMode: "browser" | "midi" | "both";
+  vocalFreeBuffer?: AudioBuffer | null;
+  vocalFreeUrl?: string | null;
   onToggleWideEditor: () => void;
   onTranscribeStems: () => void;
   onUpdatePhase4: (patch: Partial<Phase4State>) => void;
@@ -59,9 +63,12 @@ export interface Phase4EditorProps {
 export const Phase4Editor: React.FC<Phase4EditorProps> = ({
   project,
   backendConnected,
+  hasAudioSource,
   busy,
   isWideEditor,
   outputMode,
+  vocalFreeBuffer = null,
+  vocalFreeUrl = null,
   onToggleWideEditor,
   onTranscribeStems,
   onUpdatePhase4,
@@ -72,7 +79,12 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
   const [selectedChannel, setSelectedChannel] = useState<number>(8);
   const [abMode, setAbMode] = useState<"midi" | "stems">("midi");
   const [auditioning, setAuditioning] = useState(false);
+
   const engineRef = useRef<ArrangerEngine | null>(null);
+  const audioCtxRef = useRef<AudioContext | null>(null);
+  const srcNodeRef = useRef<AudioBufferSourceNode | null>(null);
+  const htmlAudioRef = useRef<HTMLAudioElement | null>(null);
+  const sliceTimerRef = useRef<number | null>(null);
 
   const p1 = project.phase1;
   const p3 = project.phase3;
@@ -84,6 +96,22 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
   const bars = Math.max(1, activeSecMeta.bars);
   const tpb = ticksPerBar(p1.time_sig_num || 4, p1.time_sig_denom || 4, DEFAULT_PPQ);
   const secLenTicks = bars * tpb;
+
+  const beatDurSec = (60 / Math.max(30, p1.bpm || 120)) * (4 / Math.max(1, p1.time_sig_denom || 4));
+  const barDurSec = beatDurSec * Math.max(1, p1.time_sig_num || 4);
+  const sliceStartSec = Math.max(0, (p1.beat1_offset_sec || 0) + activeSecMeta.start_bar * barDurSec);
+  const sliceEndSec = sliceStartSec + bars * barDurSec;
+  const hasRealVocalFreeAudio = Boolean(vocalFreeBuffer || vocalFreeUrl);
+
+  const totalNotes = useMemo(() => {
+    let sum = 0;
+    for (const chMap of Object.values(p4.section_notes ?? {})) {
+      for (const list of Object.values(chMap ?? {})) {
+        sum += list.length;
+      }
+    }
+    return sum;
+  }, [p4.section_notes]);
 
   const channelsMap = useMemo(() => {
     const map = new Map<number, ChannelSetup>();
@@ -101,22 +129,42 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
   const melodicCh = isDrumChannel ? 10 : selectedChannel;
   const melodicNotes = activeSecNotes[String(melodicCh)] ?? [];
 
-  useEffect(() => {
-    return () => {
-      engineRef.current?.stop();
-    };
-  }, []);
-
-  const stopAudition = () => {
+  const stopAllPlayback = () => {
     engineRef.current?.stop();
+    if (sliceTimerRef.current != null) {
+      window.clearInterval(sliceTimerRef.current);
+      sliceTimerRef.current = null;
+    }
+    if (srcNodeRef.current) {
+      try {
+        srcNodeRef.current.stop();
+        srcNodeRef.current.disconnect();
+      } catch {
+        // Ignore already-stopped errors.
+      }
+      srcNodeRef.current = null;
+    }
+    if (htmlAudioRef.current) {
+      htmlAudioRef.current.pause();
+    }
     setAuditioning(false);
   };
 
-  const toggleAudition = () => {
-    if (auditioning) {
-      stopAudition();
-      return;
-    }
+  useEffect(() => {
+    return () => {
+      stopAllPlayback();
+      if (htmlAudioRef.current) {
+        htmlAudioRef.current.src = "";
+        htmlAudioRef.current = null;
+      }
+      if (audioCtxRef.current && audioCtxRef.current.state !== "closed") {
+        audioCtxRef.current.close().catch(() => {});
+      }
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const startMidiPlayback = () => {
     const preview = buildSectionPreviewStyle(project, selectedSection);
     const eng = engineRef.current ?? new ArrangerEngine();
     engineRef.current = eng;
@@ -131,6 +179,93 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
     eng.selectSection("Main A");
     eng.start();
     setAuditioning(true);
+  };
+
+  const startStemSlicePlayback = () => {
+    if (vocalFreeBuffer) {
+      try {
+        const Ctx =
+          window.AudioContext ||
+          (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtxRef.current || audioCtxRef.current.state === "closed") {
+          audioCtxRef.current = new Ctx();
+        }
+        const ctx = audioCtxRef.current;
+        if (ctx.state === "suspended") ctx.resume().catch(() => {});
+        const maxDur = vocalFreeBuffer.duration;
+        const loopA = Math.max(0, Math.min(maxDur - 0.1, sliceStartSec));
+        const loopB = Math.max(loopA + 0.1, Math.min(maxDur, sliceEndSec));
+
+        const src = ctx.createBufferSource();
+        src.buffer = vocalFreeBuffer;
+        src.loop = true;
+        src.loopStart = loopA;
+        src.loopEnd = loopB;
+        src.connect(ctx.destination);
+        src.start(0, loopA);
+        srcNodeRef.current = src;
+        setAuditioning(true);
+      } catch {
+        stopAllPlayback();
+      }
+      return;
+    }
+
+    if (vocalFreeUrl) {
+      let el = htmlAudioRef.current;
+      if (!el || el.dataset.src !== vocalFreeUrl) {
+        el = new Audio(vocalFreeUrl);
+        el.preload = "auto";
+        el.dataset.src = vocalFreeUrl;
+        htmlAudioRef.current = el;
+      }
+      try {
+        el.currentTime = sliceStartSec;
+      } catch {
+        // Wait for metadata.
+      }
+      el.play().catch(() => {});
+      sliceTimerRef.current = window.setInterval(() => {
+        if (!htmlAudioRef.current) return;
+        if (
+          htmlAudioRef.current.currentTime >= sliceEndSec ||
+          htmlAudioRef.current.currentTime < sliceStartSec - 0.05
+        ) {
+          htmlAudioRef.current.currentTime = sliceStartSec;
+        }
+      }, 60);
+      setAuditioning(true);
+      return;
+    }
+
+    // No vocal-free audio available (e.g. .mid/.sty import) -> fall back to MIDI.
+    startMidiPlayback();
+  };
+
+  const toggleAudition = () => {
+    if (auditioning) {
+      stopAllPlayback();
+      return;
+    }
+    if (abMode === "stems" && hasRealVocalFreeAudio) {
+      startStemSlicePlayback();
+    } else {
+      startMidiPlayback();
+    }
+  };
+
+  const switchAbMode = (nextMode: "midi" | "stems") => {
+    const wasPlaying = auditioning;
+    if (wasPlaying) stopAllPlayback();
+    setAbMode(nextMode);
+    if (wasPlaying) {
+      if (nextMode === "stems" && hasRealVocalFreeAudio) {
+        startStemSlicePlayback();
+      } else {
+        startMidiPlayback();
+      }
+    }
   };
 
   const handleApplyQuantize = () => {
@@ -157,7 +292,6 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
       chord_overrides: { ...p4.chord_overrides, [selectedSection]: secOverrides },
     });
 
-    // Instant re-normalize melodic notes inside this bar to C reference using newly chosen source chord.
     const barStart = barIdx * tpb;
     const barEnd = barStart + tpb;
     if (prev.root === root && prev.chord_type === chordType) return;
@@ -182,12 +316,14 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
     }
   };
 
+  const engineLabel = p4.engine_used || (backendConnected ? "basic-pitch-backend" : "ready");
+
   return (
     <>
       {/* Top Toolbar: Section Picker + Expand Wide + A/B + Audition */}
       <section className="wz-panel">
         <div className="wz-panel-header">
-          <h3 className="wz-panel-title">4. Arranger Editor</h3>
+          <h3 className="wz-panel-title">4. Transcribe & Arranger Editor</h3>
           <div className="wz-row-nowrap">
             <button
               id="wizard-expand-editor"
@@ -200,14 +336,44 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
               {isWideEditor ? "Phone View" : "Expand Wide"}
             </button>
             <button
+              id="wizard-phase4-audition"
               type="button"
               className={`wz-btn wz-btn-sm ${auditioning ? "wz-btn-emerald" : ""}`}
               onClick={toggleAudition}
             >
               {auditioning ? <Square size={12} /> : <Play size={12} />}
-              {auditioning ? "Stop" : "Audition"}
+              {auditioning ? "Stop" : abMode === "stems" && hasRealVocalFreeAudio ? "Play A" : "Play B"}
             </button>
           </div>
+        </div>
+
+        {/* Real Transcription Status Row */}
+        <div className="wz-row" style={{ justifyContent: "space-between" }}>
+          <div className="wz-row-nowrap">
+            <span
+              id="wizard-transcribe-engine"
+              className={`wz-badge ${
+                p4.engine_used?.includes("onnx") ? "wz-badge-emerald" : "wz-badge-cyan"
+              }`}
+            >
+              Engine: {engineLabel}
+            </span>
+            <span id="wizard-total-notes" className="wz-badge wz-badge-amber">
+              {totalNotes} notes
+            </span>
+          </div>
+
+          {(hasAudioSource || backendConnected) && (
+            <button
+              id="wizard-transcribe-btn"
+              type="button"
+              className="wz-btn wz-btn-xs wz-btn-amber"
+              disabled={busy}
+              onClick={onTranscribeStems}
+            >
+              <RefreshCw size={12} /> {totalNotes > 0 ? "Re-Transcribe" : "Transcribe MIDI"}
+            </button>
+          )}
         </div>
 
         {/* Section pills */}
@@ -217,7 +383,10 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
               key={secName}
               type="button"
               className={`wz-pill ${secName === selectedSection ? "wz-pill-active" : ""}`}
-              onClick={() => setSelectedSection(secName)}
+              onClick={() => {
+                if (auditioning) stopAllPlayback();
+                setSelectedSection(secName);
+              }}
               title={sectionDisplayName(secName)}
             >
               {shortSectionLabel(secName)}
@@ -225,43 +394,45 @@ export const Phase4Editor: React.FC<Phase4EditorProps> = ({
           ))}
         </div>
 
-        {/* A/B Toggle + Optional Re-transcribe */}
+        {/* Genuine A/B Compare Toggle */}
         <div className="wz-row" style={{ justifyContent: "space-between" }}>
           <div className="wz-row-nowrap">
             <button
-              type="button"
-              className={`wz-btn wz-btn-xs ${abMode === "midi" ? "wz-btn-active" : ""}`}
-              onClick={() => setAbMode("midi")}
-            >
-              B · Synth MIDI
-            </button>
-            <button
+              id="wizard-ab-stems"
               type="button"
               className={`wz-btn wz-btn-xs ${abMode === "stems" ? "wz-btn-amber" : ""}`}
-              onClick={() => setAbMode("stems")}
+              disabled={!hasRealVocalFreeAudio}
+              onClick={() => switchAbMode("stems")}
+              title={
+                hasRealVocalFreeAudio
+                  ? "Listen to the exact original vocal-free song slice"
+                  : "Available for audio/link/mic sources after stem separation"
+              }
             >
-              A · Stems (No Vocals)
+              A · Original (No Vocals)
+            </button>
+            <button
+              id="wizard-ab-midi"
+              type="button"
+              className={`wz-btn wz-btn-xs ${abMode === "midi" ? "wz-btn-active" : ""}`}
+              onClick={() => switchAbMode("midi")}
+              title="Listen to the transcribed MIDI via SpessaSynth / IndianKit / USB PSR-SX920"
+            >
+              B · Transcribed MIDI
             </button>
           </div>
-          {backendConnected && (
-            <button
-              type="button"
-              className="wz-btn wz-btn-xs"
-              disabled={busy}
-              onClick={onTranscribeStems}
-            >
-              <RefreshCw size={12} /> Transcribe MIDI
-            </button>
-          )}
+          <span className="wz-badge">
+            B{activeSecMeta.start_bar + 1}–{activeSecMeta.start_bar + bars}
+          </span>
         </div>
 
-        {abMode === "stems" && (
+        {abMode === "stems" && hasRealVocalFreeAudio && (
           <div className="wz-banner wz-banner-warn">
             <span className="wz-banner-body">
-              A/B Stem Compare active —{" "}
-              {backendConnected
-                ? "vocals excluded. Tap Audition in Phase 2 or switch back to B · Synth MIDI to edit notes."
-                : "Static Mobile Mode uses synthesized MIDI previews for A/B comparison."}
+              <strong>A · Original Song (No Vocals)</strong> — looping bars{" "}
+              {activeSecMeta.start_bar + 1}–{activeSecMeta.start_bar + bars} (
+              {sliceStartSec.toFixed(1)}s–{sliceEndSec.toFixed(1)}s). Tap{" "}
+              <strong>B · Transcribed MIDI</strong> anytime to compare live!
             </span>
           </div>
         )}

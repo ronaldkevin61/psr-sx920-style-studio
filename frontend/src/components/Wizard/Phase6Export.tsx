@@ -154,7 +154,15 @@ export const Phase6Export: React.FC<Phase6ExportProps> = ({
             <div className="wz-banner wz-banner-success">
               <CheckCircle2 size={15} style={{ flexShrink: 0, marginTop: 1 }} />
               <span className="wz-banner-body">
-                All PSR-SX920 SFF2 checks passed (0 hanging notes, valid <code>Fill In BA</code> marker, XG System On, CASM & OTSc verified).
+                All PSR-SX920 SFF2 checks passed (0 hanging notes, valid <code>Fill In BA</code> marker, XG System On SysEx, CASM & OTSc verified).
+              </span>
+            </div>
+          )}
+          {Number(stats.total_notes ?? stats.note_on_count ?? 0) === 0 && (
+            <div className="wz-banner wz-banner-warn">
+              <AlertTriangle size={15} style={{ flexShrink: 0, marginTop: 1 }} />
+              <span className="wz-banner-body">
+                Total notes is 0 — go back to Phase 4 and run <strong>Transcribe MIDI</strong> so your style contains real notes from your song.
               </span>
             </div>
           )}

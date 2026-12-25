@@ -158,14 +158,18 @@ export const Phase5Voices: React.FC<Phase5VoicesProps> = ({
             ))}
           </select>
           <button
+            id="wizard-phase5-suggest"
             type="button"
             className="wz-btn wz-btn-amber"
             disabled={busy}
             onClick={() => onAiSuggest(p5.genre)}
           >
-            <Sparkles size={14} /> {backendConnected ? "AI Suggest" : "Smart Preset"}
+            <Sparkles size={14} /> {backendConnected ? "AI Suggest" : "Auto-Assign DB"}
           </button>
         </div>
+        <span className="wz-input-hint">
+          Assigns verified PSR-SX920 voices/kits, extracted stem CC7/CC10/CC91 mix values, SFF GE Guitar rules, MegaVoice velocity safety clamping, and OTS 1–4.
+        </span>
       </section>
 
       {/* 8-Channel Rack */}

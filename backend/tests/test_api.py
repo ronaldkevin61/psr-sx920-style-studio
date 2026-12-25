@@ -170,6 +170,9 @@ def test_demo_project_create_compile_and_export(client: TestClient) -> None:
     assert sx_resp.status_code == 200
     assert sx_resp.json()["validation_report"]["valid"] is True
 
+    # Demo project has no ingested audio WAV
+    assert client.get(f"/api/projects/{pid}/audio.wav").status_code == 404
+
     # Delete cleanly
     assert client.delete(f"/api/projects/{pid}").status_code == 200
     assert client.get(f"/api/projects/{pid}").status_code == 404
@@ -184,6 +187,17 @@ def test_full_phase1_to_phase6_pipeline_with_strict_409_gates(client: TestClient
     )
     assert create_resp.status_code == 201
     pid = create_resp.json()["id"]
+
+    # Range-capable source audio WAV endpoint
+    audio_resp = client.get(
+        f"/api/projects/{pid}/audio.wav",
+        headers={"Range": "bytes=0-1023"},
+    )
+    assert audio_resp.status_code == 206
+    assert len(audio_resp.content) == 1024
+    assert audio_resp.headers.get("accept-ranges") == "bytes"
+    assert audio_resp.headers.get("content-range", "").startswith("bytes 0-1023/")
+    assert audio_resp.headers.get("content-type", "").startswith("audio/wav")
 
     # WebSocket connection sanity check
     with client.websocket_connect(f"/ws/projects/{pid}") as ws:

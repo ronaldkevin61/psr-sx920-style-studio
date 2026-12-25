@@ -1,26 +1,42 @@
 /**
- * PSR-SX920 Style Studio — Dual-Mode 6-Phase Gated Creation Wizard.
+ * PSR-SX920 Style Studio — Zero-Demo Real On-Device AI & Backend 6-Phase Creation Wizard.
  *
- * Works seamlessly BOTH:
- * - Connected to the FastAPI Python AI Backend (Demucs, Basic-Pitch ONNX, yt-dlp, WS progress, HTTP 409 gates)
- * - Standalone on Static Hosting / GitHub Pages (Mobile Mode: Demo `.S920.sty`, client-side `.sty`/`.mid` parse,
- *   16/32-step Drum Grid, Piano Roll, full PSR-SX920 Voice/CASM/OTS assignment, `writeSff2` + `validateSff2Client`!).
+ * - Standalone (On-Device AI, Free): Spotify Basic Pitch ONNX + Real 10-Stem Mid/Side & HPSS DSP
+ *   + Autocorrelation BPM + 35-Chord Chromagram + Real CORS Audio/YouTube Fetcher + Live Mic Recording!
+ * - Connected (Full AI Backend): GPU Demucs htdemucs_6s + yt-dlp + FastAPI Range-capable audio + WS progress!
+ * ZERO demo buttons, ZERO fake drum-loop stems, ZERO disabled inputs!
  */
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { Check, Info, Lock, X } from "lucide-react";
+import { Check, Cpu, Lock, X } from "lucide-react";
 import {
   apiFetch,
   buildApiUrl,
   buildWsUrl,
-  createProjectFromDemo,
   getProject,
   getProjectExportUrl,
   triggerFileDownload,
 } from "../../api/client";
+import {
+  ALL_BROWSER_STEM_NAMES,
+  analyzeAudioInBrowser,
+  decodeAudioFileInBrowser,
+  detectSectionsInBrowser,
+  encodeStereoWav,
+  separateStemsInBrowser,
+  type BrowserAnalysisResult,
+  type BrowserSeparationResult,
+  type StereoPcm,
+} from "../../engine/browserAudioPipeline";
+import { transcribeProjectSectionsInBrowser } from "../../engine/browserMidiTranscriber";
+import { fetchAudioFromUrlInBrowser } from "../../engine/browserUrlFetcher";
 import { parseMidi, parseSff2 } from "../../engine/sff2Parser";
 import { validateSff2Client, writeMidi, writeSff2 } from "../../engine/sff2Writer";
-import { createDefaultCasmRule, type ChannelSetup, type StyleDocument } from "../../engine/types";
+import {
+  createDefaultCasmRule,
+  type ChannelSetup,
+  type StyleDocument,
+} from "../../engine/types";
 import { spessaAudioEngine } from "../../engine/spessaAudioEngine";
 import { webMidiEngine } from "../../engine/webMidiEngine";
 import {
@@ -34,7 +50,7 @@ import { Phase4Editor } from "./Phase4Editor";
 import { Phase5Voices, type VoicePickerTarget } from "./Phase5Voices";
 import { Phase6Export } from "./Phase6Export";
 import {
-  buildSimulatedStems,
+  computeMidiActivityPeaks,
   createDefaultChannels,
   createDefaultOtsPresets,
   createEmptyDefaultEffects,
@@ -42,13 +58,13 @@ import {
   defaultSectionMappings,
   smartSuggestVoices,
   styleDocToWizardProject,
-  synthesizeDemoWaveform,
   wizardProjectToStyleDocument,
   type Phase1State,
   type Phase2State,
   type Phase4State,
   type Phase5State,
   type SectionMapping,
+  type StemMetadata,
   type WizardNote,
   type WizardProject,
 } from "./wizardTypes";
@@ -81,7 +97,7 @@ interface BannerNotice {
   text: string;
 }
 
-interface WsProgress {
+interface ProgressState {
   phase: number;
   stage: string;
   percent: number;
@@ -89,10 +105,34 @@ interface WsProgress {
   status: string;
 }
 
-function getBaseUrl(): string {
-  const env = import.meta.env as { BASE_URL?: string } | undefined;
-  const base = env?.BASE_URL ?? "./";
-  return base.endsWith("/") ? base : `${base}/`;
+function safeSlug(name: string): string {
+  return (
+    name
+      .trim()
+      .replace(/[^a-zA-Z0-9_-]+/g, "_")
+      .replace(/^_+|_+$/g, "") || "PSR_SX920_Style"
+  );
+}
+
+function readCustomPipedUrl(): string | undefined {
+  try {
+    const val = window.localStorage.getItem("psr_sx920_piped_url")?.trim();
+    return val || undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+function isAudioSourceType(src: WizardProject["source_type"]): boolean {
+  return src === "audio" || src === "youtube" || src === "url" || src === "mic";
+}
+
+function mapSourceType(raw: unknown): WizardProject["source_type"] {
+  const s = String(raw ?? "");
+  if (s === "audio" || s === "youtube" || s === "url" || s === "mic" || s === "midi" || s === "sty") {
+    return s;
+  }
+  return "audio";
 }
 
 /** Safely normalize raw backend JSON project dict into a complete WizardProject shape. */
@@ -104,6 +144,8 @@ function normalizeBackendProject(raw: Record<string, unknown>): WizardProject {
   const p4 = (raw.phase4 as Partial<Phase4State>) ?? {};
   const p5 = (raw.phase5 as Partial<Phase5State>) ?? {};
   const p6 = (raw.phase6 as Record<string, unknown>) ?? {};
+
+  const sourceType = mapSourceType(raw.source_type);
 
   const channels: ChannelSetup[] =
     Array.isArray(p5.channels) && p5.channels.length > 0
@@ -127,12 +169,14 @@ function normalizeBackendProject(raw: Record<string, unknown>): WizardProject {
   const peaks =
     rawPeaks && Array.isArray(rawPeaks.maxs) && rawPeaks.maxs.length > 0
       ? rawPeaks
-      : synthesizeDemoWaveform(p4.section_notes ?? base.phase4.section_notes, sections, totalBars, bpm, tsNum, tsDenom);
+      : sourceType === "midi" || sourceType === "sty"
+        ? computeMidiActivityPeaks(p4.section_notes ?? base.phase4.section_notes, sections, totalBars, bpm, tsNum, tsDenom)
+        : { mins: [], maxs: [], duration_sec: Number(p1.duration_sec || 0), buckets: 512 };
 
   return {
     id: String(raw.id || base.id),
     name: String(raw.name || base.name),
-    source_type: (raw.source_type as WizardProject["source_type"]) ?? "audio",
+    source_type: sourceType,
     source_filename: raw.source_filename ? String(raw.source_filename) : null,
     current_phase: Math.max(1, Math.min(6, Number(raw.current_phase || 1))),
     approved_phases: {
@@ -198,7 +242,6 @@ function normalizeBackendProject(raw: Record<string, unknown>): WizardProject {
   };
 }
 
-/** Return new approved_phases map with phases >= fromPhase cleared. */
 function invalidateApprovalsFrom(
   approved: Record<string, boolean>,
   fromPhase: number
@@ -210,7 +253,6 @@ function invalidateApprovalsFrom(
   return next;
 }
 
-/** True if all phases strictly before `phaseNum` are approved. */
 function canEnterPhase(project: WizardProject, phaseNum: number): boolean {
   for (let p = 1; p < phaseNum; p++) {
     if (!project.approved_phases[String(p)]) return false;
@@ -218,8 +260,32 @@ function canEnterPhase(project: WizardProject, phaseNum: number): boolean {
   return true;
 }
 
-function safeSlug(name: string): string {
-  return name.trim().replace(/[^a-zA-Z0-9_-]+/g, "_").replace(/^_+|_+$/g, "") || "PSR_SX920_Style";
+function inferSourceKindFromFile(file: File): "audio" | "mic" | "midi" | "sty" {
+  const ext = file.name.split(".").pop()?.toLowerCase() ?? "";
+  if (ext === "sty") return "sty";
+  if (ext === "mid" || ext === "midi") return "midi";
+  if (file.name.startsWith("Mic_Recording_")) return "mic";
+  return "audio";
+}
+
+function buildSectionNotesRecord(
+  raw: Record<string, Record<string, Array<{ pitch: number; start_tick: number; end_tick: number; velocity: number; bar?: number; channel?: number }>>>
+): Record<string, Record<string, WizardNote[]>> {
+  const out: Record<string, Record<string, WizardNote[]>> = {};
+  for (const [sec, chMap] of Object.entries(raw)) {
+    out[sec] = {};
+    for (const [ch, list] of Object.entries(chMap)) {
+      out[sec][ch] = list.map((n) => ({
+        start_tick: n.start_tick,
+        end_tick: n.end_tick,
+        pitch: n.pitch,
+        velocity: n.velocity,
+        bar: n.bar,
+        channel: n.channel,
+      }));
+    }
+  }
+  return out;
 }
 
 export const WizardView: React.FC<WizardViewProps> = ({
@@ -234,47 +300,110 @@ export const WizardView: React.FC<WizardViewProps> = ({
   selectedProjectId,
   onProjectChanged,
 }) => {
-  const [project, setProject] = useState<WizardProject>(() => createEmptyWizardProject("Worship Ballad"));
+  const [project, setProject] = useState<WizardProject>(() =>
+    createEmptyWizardProject("New Style")
+  );
   const [activePhase, setActivePhase] = useState<number>(1);
   const [busy, setBusy] = useState<boolean>(false);
   const [notice, setNotice] = useState<BannerNotice | null>(null);
-  const [progress, setProgress] = useState<WsProgress | null>(null);
+  const [progress, setProgress] = useState<ProgressState | null>(null);
   const [compiledStyle, setCompiledStyle] = useState<StyleDocument | null>(null);
   const [compiledStyBytes, setCompiledStyBytes] = useState<Uint8Array | null>(null);
   const [pickerTarget, setPickerTarget] = useState<VoicePickerTarget | null>(null);
 
+  // Real audio buffers & URLs kept in memory across Phases 1–4.
+  const [sourceAudioBuffer, setSourceAudioBuffer] = useState<AudioBuffer | null>(null);
+  const [sourceAudioUrl, setSourceAudioUrl] = useState<string | null>(null);
+  const [stemBuffers, setStemBuffers] = useState<Record<string, AudioBuffer>>({});
+  const [stemBlobUrls, setStemBlobUrls] = useState<Record<string, string>>({});
+  const [vocalFreeBuffer, setVocalFreeBuffer] = useState<AudioBuffer | null>(null);
+  const [vocalFreeUrl, setVocalFreeUrl] = useState<string | null>(null);
+
+  // Raw DSP state for on-device chaining (Phase 1 -> Phase 2 -> Phase 3 -> Phase 4).
+  const sourcePcmRef = useRef<StereoPcm | null>(null);
+  const analysisRef = useRef<BrowserAnalysisResult | null>(null);
+  const separationRef = useRef<BrowserSeparationResult | null>(null);
+  const sourceObjUrlRef = useRef<string | null>(null);
+  const stemObjUrlsRef = useRef<string[]>([]);
+  const vocalFreeObjUrlRef = useRef<string | null>(null);
+  const bufCtxRef = useRef<AudioContext | null>(null);
   const wsRef = useRef<WebSocket | null>(null);
+
+  const hasSource = project.source_type !== "none";
+  const hasAudioSource = isAudioSourceType(project.source_type);
   const isBackendProject = backendConnected && !project.id.startsWith("local_");
 
-  // Load client-side sample WorshipBallad_4_4 on first mount so waveform & grids are rich immediately.
-  const loadDemoClientSide = useCallback(async (demo: "worship_4_4" | "indian_6_8") => {
-    const filename =
-      demo === "indian_6_8" ? "IndianDevotional_6_8.S920.sty" : "WorshipBallad_4_4.S920.sty";
-    const res = await fetch(`${getBaseUrl()}samples/${filename}`);
-    if (!res.ok) throw new Error(`Failed to fetch sample ${filename} (HTTP ${res.status})`);
-    const bytes = new Uint8Array(await res.arrayBuffer());
-    const styleDoc = parseSff2(bytes);
-    const hydrated = styleDocToWizardProject(styleDoc, "demo", filename, demo === "indian_6_8");
-    setProject(hydrated);
-    setCompiledStyle(styleDoc);
-    setCompiledStyBytes(bytes);
-    setActivePhase(1);
-    setNotice({
-      kind: "success",
-      text: `Loaded ${styleDoc.name} (${styleDoc.tempo_bpm} BPM, ${styleDoc.time_sig_num}/${styleDoc.time_sig_denom}) locally.`,
-    });
-  }, []);
-
-  useEffect(() => {
-    if (!selectedProjectId) {
-      loadDemoClientSide("worship_4_4").catch(() => {
-        // Keep clean empty project if fetch unavailable in test runner.
-      });
+  const getBufferContext = useCallback((): AudioContext | null => {
+    try {
+      const Ctx =
+        window.AudioContext ||
+        (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!Ctx) return null;
+      if (!bufCtxRef.current || bufCtxRef.current.state === "closed") {
+        bufCtxRef.current = new Ctx();
+      }
+      return bufCtxRef.current;
+    } catch {
+      return null;
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Load backend project when `selectedProjectId` changes (e.g. from Library tab).
+  const stereoToAudioBuffer = useCallback(
+    (left: Float32Array, right: Float32Array, sampleRate: number): AudioBuffer | null => {
+      const ctx = getBufferContext();
+      if (!ctx) return null;
+      try {
+        const len = Math.max(1, Math.min(left.length, right.length));
+        const buf = ctx.createBuffer(2, len, Math.max(8000, Math.min(192000, sampleRate)));
+        buf.getChannelData(0).set(left.subarray(0, len));
+        buf.getChannelData(1).set(right.subarray(0, len));
+        return buf;
+      } catch {
+        return null;
+      }
+    },
+    [getBufferContext]
+  );
+
+  const revokeStemUrls = useCallback(() => {
+    stemObjUrlsRef.current.forEach((u) => URL.revokeObjectURL(u));
+    stemObjUrlsRef.current = [];
+    if (vocalFreeObjUrlRef.current) {
+      URL.revokeObjectURL(vocalFreeObjUrlRef.current);
+      vocalFreeObjUrlRef.current = null;
+    }
+  }, []);
+
+  const resetAudioAssets = useCallback(() => {
+    if (sourceObjUrlRef.current) {
+      URL.revokeObjectURL(sourceObjUrlRef.current);
+      sourceObjUrlRef.current = null;
+    }
+    revokeStemUrls();
+    sourcePcmRef.current = null;
+    analysisRef.current = null;
+    separationRef.current = null;
+    setSourceAudioBuffer(null);
+    setSourceAudioUrl(null);
+    setStemBuffers({});
+    setStemBlobUrls({});
+    setVocalFreeBuffer(null);
+    setVocalFreeUrl(null);
+  }, [revokeStemUrls]);
+
+  // Revoke object URLs & close buffer context on unmount.
+  useEffect(() => {
+    return () => {
+      if (sourceObjUrlRef.current) URL.revokeObjectURL(sourceObjUrlRef.current);
+      stemObjUrlsRef.current.forEach((u) => URL.revokeObjectURL(u));
+      if (vocalFreeObjUrlRef.current) URL.revokeObjectURL(vocalFreeObjUrlRef.current);
+      if (bufCtxRef.current && bufCtxRef.current.state !== "closed") {
+        bufCtxRef.current.close().catch(() => {});
+      }
+    };
+  }, []);
+
+  // Load backend project ONLY when explicitly selected (e.g. from Library tab).
   useEffect(() => {
     if (!selectedProjectId || !backendConnected) return;
     let cancelled = false;
@@ -282,11 +411,22 @@ export const WizardView: React.FC<WizardViewProps> = ({
     getProject(selectedProjectId, apiBaseUrl)
       .then((raw) => {
         if (cancelled) return;
+        resetAudioAssets();
         const norm = normalizeBackendProject(raw);
         setProject(norm);
         setCompiledStyle(wizardProjectToStyleDocument(norm));
         setCompiledStyBytes(null);
         setActivePhase(Math.max(1, Math.min(6, norm.current_phase || 1)));
+        if (isAudioSourceType(norm.source_type)) {
+          const wavUrl = buildApiUrl(
+            `/api/projects/${encodeURIComponent(norm.id)}/audio.wav`,
+            apiBaseUrl
+          );
+          setSourceAudioUrl(wavUrl);
+          setVocalFreeUrl(norm.phase2.stems?.instrumental?.url
+            ? buildApiUrl(norm.phase2.stems.instrumental.url, apiBaseUrl)
+            : wavUrl);
+        }
         setNotice({ kind: "info", text: `Opened backend project "${norm.name}".` });
       })
       .catch((err) => {
@@ -302,7 +442,7 @@ export const WizardView: React.FC<WizardViewProps> = ({
     return () => {
       cancelled = true;
     };
-  }, [apiBaseUrl, backendConnected, selectedProjectId]);
+  }, [apiBaseUrl, backendConnected, resetAudioAssets, selectedProjectId]);
 
   // WebSocket live progress subscription when working on a backend project.
   useEffect(() => {
@@ -318,21 +458,21 @@ export const WizardView: React.FC<WizardViewProps> = ({
       wsRef.current = ws;
       ws.onmessage = (evt) => {
         try {
-          const msg = JSON.parse(String(evt.data)) as WsProgress;
+          const msg = JSON.parse(String(evt.data)) as ProgressState;
           if (msg.stage === "connected") return;
           setProgress(msg);
           if (msg.status === "complete" || msg.status === "error") {
             window.setTimeout(() => setProgress(null), 1800);
           }
         } catch {
-          // Ignore pong or non-JSON frames.
+          // Ignore non-JSON frames.
         }
       };
       ws.onerror = () => {
-        // Silent — backend REST calls still report errors directly.
+        // REST endpoints report errors directly.
       };
     } catch {
-      // Ignore WS construction failure in restricted environments.
+      // Ignore WS restrictions.
     }
     return () => {
       ws?.close();
@@ -340,50 +480,146 @@ export const WizardView: React.FC<WizardViewProps> = ({
     };
   }, [apiBaseUrl, isBackendProject, project.id]);
 
-  const handleLoadDemo = async (demo: "worship_4_4" | "indian_6_8") => {
-    setBusy(true);
-    setNotice(null);
-    try {
-      if (backendConnected) {
-        const created = await createProjectFromDemo(demo, undefined, apiBaseUrl);
-        const full = await getProject(created.id, apiBaseUrl);
-        const norm = normalizeBackendProject(full);
-        setProject(norm);
-        setCompiledStyle(wizardProjectToStyleDocument(norm));
-        setCompiledStyBytes(null);
-        setActivePhase(1);
-        onProjectChanged?.();
-        setNotice({
-          kind: "success",
-          text: `Created backend demo project "${norm.name}". Step through Phases 1–6 or jump to Export!`,
-        });
-      } else {
-        await loadDemoClientSide(demo);
-      }
-    } catch (err) {
-      // Gracefully fall back to client-side sample if backend demo call fails.
-      try {
-        await loadDemoClientSide(demo);
-      } catch {
-        setNotice({
-          kind: "error",
-          text: err instanceof Error ? err.message : String(err),
-        });
-      }
-    } finally {
-      setBusy(false);
-    }
-  };
+  /** Run real on-device Phase 1 DSP analysis on decoded StereoPcm and hydrate WizardProject. */
+  const ingestPcmOnDevice = useCallback(
+    async (
+      pcm: StereoPcm,
+      title: string,
+      filename: string,
+      sourceKind: "audio" | "url" | "mic",
+      blobForUrl?: Blob,
+      overrideOpts?: { overrideBpm?: number; overrideMeter?: [number, number] }
+    ) => {
+      setProgress({
+        phase: 1,
+        stage: "analyze",
+        percent: 50,
+        message: "Analyzing real waveform, BPM, beats, key & 35-chord progression…",
+        status: "running",
+      });
 
+      const analysis = await analyzeAudioInBrowser(pcm.left, pcm.right, pcm.sampleRate, overrideOpts);
+      sourcePcmRef.current = pcm;
+      analysisRef.current = analysis;
+      separationRef.current = null;
+      revokeStemUrls();
+      setStemBuffers({});
+      setStemBlobUrls({});
+      setVocalFreeBuffer(null);
+      setVocalFreeUrl(null);
+
+      // Build playable AudioBuffer + optional ObjectURL fallback.
+      const ab = stereoToAudioBuffer(pcm.left, pcm.right, pcm.sampleRate);
+      setSourceAudioBuffer(ab);
+      if (sourceObjUrlRef.current) {
+        URL.revokeObjectURL(sourceObjUrlRef.current);
+        sourceObjUrlRef.current = null;
+      }
+      if (blobForUrl) {
+        const objUrl = URL.createObjectURL(blobForUrl);
+        sourceObjUrlRef.current = objUrl;
+        setSourceAudioUrl(objUrl);
+      } else {
+        setSourceAudioUrl(null);
+      }
+
+      const detectedSections = detectSectionsInBrowser(
+        analysis.energy_per_bar,
+        analysis.total_bars,
+        analysis.time_sig_num,
+        analysis.time_sig_denom,
+        analysis.bpm
+      );
+
+      const base = createEmptyWizardProject(title);
+      const nextProj: WizardProject = {
+        ...base,
+        name: title,
+        source_type: sourceKind,
+        source_filename: filename,
+        current_phase: 1,
+        approved_phases: { "1": false, "2": false, "3": false, "4": false, "5": false, "6": false },
+        phase1: {
+          bpm: analysis.bpm,
+          time_sig_num: analysis.time_sig_num,
+          time_sig_denom: analysis.time_sig_denom,
+          beat1_offset_sec: analysis.beat1_offset_sec,
+          total_bars: analysis.total_bars,
+          duration_sec: analysis.duration_sec,
+          key_sig_sf: analysis.key_sig_sf,
+          key_sig_mi: analysis.key_sig_mi,
+          key_label: analysis.key_label,
+          chords_per_bar: analysis.chords_per_bar.map((c) => ({
+            bar: c.bar,
+            start_sec: c.start_sec,
+            end_sec: c.end_sec,
+            root: c.root,
+            root_name: c.root_name,
+            chord_type: c.chord_type,
+            chord_type_id: c.chord_type_id,
+            label: c.label,
+            confidence: c.confidence,
+            bass_note: c.bass_note ?? undefined,
+          })),
+          waveform_peaks: analysis.waveform_peaks,
+          beat_times_sec: analysis.beat_times_sec,
+          bar_boundaries_sec: analysis.bar_boundaries_sec,
+          energy_per_bar: analysis.energy_per_bar,
+          engine_used: analysis.engine_used,
+        },
+        phase2: {
+          mode: "fast",
+          indian_percussion_mode: false,
+          stems: {},
+          indian_perc_events: [],
+          vocals_removed: false,
+          engine_used: "pending",
+        },
+        phase3: {
+          sections: detectedSections.map((s) => ({
+            name: s.name,
+            start_bar: s.start_bar,
+            bars: s.bars,
+            energy_label: s.energy_label,
+            confidence: s.confidence,
+          })),
+          genre: "pop_rock",
+          advisor_source: detectedSections[0]?.advisor_source ?? "on_device_energy",
+        },
+      };
+
+      setProject(nextProj);
+      setCompiledStyle(null);
+      setCompiledStyBytes(null);
+      setActivePhase(1);
+      setNotice({
+        kind: "success",
+        text: `Analyzed "${title}" (${analysis.bpm} BPM, ${analysis.time_sig_num}/${analysis.time_sig_denom}, ${analysis.key_label}, ${analysis.total_bars} bars) on-device!`,
+      });
+    },
+    [revokeStemUrls, stereoToAudioBuffer]
+  );
+
+  // Upload Audio File, Mic Recording, or .mid/.sty Import — ALWAYS ENABLED!
   const handleUploadFile = async (file: File) => {
     setBusy(true);
     setNotice(null);
     const ext = file.name.split(".").pop()?.toLowerCase() ?? "";
+    const kind = inferSourceKindFromFile(file);
+    const cleanTitle = file.name.replace(/\.[^.]+$/, "").replace(/_/g, " ").trim() || "My Song";
+
     try {
       if (backendConnected) {
+        setProgress({
+          phase: 1,
+          stage: "upload",
+          percent: 18,
+          message: `Uploading "${file.name}" to Full AI Backend…`,
+          status: "running",
+        });
         const form = new FormData();
         form.append("file", file);
-        form.append("name", file.name.replace(/\.[^.]+$/, ""));
+        form.append("name", cleanTitle);
         const res = await fetch(buildApiUrl("/api/projects", apiBaseUrl), {
           method: "POST",
           body: form,
@@ -394,62 +630,91 @@ export const WizardView: React.FC<WizardViewProps> = ({
             const j = (await res.json()) as { detail?: string };
             if (j.detail) detail = j.detail;
           } catch {
-            // Keep HTTP status fallback.
+            // Keep HTTP status.
           }
           throw new Error(detail);
         }
         const created = (await res.json()) as Record<string, unknown>;
         let norm = normalizeBackendProject(created);
         onProjectChanged?.();
+        resetAudioAssets();
 
-        // Automatically kick off Phase 1 audio analysis when uploading audio files.
-        if (norm.source_type === "audio") {
+        if (isAudioSourceType(norm.source_type)) {
           setProgress({
             phase: 1,
             stage: "analyze",
-            percent: 25,
-            message: "Analyzing tempo, meter, beats & chords…",
+            percent: 45,
+            message: "Analyzing tempo, meter, beats & chords on backend…",
             status: "running",
           });
           const analyzed = await apiFetch<{ project: Record<string, unknown> }>(
             `/api/projects/${encodeURIComponent(norm.id)}/phase1/analyze`,
             { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" },
             apiBaseUrl,
-            60000
+            90000
           );
           norm = normalizeBackendProject(analyzed.project);
+          const wavUrl = buildApiUrl(
+            `/api/projects/${encodeURIComponent(norm.id)}/audio.wav`,
+            apiBaseUrl
+          );
+          setSourceAudioUrl(wavUrl);
+          setVocalFreeUrl(wavUrl);
         }
         setProject(norm);
         setCompiledStyle(null);
         setCompiledStyBytes(null);
         setActivePhase(1);
-        setNotice({ kind: "success", text: `Imported "${file.name}" into backend project.` });
+        setNotice({
+          kind: "success",
+          text: `Imported & analyzed "${file.name}" on Full AI Backend.`,
+        });
         return;
       }
 
-      // Static Mobile Mode: parse .sty or .mid directly in browser!
-      const buf = new Uint8Array(await file.arrayBuffer());
+      // Standalone On-Device Mode:
       if (ext === "sty") {
+        resetAudioAssets();
+        const buf = new Uint8Array(await file.arrayBuffer());
         const doc = parseSff2(buf);
         const hydrated = styleDocToWizardProject(doc, "sty", file.name);
         setProject(hydrated);
         setCompiledStyle(doc);
         setCompiledStyBytes(buf);
         setActivePhase(1);
-        setNotice({ kind: "success", text: `Parsed Yamaha SFF2 style "${doc.name}" in browser.` });
-      } else if (ext === "mid" || ext === "midi") {
-        const doc = parseMidi(buf, file.name.replace(/\.(mid|midi)$/i, ""));
+        setNotice({
+          kind: "success",
+          text: `Parsed Yamaha SFF2 style "${doc.name}" on-device.`,
+        });
+        return;
+      }
+
+      if (ext === "mid" || ext === "midi") {
+        resetAudioAssets();
+        const buf = new Uint8Array(await file.arrayBuffer());
+        const doc = parseMidi(buf, cleanTitle);
         const hydrated = styleDocToWizardProject(doc, "midi", file.name);
         setProject(hydrated);
         setCompiledStyle(doc);
         setCompiledStyBytes(null);
         setActivePhase(1);
-        setNotice({ kind: "success", text: `Parsed MIDI file "${file.name}" into style slots Ch 9–16.` });
-      } else {
-        throw new Error(
-          "MP3/WAV/FLAC separation requires the Python AI Backend (Settings). In Static Mode, import .sty or .mid!"
-        );
+        setNotice({
+          kind: "success",
+          text: `Parsed MIDI "${file.name}" into Yamaha Ch 9–16 slots on-device.`,
+        });
+        return;
       }
+
+      // Real audio file / mic recording -> decode & analyze right in the browser!
+      setProgress({
+        phase: 1,
+        stage: "decode",
+        percent: 20,
+        message: `Decoding "${file.name}" via WebAudio…`,
+        status: "running",
+      });
+      const pcm = await decodeAudioFileInBrowser(file, getBufferContext() ?? undefined);
+      await ingestPcmOnDevice(pcm, cleanTitle, file.name, kind === "mic" ? "mic" : "audio", file);
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
@@ -458,40 +723,46 @@ export const WizardView: React.FC<WizardViewProps> = ({
     }
   };
 
-  const handleSubmitYoutube = async (url: string) => {
-    if (!backendConnected) {
-      setNotice({
-        kind: "warn",
-        text: "YouTube URL ingest requires connecting the Python AI Backend in Settings.",
-      });
-      return;
-    }
+  // Re-analyze loaded audio on-device (or backend) using current BPM/meter override.
+  const handleReanalyze = async () => {
     setBusy(true);
     setNotice(null);
-    setProgress({ phase: 1, stage: "youtube", percent: 15, message: "Fetching audio via yt-dlp…", status: "running" });
     try {
-      const created = await apiFetch<Record<string, unknown>>(
-        "/api/projects",
+      if (isBackendProject) {
+        setProgress({
+          phase: 1,
+          stage: "analyze",
+          percent: 35,
+          message: "Re-analyzing audio on backend…",
+          status: "running",
+        });
+        const res = await apiFetch<{ project: Record<string, unknown> }>(
+          `/api/projects/${encodeURIComponent(project.id)}/phase1/analyze`,
+          { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" },
+          apiBaseUrl,
+          90000
+        );
+        setProject(normalizeBackendProject(res.project));
+        setNotice({ kind: "success", text: "Re-analyzed song on backend." });
+        return;
+      }
+
+      const pcm = sourcePcmRef.current;
+      if (!pcm) {
+        setNotice({ kind: "warn", text: "Load an audio file, link, or recording first." });
+        return;
+      }
+      await ingestPcmOnDevice(
+        pcm,
+        project.name,
+        project.source_filename ?? "audio.wav",
+        project.source_type === "mic" ? "mic" : project.source_type === "url" ? "url" : "audio",
+        undefined,
         {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ youtube_url: url }),
-        },
-        apiBaseUrl,
-        120000
+          overrideBpm: project.phase1.bpm,
+          overrideMeter: [project.phase1.time_sig_num, project.phase1.time_sig_denom],
+        }
       );
-      let norm = normalizeBackendProject(created);
-      onProjectChanged?.();
-      const analyzed = await apiFetch<{ project: Record<string, unknown> }>(
-        `/api/projects/${encodeURIComponent(norm.id)}/phase1/analyze`,
-        { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" },
-        apiBaseUrl,
-        60000
-      );
-      norm = normalizeBackendProject(analyzed.project);
-      setProject(norm);
-      setActivePhase(1);
-      setNotice({ kind: "success", text: `Fetched & analyzed "${norm.name}".` });
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
@@ -499,6 +770,339 @@ export const WizardView: React.FC<WizardViewProps> = ({
       setBusy(false);
     }
   };
+
+  // Paste Link (Direct Audio URL + YouTube URL) — ALWAYS ENABLED!
+  const handleSubmitUrl = async (url: string) => {
+    setBusy(true);
+    setNotice(null);
+    setProgress({
+      phase: 1,
+      stage: "fetch",
+      percent: 12,
+      message: backendConnected
+        ? "Fetching audio via backend yt-dlp…"
+        : "Fetching audio stream in browser (free CORS/Piped)…",
+      status: "running",
+    });
+    try {
+      if (backendConnected) {
+        const created = await apiFetch<Record<string, unknown>>(
+          "/api/projects",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ youtube_url: url }),
+          },
+          apiBaseUrl,
+          120000
+        );
+        let norm = normalizeBackendProject(created);
+        onProjectChanged?.();
+        resetAudioAssets();
+
+        setProgress({
+          phase: 1,
+          stage: "analyze",
+          percent: 55,
+          message: "Analyzing fetched song on backend…",
+          status: "running",
+        });
+        const analyzed = await apiFetch<{ project: Record<string, unknown> }>(
+          `/api/projects/${encodeURIComponent(norm.id)}/phase1/analyze`,
+          { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" },
+          apiBaseUrl,
+          90000
+        );
+        norm = normalizeBackendProject(analyzed.project);
+        const wavUrl = buildApiUrl(
+          `/api/projects/${encodeURIComponent(norm.id)}/audio.wav`,
+          apiBaseUrl
+        );
+        setSourceAudioUrl(wavUrl);
+        setVocalFreeUrl(wavUrl);
+        setProject(norm);
+        setCompiledStyle(null);
+        setCompiledStyBytes(null);
+        setActivePhase(1);
+        setNotice({ kind: "success", text: `Fetched & analyzed "${norm.name}" via backend.` });
+        return;
+      }
+
+      // On-Device free URL fetcher (supports direct MP3/WAV/M4A/OGG/FLAC + YouTube via free mirrors!)
+      const customPipedUrl = readCustomPipedUrl();
+      const fetched = await fetchAudioFromUrlInBrowser(url, {
+        customPipedUrl,
+        onProgress: (stage, pct, msg) => {
+          setProgress({
+            phase: 1,
+            stage,
+            percent: Math.round(pct * 0.45),
+            message: msg,
+            status: "running",
+          });
+        },
+      });
+      const blob = new Blob([fetched.arrayBuffer]);
+      setProgress({
+        phase: 1,
+        stage: "decode",
+        percent: 48,
+        message: `Decoding "${fetched.title}"…`,
+        status: "running",
+      });
+      const pcm = await decodeAudioFileInBrowser(
+        fetched.arrayBuffer,
+        getBufferContext() ?? undefined
+      );
+      await ingestPcmOnDevice(pcm, fetched.title, fetched.filename, "url", blob);
+    } catch (err) {
+      setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
+    } finally {
+      setProgress(null);
+      setBusy(false);
+    }
+  };
+
+  // Real Phase 2 Stem Separation (10 real stems on-device OR Demucs 6-stem on backend!)
+  const runRealSeparation = useCallback(
+    async (mode: "fast" | "demucs", indianMode: boolean) => {
+      if (isBackendProject && isAudioSourceType(project.source_type)) {
+        setProgress({
+          phase: 2,
+          stage: mode,
+          percent: 12,
+          message:
+            mode === "demucs"
+              ? "Running Demucs htdemucs_6s on backend…"
+              : "Running fast spectral stem split on backend…",
+          status: "running",
+        });
+        const res = await apiFetch<{ project: Record<string, unknown> }>(
+          `/api/projects/${encodeURIComponent(project.id)}/phase2/separate`,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ mode, indian_percussion_mode: indianMode }),
+          },
+          apiBaseUrl,
+          300000
+        );
+        const norm = normalizeBackendProject(res.project);
+        setProject(norm);
+        const instStemUrl = norm.phase2.stems?.instrumental?.url
+          ? buildApiUrl(norm.phase2.stems.instrumental.url, apiBaseUrl)
+          : buildApiUrl(`/api/projects/${encodeURIComponent(norm.id)}/audio.wav`, apiBaseUrl);
+        setVocalFreeUrl(instStemUrl);
+        setNotice({
+          kind: "success",
+          text: `Separated real stems via backend (${norm.phase2.engine_used || mode}).`,
+        });
+        return;
+      }
+
+      const pcm = sourcePcmRef.current;
+      if (!pcm) return;
+
+      setProgress({
+        phase: 2,
+        stage: "separate",
+        percent: 5,
+        message: "Separating 10 real stems (Mid/Side Vocal Cancel + Median HPSS)…",
+        status: "running",
+      });
+
+      const sep = await separateStemsInBrowser(pcm.left, pcm.right, pcm.sampleRate, {
+        indianPercussionMode: indianMode,
+        onProgress: (stage, pct, msg) => {
+          setProgress({
+            phase: 2,
+            stage,
+            percent: Math.round(pct),
+            message: msg,
+            status: "running",
+          });
+        },
+      });
+      separationRef.current = sep;
+
+      // Convert real separated stems to AudioBuffers + WAV Blob URLs for playback & download.
+      revokeStemUrls();
+      const nextBuffers: Record<string, AudioBuffer> = {};
+      const nextUrls: Record<string, string> = {};
+      const nextMeta: Record<string, StemMetadata> = {};
+      const createdUrls: string[] = [];
+
+      for (const stemName of ALL_BROWSER_STEM_NAMES) {
+        const st = sep.stems[stemName];
+        if (!st) continue;
+        const ab = stereoToAudioBuffer(st.left, st.right, st.sampleRate);
+        if (ab) nextBuffers[stemName] = ab;
+        const wavBytes = st.getWavBytes();
+        const url = URL.createObjectURL(
+          new Blob([wavBytes.slice().buffer], { type: "audio/wav" })
+        );
+        createdUrls.push(url);
+        nextUrls[stemName] = url;
+        nextMeta[stemName] = {
+          name: stemName,
+          rms_db: st.rms_db,
+          pan_est: st.pan_estimate,
+          duration_sec: st.duration_sec,
+        };
+      }
+
+      stemObjUrlsRef.current = createdUrls;
+      setStemBuffers(nextBuffers);
+      setStemBlobUrls(nextUrls);
+
+      const vfBuf = stereoToAudioBuffer(
+        sep.vocalFreeMix.left,
+        sep.vocalFreeMix.right,
+        sep.vocalFreeMix.sampleRate
+      );
+      setVocalFreeBuffer(vfBuf);
+      const vfWav = encodeStereoWav(
+        sep.vocalFreeMix.left,
+        sep.vocalFreeMix.right,
+        sep.vocalFreeMix.sampleRate
+      );
+      const vfUrl = URL.createObjectURL(
+        new Blob([vfWav.slice().buffer], { type: "audio/wav" })
+      );
+      vocalFreeObjUrlRef.current = vfUrl;
+      setVocalFreeUrl(vfUrl);
+
+      setProject((prev) => ({
+        ...prev,
+        phase2: {
+          mode: "fast",
+          indian_percussion_mode: indianMode,
+          stems: nextMeta,
+          indian_perc_events: sep.indian_perc_events.map((h) => ({ ...h })),
+          vocals_removed: sep.vocals_removed,
+          engine_used: sep.engine_used,
+        },
+        phase4: {
+          ...prev.phase4,
+          mix_estimates: Object.fromEntries(
+            Object.entries(sep.mix_estimates).map(([k, v]) => [
+              k,
+              { volume: v.volume, pan: v.pan, reverb: v.reverb, rms_db: v.rms_db },
+            ])
+          ),
+        },
+      }));
+
+      setNotice({
+        kind: "success",
+        text: sep.truncated
+          ? `Separated 10 real stems (first 180s for mobile RAM safety). Vocals muted by default!`
+          : `Separated 10 real stems via ${sep.engine_used}. Vocals muted by default!`,
+      });
+    },
+    [
+      apiBaseUrl,
+      isBackendProject,
+      project.id,
+      project.source_type,
+      revokeStemUrls,
+      stereoToAudioBuffer,
+    ]
+  );
+
+  // Real Phase 4 Transcription (Spotify Basic Pitch ONNX + real drum/IndianKit velocity transcription!)
+  const runRealTranscription = useCallback(
+    async (overrideProject?: WizardProject) => {
+      const targetProj = overrideProject ?? project;
+
+      if (isBackendProject) {
+        setProgress({
+          phase: 4,
+          stage: "transcribe",
+          percent: 20,
+          message: "Transcribing stems to quantized MIDI on backend…",
+          status: "running",
+        });
+        const res = await apiFetch<{ project: Record<string, unknown> }>(
+          `/api/projects/${encodeURIComponent(targetProj.id)}/phase4/transcribe`,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              quantize_grid: targetProj.phase4.quantize_grid,
+              quantize_strength: targetProj.phase4.quantize_strength,
+              swing: targetProj.phase4.swing,
+              ref_chord_root: targetProj.phase4.ref_chord_root,
+              ref_chord_type: targetProj.phase4.ref_chord_type,
+            }),
+          },
+          apiBaseUrl,
+          180000
+        );
+        const norm = normalizeBackendProject(res.project);
+        setProject(norm);
+        setNotice({
+          kind: "success",
+          text: `Transcribed MIDI on backend (${norm.phase4.engine_used || "basic-pitch"}).`,
+        });
+        return;
+      }
+
+      const sep = separationRef.current;
+      const analysis = analysisRef.current;
+      if (!sep || !analysis) return;
+
+      setProgress({
+        phase: 4,
+        stage: "transcribe",
+        percent: 8,
+        message: "Loading Spotify Basic Pitch ONNX & transcribing real stems…",
+        status: "running",
+      });
+
+      const tx = await transcribeProjectSectionsInBrowser(
+        sep,
+        analysis,
+        targetProj.phase3.sections.map((s) => ({
+          name: s.name,
+          start_bar: s.start_bar,
+          bars: s.bars,
+        })),
+        {
+          indianPercussionMode: targetProj.phase2.indian_percussion_mode,
+          quantizeGrid: targetProj.phase4.quantize_grid,
+          quantizeStrength: targetProj.phase4.quantize_strength,
+          swing: targetProj.phase4.swing,
+          refChordRoot: targetProj.phase4.ref_chord_root,
+          refChordType: targetProj.phase4.ref_chord_type,
+          useOnnx: true,
+          onProgress: (stage, pct, msg) => {
+            setProgress({
+              phase: 4,
+              stage,
+              percent: Math.round(pct),
+              message: msg,
+              status: "running",
+            });
+          },
+        }
+      );
+
+      setProject((prev) => ({
+        ...prev,
+        phase4: {
+          ...prev.phase4,
+          section_notes: buildSectionNotesRecord(tx.sectionNotes),
+          engine_used: tx.engineUsed,
+        },
+      }));
+      setNotice({
+        kind: "success",
+        text: `Transcribed ${tx.totalNotes} real notes via ${tx.engineUsed}!`,
+      });
+    },
+    [apiBaseUrl, isBackendProject, project]
+  );
 
   const handleSelectStep = (phaseNum: number) => {
     if (phaseNum === activePhase) return;
@@ -524,7 +1128,22 @@ export const WizardView: React.FC<WizardViewProps> = ({
     }));
   };
 
+  const handleRenameProject = (name: string) => {
+    setProject((prev) => ({
+      ...prev,
+      name,
+      phase6: { validation_report: null, compiled_at: null },
+    }));
+  };
+
   const handleApprovePhase1 = async () => {
+    if (!hasSource) {
+      setNotice({
+        kind: "warn",
+        text: "Load an audio file, paste a link, record live mic audio, or import a .mid / .sty file first.",
+      });
+      return;
+    }
     setBusy(true);
     setNotice(null);
     try {
@@ -549,6 +1168,7 @@ export const WizardView: React.FC<WizardViewProps> = ({
           apiBaseUrl
         );
         setProject(normalizeBackendProject(updated));
+        setActivePhase(2);
       } else {
         setProject((prev) => ({
           ...prev,
@@ -558,11 +1178,16 @@ export const WizardView: React.FC<WizardViewProps> = ({
           },
           current_phase: 2,
         }));
+        setActivePhase(2);
+        // Automatically kick off real 10-stem DSP separation when entering Phase 2!
+        if (hasAudioSource && sourcePcmRef.current && Object.keys(project.phase2.stems).length === 0) {
+          await runRealSeparation("fast", project.phase2.indian_percussion_mode);
+        }
       }
-      setActivePhase(2);
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
+      setProgress(null);
       setBusy(false);
     }
   };
@@ -581,45 +1206,7 @@ export const WizardView: React.FC<WizardViewProps> = ({
     setBusy(true);
     setNotice(null);
     try {
-      if (isBackendProject && project.source_type === "audio") {
-        setProgress({
-          phase: 2,
-          stage: mode,
-          percent: 12,
-          message: mode === "demucs" ? "Running Demucs htdemucs_6s…" : "Running fast spectral split…",
-          status: "running",
-        });
-        const res = await apiFetch<{ project: Record<string, unknown> }>(
-          `/api/projects/${encodeURIComponent(project.id)}/phase2/separate`,
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ mode, indian_percussion_mode: indianMode }),
-          },
-          apiBaseUrl,
-          300000
-        );
-        setProject(normalizeBackendProject(res.project));
-        setNotice({ kind: "success", text: "Stem separation complete (vocals excluded)." });
-      } else {
-        setProject((prev) => ({
-          ...prev,
-          phase2: {
-            ...prev.phase2,
-            mode,
-            indian_percussion_mode: indianMode,
-            stems: buildSimulatedStems(prev.phase4.section_notes, indianMode),
-            vocals_removed: true,
-            engine_used: "static_synth_stems",
-          },
-        }));
-        setNotice({
-          kind: "success",
-          text: indianMode
-            ? "Simulated 10-track stems updated with Indian Percussion (Tabla/Dholak/Mridangam) weighting."
-            : "Simulated 10-track stems refreshed (vocals excluded).",
-        });
-      }
+      await runRealSeparation(mode, indianMode);
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
@@ -682,6 +1269,33 @@ export const WizardView: React.FC<WizardViewProps> = ({
         );
         setProject(normalizeBackendProject(res.project));
         setNotice({ kind: "success", text: "AI section boundaries updated across all 15 markers." });
+      } else if (analysisRef.current) {
+        const a = analysisRef.current;
+        const detected = detectSectionsInBrowser(
+          a.energy_per_bar,
+          a.total_bars,
+          project.phase1.time_sig_num,
+          project.phase1.time_sig_denom,
+          project.phase1.bpm
+        );
+        setProject((prev) => ({
+          ...prev,
+          phase3: {
+            ...prev.phase3,
+            sections: detected.map((s) => ({
+              name: s.name,
+              start_bar: s.start_bar,
+              bars: s.bars,
+              energy_label: s.energy_label,
+              confidence: s.confidence,
+            })),
+            advisor_source: detected[0]?.advisor_source ?? "on_device_energy",
+          },
+        }));
+        setNotice({
+          kind: "success",
+          text: "Auto-detected all 15 canonical sections from your song's real energy curve.",
+        });
       } else {
         const nextSecs = defaultSectionMappings();
         setProject((prev) => ({
@@ -689,10 +1303,13 @@ export const WizardView: React.FC<WizardViewProps> = ({
           phase3: {
             ...prev.phase3,
             sections: nextSecs,
-            advisor_source: "smart_energy_slice",
+            advisor_source: "canonical_layout",
           },
         }));
-        setNotice({ kind: "success", text: "Applied clean canonical bar mapping across all 15 sections." });
+        setNotice({
+          kind: "success",
+          text: "Applied canonical bar mapping across all 15 sections.",
+        });
       }
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
@@ -743,57 +1360,45 @@ export const WizardView: React.FC<WizardViewProps> = ({
           apiBaseUrl
         );
         setProject(normalizeBackendProject(updated));
+        setActivePhase(4);
       } else {
-        setProject((prev) => ({
-          ...prev,
+        const updatedProj: WizardProject = {
+          ...project,
           approved_phases: {
-            ...invalidateApprovalsFrom(prev.approved_phases, 4),
+            ...invalidateApprovalsFrom(project.approved_phases, 4),
             "1": true,
             "2": true,
             "3": true,
           },
           current_phase: 4,
-        }));
+        };
+        setProject(updatedProj);
+        setActivePhase(4);
+
+        // Automatically run Spotify Basic Pitch ONNX + drum transcription if not yet run!
+        const existingNotes = Object.values(project.phase4.section_notes ?? {}).reduce(
+          (acc, chMap) =>
+            acc + Object.values(chMap ?? {}).reduce((s, arr) => s + arr.length, 0),
+          0
+        );
+        if (hasAudioSource && separationRef.current && analysisRef.current && existingNotes === 0) {
+          await runRealTranscription(updatedProj);
+        }
       }
-      setActivePhase(4);
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
+      setProgress(null);
       setBusy(false);
     }
   };
 
   // Phase 4
   const handleTranscribeStems = async () => {
-    if (!isBackendProject) return;
     setBusy(true);
     setNotice(null);
-    setProgress({
-      phase: 4,
-      stage: "transcribe",
-      percent: 20,
-      message: "Transcribing stems to quantized MIDI…",
-      status: "running",
-    });
     try {
-      const res = await apiFetch<{ project: Record<string, unknown> }>(
-        `/api/projects/${encodeURIComponent(project.id)}/phase4/transcribe`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            quantize_grid: project.phase4.quantize_grid,
-            quantize_strength: project.phase4.quantize_strength,
-            swing: project.phase4.swing,
-            ref_chord_root: project.phase4.ref_chord_root,
-            ref_chord_type: project.phase4.ref_chord_type,
-          }),
-        },
-        apiBaseUrl,
-        180000
-      );
-      setProject(normalizeBackendProject(res.project));
-      setNotice({ kind: "success", text: "Stem transcription finished across all sections!" });
+      await runRealTranscription();
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
@@ -852,17 +1457,29 @@ export const WizardView: React.FC<WizardViewProps> = ({
         );
         setProject(normalizeBackendProject(updated));
       } else {
-        setProject((prev) => ({
-          ...prev,
-          approved_phases: {
-            ...invalidateApprovalsFrom(prev.approved_phases, 5),
-            "1": true,
-            "2": true,
-            "3": true,
-            "4": true,
-          },
-          current_phase: 5,
-        }));
+        setProject((prev) => {
+          const shouldAutoAssign = !prev.phase5.advisor_source;
+          const autoPhase5 = shouldAutoAssign
+            ? smartSuggestVoices(
+                prev.phase2.indian_percussion_mode ? "indian_devotional" : prev.phase5.genre,
+                prev.phase2.indian_percussion_mode,
+                prev.phase2.stems,
+                prev.phase4.mix_estimates
+              )
+            : prev.phase5;
+          return {
+            ...prev,
+            approved_phases: {
+              ...invalidateApprovalsFrom(prev.approved_phases, 5),
+              "1": true,
+              "2": true,
+              "3": true,
+              "4": true,
+            },
+            phase5: autoPhase5,
+            current_phase: 5,
+          };
+        });
       }
       setActivePhase(5);
     } catch (err) {
@@ -902,9 +1519,17 @@ export const WizardView: React.FC<WizardViewProps> = ({
           45000
         );
         setProject(normalizeBackendProject(res.project));
-        setNotice({ kind: "success", text: "Applied AI/DB-verified PSR-SX920 voices, CASM & OTS!" });
+        setNotice({
+          kind: "success",
+          text: "Applied AI/DB-verified PSR-SX920 voices, CASM & OTS!",
+        });
       } else {
-        const suggested = smartSuggestVoices(genre, project.phase2.indian_percussion_mode);
+        const suggested = smartSuggestVoices(
+          genre,
+          project.phase2.indian_percussion_mode,
+          project.phase2.stems,
+          project.phase4.mix_estimates
+        );
         setProject((prev) => ({
           ...prev,
           approved_phases: invalidateApprovalsFrom(prev.approved_phases, 6),
@@ -912,7 +1537,7 @@ export const WizardView: React.FC<WizardViewProps> = ({
         }));
         setNotice({
           kind: "success",
-          text: `Applied verified PSR-SX920 preset for "${genre.replace("_", " ")}".`,
+          text: `Assigned DB-verified PSR-SX920 voices + extracted stem CC7/CC10/CC91 mix (${suggested.advisor_source}).`,
         });
       }
     } catch (err) {
@@ -967,6 +1592,27 @@ export const WizardView: React.FC<WizardViewProps> = ({
     setPickerTarget(null);
   };
 
+  const runLocalCompile = useCallback((targetProj: WizardProject) => {
+    const localStyle = wizardProjectToStyleDocument(targetProj);
+    const localBytes = writeSff2(localStyle);
+    const report = validateSff2Client(localStyle, localBytes);
+    setCompiledStyle(localStyle);
+    setCompiledStyBytes(localBytes);
+    setProject((prev) => ({
+      ...prev,
+      approved_phases: { ...prev.approved_phases, "6": report.valid },
+      phase6: {
+        validation_report: report,
+        compiled_at: new Date().toISOString(),
+        sty_filename: `${safeSlug(prev.name)}.S920.sty`,
+        mid_filename: `${safeSlug(prev.name)}.mid`,
+        sxproj_filename: `${safeSlug(prev.name)}.sxproj.json`,
+        sty_size_bytes: localBytes.length,
+      },
+    }));
+    return { localStyle, localBytes, report };
+  }, []);
+
   const handleApprovePhase5 = async () => {
     setBusy(true);
     setNotice(null);
@@ -989,11 +1635,12 @@ export const WizardView: React.FC<WizardViewProps> = ({
           apiBaseUrl
         );
         setProject(normalizeBackendProject(updated));
+        setActivePhase(6);
       } else {
-        setProject((prev) => ({
-          ...prev,
+        const updatedProj: WizardProject = {
+          ...project,
           approved_phases: {
-            ...invalidateApprovalsFrom(prev.approved_phases, 6),
+            ...invalidateApprovalsFrom(project.approved_phases, 6),
             "1": true,
             "2": true,
             "3": true,
@@ -1001,9 +1648,18 @@ export const WizardView: React.FC<WizardViewProps> = ({
             "5": true,
           },
           current_phase: 6,
-        }));
+        };
+        setProject(updatedProj);
+        setActivePhase(6);
+        // Compile immediately so Phase 6 opens ready with PSR-SX920 validation report!
+        const { report, localBytes } = runLocalCompile(updatedProj);
+        setNotice({
+          kind: report.valid ? "success" : "warn",
+          text: report.valid
+            ? `Compiled ${safeSlug(updatedProj.name)}.S920.sty (${(localBytes.length / 1024).toFixed(1)} KB) — PSR-SX920 Ready!`
+            : `Compiled with ${report.errors.length} error(s). Check report below.`,
+        });
       }
-      setActivePhase(6);
     } catch (err) {
       setNotice({ kind: "error", text: err instanceof Error ? err.message : String(err) });
     } finally {
@@ -1072,25 +1728,11 @@ export const WizardView: React.FC<WizardViewProps> = ({
             : `Compiled with ${res.validation_report?.errors.length ?? 0} error(s). Check report below.`,
         });
       } else {
-        const report = validateSff2Client(localStyle, localBytes);
-        setCompiledStyle(localStyle);
-        setCompiledStyBytes(localBytes);
-        setProject((prev) => ({
-          ...prev,
-          approved_phases: { ...prev.approved_phases, "6": report.valid },
-          phase6: {
-            validation_report: report,
-            compiled_at: new Date().toISOString(),
-            sty_filename: `${safeSlug(prev.name)}.S920.sty`,
-            mid_filename: `${safeSlug(prev.name)}.mid`,
-            sxproj_filename: `${safeSlug(prev.name)}.sxproj.json`,
-            sty_size_bytes: localBytes.length,
-          },
-        }));
+        const { report } = runLocalCompile(project);
         setNotice({
           kind: report.valid ? "success" : "warn",
           text: report.valid
-            ? `Compiled ${safeSlug(project.name)}.S920.sty (${(localBytes.length / 1024).toFixed(1)} KB) in browser — PSR-SX920 Ready!`
+            ? `Compiled ${safeSlug(project.name)}.S920.sty (${(localBytes.length / 1024).toFixed(1)} KB) — PSR-SX920 Ready!`
             : `Compiled with ${report.errors.length} error(s). Check report below.`,
         });
       }
@@ -1147,28 +1789,34 @@ export const WizardView: React.FC<WizardViewProps> = ({
 
   return (
     <div className={`wz-root ${isWideEditor ? "wz-wide" : ""}`}>
-      {/* Static Mobile Mode Banner */}
-      {!backendConnected && (
-        <div className="wz-banner" role="status">
-          <Info size={16} style={{ flexShrink: 0, marginTop: 1, color: "var(--accent-cyan)" }} />
-          <span className="wz-banner-body">
-            <strong>Static Mobile Mode</strong> — Connect Python AI Backend in Settings for MP3/YouTube stem separation, OR build & edit styles directly on your phone right now via Demo Song or <code>.sty</code>/<code>.mid</code> import.
-          </span>
-        </div>
-      )}
+      {/* Real-Engine Status Pill (Zero Demo / Zero Static Mode banner!) */}
+      <div
+        id="wizard-engine-pill"
+        className={`wz-engine-pill ${backendConnected ? "wz-engine-backend" : ""}`}
+        role="status"
+      >
+        <Cpu size={13} />
+        <span>
+          {backendConnected
+            ? "Full AI Backend · Demucs 6-Stem + yt-dlp"
+            : "On-Device AI · Basic Pitch ONNX + 10-Stem DSP (Free)"}
+        </span>
+      </div>
 
       {/* Header strip */}
       <div className="wz-header">
         <div className="wz-title-group">
-          <span className="wz-project-name">{project.name}</span>
+          <span className="wz-project-name">
+            {hasSource ? project.name : "New Style from Song"}
+          </span>
           <span className="wz-project-meta">
-            {project.phase1.bpm} BPM · {project.phase1.time_sig_num}/{project.phase1.time_sig_denom} ·{" "}
-            {project.phase1.key_label} · Out: {outputMode.toUpperCase()}
-            {midiConnected ? " (USB MIDI)" : ""}
+            {hasSource
+              ? `${project.phase1.bpm} BPM · ${project.phase1.time_sig_num}/${project.phase1.time_sig_denom} · ${project.phase1.key_label} · Out: ${outputMode.toUpperCase()}${midiConnected ? " (USB MIDI)" : ""}`
+              : `No source loaded yet · Out: ${outputMode.toUpperCase()}${midiConnected ? " (USB MIDI)" : ""}`}
           </span>
         </div>
-        <span className={`wz-badge ${backendConnected ? "wz-badge-emerald" : "wz-badge-cyan"}`}>
-          {backendConnected ? "AI Backend" : "Browser Engine"}
+        <span className={`wz-badge ${hasSource ? "wz-badge-emerald" : "wz-badge-cyan"}`}>
+          {hasSource ? project.source_type.toUpperCase() : "Phase 1 Ready"}
         </span>
       </div>
 
@@ -1208,15 +1856,24 @@ export const WizardView: React.FC<WizardViewProps> = ({
         })}
       </nav>
 
-      {/* Live WebSocket / Async Progress Bar */}
+      {/* Live WebSocket / On-Device DSP Progress Bar */}
       {progress && (
-        <div className="wz-progress-wrap" role="progressbar" aria-valuenow={progress.percent} aria-valuemin={0} aria-valuemax={100}>
+        <div
+          className="wz-progress-wrap"
+          role="progressbar"
+          aria-valuenow={progress.percent}
+          aria-valuemin={0}
+          aria-valuemax={100}
+        >
           <div className="wz-progress-head">
             <span>{progress.message}</span>
             <span>{progress.percent}%</span>
           </div>
           <div className="wz-progress-track">
-            <div className="wz-progress-fill" style={{ width: `${Math.max(4, progress.percent)}%` }} />
+            <div
+              className="wz-progress-fill"
+              style={{ width: `${Math.max(4, progress.percent)}%` }}
+            />
           </div>
         </div>
       )}
@@ -1251,11 +1908,15 @@ export const WizardView: React.FC<WizardViewProps> = ({
       {activePhase === 1 && (
         <Phase1Ingest
           project={project}
+          hasSource={hasSource}
           backendConnected={backendConnected}
           busy={busy}
+          audioBuffer={sourceAudioBuffer}
+          audioUrl={sourceAudioUrl}
           onUploadFile={handleUploadFile}
-          onSubmitYoutube={handleSubmitYoutube}
-          onLoadDemo={handleLoadDemo}
+          onSubmitUrl={handleSubmitUrl}
+          onRenameProject={handleRenameProject}
+          onReanalyze={hasAudioSource ? handleReanalyze : undefined}
           onUpdatePhase1={handleUpdatePhase1}
           onApprove={handleApprovePhase1}
         />
@@ -1267,6 +1928,8 @@ export const WizardView: React.FC<WizardViewProps> = ({
           apiBaseUrl={apiBaseUrl}
           backendConnected={backendConnected}
           busy={busy}
+          stemBuffers={stemBuffers}
+          stemBlobUrls={stemBlobUrls}
           onRunSeparation={handleRunSeparation}
           onUpdatePhase2={handleUpdatePhase2}
           onApprove={handleApprovePhase2}
@@ -1278,6 +1941,8 @@ export const WizardView: React.FC<WizardViewProps> = ({
           project={project}
           backendConnected={backendConnected}
           busy={busy}
+          vocalFreeBuffer={vocalFreeBuffer}
+          vocalFreeUrl={vocalFreeUrl}
           onAutoDetectSections={handleAutoDetectSections}
           onUpdateSections={handleUpdateSections}
           onReplaceSectionNotes={handleReplaceSectionNotes}
@@ -1289,9 +1954,12 @@ export const WizardView: React.FC<WizardViewProps> = ({
         <Phase4Editor
           project={project}
           backendConnected={backendConnected}
+          hasAudioSource={hasAudioSource}
           busy={busy}
           isWideEditor={isWideEditor}
           outputMode={outputMode}
+          vocalFreeBuffer={vocalFreeBuffer}
+          vocalFreeUrl={vocalFreeUrl}
           onToggleWideEditor={onToggleWideEditor}
           onTranscribeStems={handleTranscribeStems}
           onUpdatePhase4={handleUpdatePhase4}

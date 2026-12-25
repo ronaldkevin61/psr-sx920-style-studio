@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import {
   Cable,
+  ExternalLink,
   Eye,
   EyeOff,
+  Globe,
   KeyRound,
   RefreshCw,
   Server,
@@ -16,6 +18,32 @@ import type { ChordRecognitionMode } from "../../engine/types";
 import { NOTE_NAMES } from "../../engine/types";
 import type { AudioEngineState } from "../../engine/spessaAudioEngine";
 import type { WebMidiState } from "../../engine/webMidiEngine";
+
+const COLAB_BACKEND_URL =
+  "https://colab.research.google.com/github/ronaldkevin61/psr-sx920-style-studio/blob/main/colab/PSR_SX920_Free_Backend.ipynb";
+const PIPED_URL_STORAGE_KEY = "psr_sx920_piped_url";
+
+function readPipedUrl(): string {
+  try {
+    return window.localStorage.getItem(PIPED_URL_STORAGE_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
+function savePipedUrl(raw: string): string {
+  const normalized = raw.trim().replace(/\/+$/, "");
+  try {
+    if (normalized) {
+      window.localStorage.setItem(PIPED_URL_STORAGE_KEY, normalized);
+    } else {
+      window.localStorage.removeItem(PIPED_URL_STORAGE_KEY);
+    }
+  } catch {
+    // Ignore restricted storage errors.
+  }
+  return normalized;
+}
 
 export interface SettingsDrawerProps {
   open: boolean;
@@ -89,6 +117,9 @@ export function SettingsDrawer({
 }: SettingsDrawerProps) {
   const [urlDraft, setUrlDraft] = useState(apiBaseUrl);
   const [keyDraft, setKeyDraft] = useState(geminiApiKey);
+  const [pipedUrl, setPipedUrl] = useState<string>(() => readPipedUrl());
+  const [pipedDraft, setPipedDraft] = useState<string>(() => readPipedUrl());
+  const [pipedFeedback, setPipedFeedback] = useState<string | null>(null);
   const [showKey, setShowKey] = useState(false);
   const [testingBackend, setTestingBackend] = useState(false);
   const customSfInputRef = useRef<HTMLInputElement>(null);
@@ -103,12 +134,23 @@ export function SettingsDrawer({
 
   useEffect(() => {
     if (!open) return;
+    const saved = readPipedUrl();
+    setPipedUrl(saved);
+    setPipedDraft(saved);
+    setPipedFeedback(null);
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [open, onClose]);
+
+  const handleSavePipedUrl = (raw: string) => {
+    const saved = savePipedUrl(raw);
+    setPipedUrl(saved);
+    setPipedDraft(saved);
+    setPipedFeedback(saved ? "Saved locally." : "Cleared — using default free mirrors.");
+  };
 
   if (!open) return null;
 
@@ -466,8 +508,8 @@ export function SettingsDrawer({
                 <Server size={13} />
                 Python AI Backend
               </h3>
-              <span className={`ui-badge ${backendConnected ? "is-emerald" : "is-amber"}`}>
-                {backendConnected ? "Connected" : "Static Mobile Mode"}
+              <span className={`ui-badge ${backendConnected ? "is-cyan" : "is-emerald"}`}>
+                {backendConnected ? "Full AI Backend" : "On-Device AI (Free)"}
               </span>
             </div>
 
@@ -478,7 +520,7 @@ export function SettingsDrawer({
                   id="input-api-base-url"
                   type="url"
                   className="studio-input is-mono"
-                  placeholder="http://127.0.0.1:8000"
+                  placeholder="https://xxxx.trycloudflare.com or http://127.0.0.1:8000"
                   value={urlDraft}
                   onChange={(e) => setUrlDraft(e.target.value)}
                 />
@@ -505,10 +547,119 @@ export function SettingsDrawer({
             ) : (
               <p className="settings-hint">
                 {backendError
-                  ? `Offline (${backendError}). Browser playback, Web MIDI, MIDI Map, and client-side SFF2 editing/export remain active.`
-                  : "Running in static browser mode. Connect a FastAPI backend URL to enable stem separation & audio transcription."}
+                  ? `Offline (${backendError}). On-Device AI (Basic Pitch ONNX + 10-stem DSP), Web MIDI, MIDI Map, and SFF2 editing/export remain active.`
+                  : "On-Device AI runs Basic Pitch ONNX & 10-stem DSP free right on this device. Optionally connect a free Colab GPU or local backend URL below."}
               </p>
             )}
+
+            <div
+              id="card-colab-free-gpu"
+              style={{
+                background: "var(--bg-chassis)",
+                border: "1px solid rgba(34, 197, 94, 0.28)",
+                borderRadius: "var(--radius-sm)",
+                padding: "10px",
+                display: "flex",
+                flexDirection: "column",
+                gap: 8,
+              }}
+            >
+              <div className="settings-group-head">
+                <span
+                  style={{
+                    fontSize: 12,
+                    fontWeight: 600,
+                    color: "var(--text-primary)",
+                  }}
+                >
+                  Optional Free GPU Backend (Demucs + YouTube)
+                </span>
+                <span className="ui-badge is-emerald">Free</span>
+              </div>
+              <p className="settings-hint">
+                Launch a free Google Colab T4 GPU backend for{" "}
+                <strong style={{ color: "var(--text-primary)" }}>Demucs htdemucs_6s</strong>{" "}
+                and{" "}
+                <strong style={{ color: "var(--text-primary)" }}>yt-dlp</strong>{" "}
+                YouTube links — zero account or paid API required for Cloudflare Tunnel. Paste the printed{" "}
+                <code>https://*.trycloudflare.com</code> URL above and tap Test.
+              </p>
+              <div>
+                <a
+                  id="link-colab-free-backend"
+                  href={COLAB_BACKEND_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ui-btn is-emerald is-sm"
+                  style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 6 }}
+                >
+                  <ExternalLink size={13} />
+                  Open Free Colab Notebook
+                </a>
+              </div>
+            </div>
+          </section>
+
+          {/* Optional Custom Free Piped / Invidious Mirror */}
+          <section className="settings-group">
+            <div className="settings-group-head">
+              <h3 className="settings-group-title">
+                <Globe size={13} />
+                Free Piped / Invidious Mirror (Optional)
+              </h3>
+              <span className={`ui-badge ${pipedUrl ? "is-emerald" : ""}`}>
+                {pipedUrl ? "Custom Mirror" : "Default Mirrors"}
+              </span>
+            </div>
+
+            <label className="settings-field">
+              <span className="settings-label">Custom Free Piped/Invidious Mirror URL</span>
+              <input
+                id="input-piped-url"
+                type="url"
+                className="studio-input is-mono"
+                placeholder="https://api.piped.private.coffee (optional)"
+                autoComplete="off"
+                value={pipedDraft}
+                onChange={(e) => {
+                  setPipedDraft(e.target.value);
+                  if (pipedFeedback) setPipedFeedback(null);
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    handleSavePipedUrl(pipedDraft);
+                  }
+                }}
+              />
+            </label>
+
+            <div className="settings-row">
+              <span className="settings-hint">
+                {pipedFeedback ??
+                  "Tried first by the on-device link fetcher (saved locally under psr_sx920_piped_url)."}
+              </span>
+              <div style={{ display: "flex", gap: 6, flexShrink: 0 }}>
+                {(pipedDraft || pipedUrl) && (
+                  <button
+                    id="btn-clear-piped-url"
+                    type="button"
+                    className="ui-btn is-danger is-sm"
+                    onClick={() => handleSavePipedUrl("")}
+                  >
+                    Clear
+                  </button>
+                )}
+                <button
+                  id="btn-save-piped-url"
+                  type="button"
+                  className="ui-btn is-primary is-sm"
+                  onClick={() => handleSavePipedUrl(pipedDraft)}
+                >
+                  Save
+                </button>
+              </div>
+            </div>
           </section>
 
           {/* Optional Gemini API Key */}

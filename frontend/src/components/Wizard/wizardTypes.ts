@@ -147,7 +147,8 @@ export interface Phase4State {
   /** sectionName -> barIndexStr -> { root, chord_type } */
   chord_overrides: Record<string, Record<string, { root: number; chord_type: string }>>;
   use_onnx?: boolean;
-  mix_estimates?: Record<string, { pan?: number; volume?: number; rms_db?: number }>;
+  engine_used?: string;
+  mix_estimates?: Record<string, { pan?: number; volume?: number; reverb?: number; rms_db?: number }>;
 }
 
 export interface Phase5State {
@@ -178,7 +179,7 @@ export interface Phase6State {
 export interface WizardProject {
   id: string;
   name: string;
-  source_type: "audio" | "youtube" | "midi" | "sty" | "demo";
+  source_type: "none" | "audio" | "youtube" | "url" | "mic" | "midi" | "sty";
   source_filename?: string | null;
   current_phase: number;
   approved_phases: Record<string, boolean>;
@@ -417,7 +418,7 @@ export function createEmptyWizardProject(name = "New PSR-SX920 Style"): WizardPr
   return {
     id: `local_${Date.now()}`,
     name,
-    source_type: "demo",
+    source_type: "none",
     source_filename: null,
     current_phase: 1,
     approved_phases: { "1": false, "2": false, "3": false, "4": false, "5": false, "6": false },
@@ -427,35 +428,24 @@ export function createEmptyWizardProject(name = "New PSR-SX920 Style"): WizardPr
       time_sig_denom: tsDenom,
       beat1_offset_sec: 0,
       total_bars: totalBars,
-      duration_sec: barBounds[totalBars],
+      duration_sec: 0,
       key_sig_sf: 0,
       key_sig_mi: 0,
       key_label: "C Major",
-      chords_per_bar: Array.from({ length: totalBars }, (_, b) => ({
-        bar: b,
-        start_sec: barBounds[b],
-        end_sec: barBounds[b + 1],
-        root: 0,
-        root_name: "C",
-        chord_type: "Maj",
-        chord_type_id: 0,
-        label: "C",
-        confidence: 1,
-        bass_note: 0,
-      })),
-      waveform_peaks: { mins: [], maxs: [], duration_sec: barBounds[totalBars], buckets: 512 },
+      chords_per_bar: [],
+      waveform_peaks: { mins: [], maxs: [], duration_sec: 0, buckets: 512 },
       beat_times_sec: beatTimes,
       bar_boundaries_sec: barBounds,
-      energy_per_bar: Array(totalBars).fill(0.55),
-      engine_used: "local",
+      energy_per_bar: [],
+      engine_used: "pending",
     },
     phase2: {
       mode: "fast",
       indian_percussion_mode: false,
       stems: {},
       indian_perc_events: [],
-      vocals_removed: true,
-      engine_used: "static_preview",
+      vocals_removed: false,
+      engine_used: "pending",
     },
     phase3: {
       sections: defaultSectionMappings(),
@@ -507,8 +497,8 @@ export function defaultSectionMappings(): SectionMapping[] {
   });
 }
 
-/** Synthesize deterministic waveform peaks from section notes so WaveformCanvas is expressive in Static Mode. */
-export function synthesizeDemoWaveform(
+/** Compute note-density envelope bars for discrete .mid/.sty imports (no PCM waveform exists). */
+export function computeMidiActivityPeaks(
   sectionNotes: Record<string, Record<string, WizardNote[]>>,
   sections: SectionMapping[],
   totalBars: number,
@@ -523,7 +513,7 @@ export function synthesizeDemoWaveform(
   const tpb = ticksPerBar(tsNum, tsDenom, DEFAULT_PPQ);
   const mins = new Array<number>(buckets).fill(0);
   const maxs = new Array<number>(buckets).fill(0);
-  const energy = new Array<number>(buckets).fill(0.1);
+  const energy = new Array<number>(buckets).fill(0);
 
   for (const sec of sections) {
     const chMap = sectionNotes[sec.name] ?? {};
@@ -535,8 +525,8 @@ export function synthesizeDemoWaveform(
         const idx = Math.floor(absFrac * buckets);
         if (idx >= 0 && idx < buckets) {
           const amp = Math.max(0.08, Math.min(1, n.velocity / 127));
-          energy[idx] = Math.min(1, energy[idx] + amp * 0.42);
-          if (idx + 1 < buckets) energy[idx + 1] = Math.min(1, energy[idx + 1] + amp * 0.22);
+          energy[idx] = Math.min(1, energy[idx] + amp * 0.48);
+          if (idx + 1 < buckets) energy[idx + 1] = Math.min(1, energy[idx + 1] + amp * 0.24);
           if (idx + 2 < buckets && n.end_tick - n.start_tick > secLenTicks / (sec.bars * 8)) {
             energy[idx + 2] = Math.min(1, energy[idx + 2] + amp * 0.14);
           }
@@ -546,55 +536,12 @@ export function synthesizeDemoWaveform(
   }
 
   for (let i = 0; i < buckets; i++) {
-    const shimmer = 0.72 + 0.28 * Math.sin(i * 1.9 + 0.4) * Math.cos(i * 0.47);
-    const val = Math.min(0.96, Math.max(0.06, energy[i] * shimmer));
+    const val = Math.min(0.96, energy[i]);
     maxs[i] = Number(val.toFixed(3));
-    mins[i] = Number((-val * (0.9 + 0.1 * Math.sin(i * 3.1))).toFixed(3));
+    mins[i] = Number((-val).toFixed(3));
   }
 
   return { mins, maxs, duration_sec: Number(durationSec.toFixed(4)), buckets };
-}
-
-/** Build default simulated stem RMS badges for Static Mobile Mode. */
-export function buildSimulatedStems(
-  sectionNotes: Record<string, Record<string, WizardNote[]>>,
-  indianMode: boolean
-): Record<string, StemMetadata> {
-  const chEnergies = new Map<number, number>();
-  for (let ch = 8; ch <= 15; ch++) {
-    let totalVel = 0;
-    let count = 0;
-    for (const chMap of Object.values(sectionNotes)) {
-      const notes = chMap[String(ch)] ?? [];
-      for (const n of notes) {
-        totalVel += n.velocity;
-        count += 1;
-      }
-    }
-    chEnergies.set(ch, count > 0 ? totalVel / count : 0);
-  }
-  const toDb = (avgVel: number, scale = 1) => {
-    if (avgVel <= 0) return -60;
-    const norm = Math.max(0.01, Math.min(1, (avgVel / 127) * scale));
-    return Number((20 * Math.log10(norm)).toFixed(1));
-  };
-
-  return {
-    kick: { name: "kick", rms_db: toDb(chEnergies.get(8) ?? 90, 0.92), pan_est: 0 },
-    snare: { name: "snare", rms_db: toDb(chEnergies.get(8) ?? 80, 0.78), pan_est: -0.05 },
-    hihat: { name: "hihat", rms_db: toDb(chEnergies.get(8) ?? 65, 0.62), pan_est: 0.22 },
-    toms: { name: "toms", rms_db: toDb(chEnergies.get(9) ?? 55, 0.56), pan_est: -0.1 },
-    cymbals_perc: {
-      name: "cymbals_perc",
-      rms_db: toDb(chEnergies.get(9) ?? (indianMode ? 95 : 58), indianMode ? 0.88 : 0.55),
-      pan_est: 0.15,
-    },
-    bass: { name: "bass", rms_db: toDb(chEnergies.get(10) ?? 88, 0.85), pan_est: 0 },
-    guitar: { name: "guitar", rms_db: toDb(chEnergies.get(11) ?? 72, 0.72), pan_est: -0.25 },
-    piano: { name: "piano", rms_db: toDb(chEnergies.get(12) ?? 78, 0.76), pan_est: 0.18 },
-    other: { name: "other", rms_db: toDb(chEnergies.get(13) ?? 66, 0.66), pan_est: 0.1 },
-    vocals: { name: "vocals", rms_db: -48.0, pan_est: 0 },
-  };
 }
 
 /** Extract paired WizardNote[] arrays from raw StyleEvent[] in an SFF2 StyleSection. */
@@ -642,7 +589,7 @@ function eventsToChannelNotes(events: StyleEvent[], tpb: number): Record<string,
 /** Convert a parsed SFF2 / MIDI StyleDocument directly into editable WizardProject state. */
 export function styleDocToWizardProject(
   style: StyleDocument,
-  sourceType: "demo" | "sty" | "midi",
+  sourceType: "sty" | "midi",
   sourceFilename?: string,
   indianModeHint?: boolean
 ): WizardProject {
@@ -706,8 +653,8 @@ export function styleDocToWizardProject(
     indianModeHint ??
     channels.some(
       (c) =>
-        c.msb === 126 && c.pc_midi === 114
-        || /indian|tabla|dholak/i.test(c.voice_name)
+        (c.msb === 126 && c.pc_midi === 114) ||
+        /indian|tabla|dholak/i.test(c.voice_name)
     );
 
   // Flatten CASM rules (or generate defaults for missing channels).
@@ -728,25 +675,23 @@ export function styleDocToWizardProject(
     if (!sec) return 0.5;
     const chMap = sectionNotes[sec.name] ?? {};
     const count = Object.values(chMap).reduce((sum, arr) => sum + arr.length, 0);
-    return Number(Math.max(0.2, Math.min(1, count / Math.max(1, sec.bars * 24))).toFixed(2));
+    return Number(Math.max(0.15, Math.min(1, count / Math.max(1, sec.bars * 24))).toFixed(2));
   });
 
-  const peaks = synthesizeDemoWaveform(sectionNotes, sections, totalBars, bpm, tsNum, tsDenom);
-  const genre = detectedIndian ? "indian_devotional" : /worship|ballad/i.test(style.name) ? "worship_ballad" : "pop_rock";
-
-  // Demo styles start ready to edit or jump right through gates (all 1..5 approved for instant inspection/export).
-  const approved =
-    sourceType === "demo"
-      ? { "1": true, "2": true, "3": true, "4": true, "5": true, "6": false }
-      : { "1": false, "2": false, "3": false, "4": false, "5": false, "6": false };
+  const peaks = computeMidiActivityPeaks(sectionNotes, sections, totalBars, bpm, tsNum, tsDenom);
+  const genre = detectedIndian
+    ? "indian_devotional"
+    : /worship|ballad/i.test(style.name)
+      ? "worship_ballad"
+      : "pop_rock";
 
   return {
     id: `local_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
     name: style.name || sourceFilename?.replace(/\.(S920\.)?(sty|mid|midi)$/i, "") || "Imported Style",
     source_type: sourceType,
     source_filename: sourceFilename ?? null,
-    current_phase: sourceType === "demo" ? 1 : 1,
-    approved_phases: approved,
+    current_phase: 1,
+    approved_phases: { "1": false, "2": false, "3": false, "4": false, "5": false, "6": false },
     phase1: {
       bpm,
       time_sig_num: tsNum,
@@ -773,20 +718,20 @@ export function styleDocToWizardProject(
       beat_times_sec: beatTimes,
       bar_boundaries_sec: barBounds,
       energy_per_bar: energyPerBar,
-      engine_used: sourceType === "demo" ? "sff2_sample" : sourceType === "midi" ? "midi_import" : "sff2_import",
+      engine_used: sourceType === "midi" ? "midi_import" : "sff2_import",
     },
     phase2: {
       mode: "fast",
       indian_percussion_mode: detectedIndian,
-      stems: buildSimulatedStems(sectionNotes, detectedIndian),
+      stems: {},
       indian_perc_events: [],
-      vocals_removed: true,
-      engine_used: sourceType === "demo" ? "static_demo_stems" : "static_import_stems",
+      vocals_removed: false,
+      engine_used: "discrete_midi_tracks",
     },
     phase3: {
       sections,
       genre,
-      advisor_source: sourceType === "demo" ? "sff2_sample" : "sff2_import",
+      advisor_source: sourceType === "midi" ? "midi_import" : "sff2_import",
     },
     phase4: {
       quantize_grid: "1/16",
@@ -796,6 +741,7 @@ export function styleDocToWizardProject(
       ref_chord_type: "Maj",
       section_notes: sectionNotes,
       chord_overrides: {},
+      engine_used: sourceType === "midi" ? "midi_import" : "sff2_import",
     },
     phase5: {
       genre,
@@ -804,7 +750,7 @@ export function styleDocToWizardProject(
       ots_presets: otsPresets,
       effects: createEmptyDefaultEffects(),
       style_dynamics: 100,
-      advisor_source: sourceType === "demo" ? "sff2_sample" : "sff2_import",
+      advisor_source: sourceType === "midi" ? "midi_import" : "sff2_import",
     },
     phase6: {
       validation_report: null,
@@ -1233,10 +1179,101 @@ export function getStarterDrumNotes(
   return [36, 38, 42, 46];
 }
 
-/** Client-side DB-verified PSR-SX920 Voice, CASM, Effects & OTS preset generator (Static Mobile Mode). */
+export interface StemMixEstimate {
+  volume?: number;
+  pan?: number;
+  reverb?: number;
+  chorus?: number;
+  rms_db?: number;
+}
+
+/** Derive real MIDI CC7/CC10/CC91 values for Yamaha Ch 9–16 from separated stem RMS dB & pan estimates. */
+export function extractStemMixEstimates(
+  stems: Record<string, StemMetadata>,
+  existing?: Record<string, StemMixEstimate>
+): Record<number, { volume: number; pan: number; reverb: number }> {
+  const stemToDb = (name: string) => {
+    const raw = stems[name]?.rms_db ?? existing?.[name]?.rms_db;
+    return typeof raw === "number" && Number.isFinite(raw) ? raw : undefined;
+  };
+  const stemToPan = (name: string) => {
+    const est = existing?.[name]?.pan;
+    if (typeof est === "number" && Number.isFinite(est)) {
+      return est >= 0 && est <= 127 ? Math.round(est) : clamp7(64 + est * 48);
+    }
+    const p = stems[name]?.pan_est;
+    if (typeof p === "number" && Number.isFinite(p)) {
+      return clamp7(64 + p * 48);
+    }
+    return undefined;
+  };
+  const dbToCc7 = (db: number | undefined, fallback: number): number => {
+    if (db === undefined) return fallback;
+    if (db <= -55) return 72;
+    const norm = Math.max(0, Math.min(1, (db + 42) / 36));
+    return clamp7(68 + norm * 54);
+  };
+  const dbToReverb = (db: number | undefined, fallback: number): number => {
+    if (db === undefined) return fallback;
+    // Quieter atmospheric stems get slightly richer hall depth; punchy low-end stays tight.
+    return clamp7(fallback + (db < -24 ? 10 : db > -10 ? -6 : 0));
+  };
+
+  const drum1Db = Math.max(stemToDb("kick") ?? -60, stemToDb("snare") ?? -60, stemToDb("hihat") ?? -60);
+  const drum2Db = Math.max(stemToDb("toms") ?? -60, stemToDb("cymbals_perc") ?? -60);
+  const hasDrum1 = drum1Db > -60;
+  const hasDrum2 = drum2Db > -60;
+
+  return {
+    8: {
+      volume: hasDrum1 ? dbToCc7(drum1Db, 112) : 112,
+      pan: stemToPan("kick") ?? 64,
+      reverb: hasDrum1 ? dbToReverb(drum1Db, 20) : 20,
+    },
+    9: {
+      volume: hasDrum2 ? dbToCc7(drum2Db, 98) : 98,
+      pan: stemToPan("cymbals_perc") ?? 66,
+      reverb: hasDrum2 ? dbToReverb(drum2Db, 28) : 28,
+    },
+    10: {
+      volume: dbToCc7(stemToDb("bass"), 108),
+      pan: 64,
+      reverb: dbToReverb(stemToDb("bass"), 14),
+    },
+    11: {
+      volume: dbToCc7(stemToDb("guitar"), 92),
+      pan: stemToPan("guitar") ?? 44,
+      reverb: dbToReverb(stemToDb("guitar"), 44),
+    },
+    12: {
+      volume: dbToCc7(stemToDb("piano"), 96),
+      pan: stemToPan("piano") ?? 78,
+      reverb: dbToReverb(stemToDb("piano"), 48),
+    },
+    13: {
+      volume: dbToCc7(stemToDb("other"), 80),
+      pan: stemToPan("other") ?? 64,
+      reverb: dbToReverb(stemToDb("other"), 72),
+    },
+    14: {
+      volume: dbToCc7(stemToDb("other") ?? stemToDb("guitar"), 88),
+      pan: 46,
+      reverb: dbToReverb(stemToDb("other"), 56),
+    },
+    15: {
+      volume: dbToCc7(stemToDb("guitar") ?? stemToDb("piano"), 84),
+      pan: 82,
+      reverb: dbToReverb(stemToDb("guitar"), 48),
+    },
+  };
+}
+
+/** Client-side DB-verified PSR-SX920 Voice, CASM, Effects, Stem Mix & OTS preset generator. */
 export function smartSuggestVoices(
   genre: string,
-  indianMode: boolean
+  indianMode: boolean,
+  stems?: Record<string, StemMetadata>,
+  mixEstimates?: Record<string, StemMixEstimate>
 ): {
   genre: string;
   channels: ChannelSetup[];
@@ -1319,21 +1356,27 @@ export function smartSuggestVoices(
     ? pickVoice(["SynthBrass", "Square", "Saw"], { name: "Brass", msb: 0, lsb: 112, pc_midi: 61 })
     : pickVoice(["CleanGuitar", "70sSuitcaseWarm1", "Strings"], { name: "CleanGuitar", msb: 0, lsb: 112, pc_midi: 27 });
 
+  const hasExtractedMix = Boolean(
+    (stems && Object.keys(stems).length > 0) ||
+      (mixEstimates && Object.keys(mixEstimates).length > 0)
+  );
+  const stemMix = hasExtractedMix ? extractStemMixEstimates(stems ?? {}, mixEstimates) : null;
+
   const entries = [
-    { ch: 8, item: kit1, drum: true, vol: 112, pan: 64, rev: 20, cho: 4 },
-    { ch: 9, item: kit2, drum: true, vol: 98, pan: 66, rev: 28, cho: 8 },
-    { ch: 10, item: bass, drum: false, vol: 108, pan: 64, rev: 14, cho: 0 },
-    { ch: 11, item: ch1, drum: false, vol: 92, pan: 44, rev: 44, cho: 22 },
-    { ch: 12, item: ch2, drum: false, vol: 96, pan: 78, rev: 48, cho: 18 },
-    { ch: 13, item: pad, drum: false, vol: 76, pan: 64, rev: 72, cho: 42 },
-    { ch: 14, item: ph1, drum: false, vol: 90, pan: 46, rev: 56, cho: 24 },
-    { ch: 15, item: ph2, drum: false, vol: 84, pan: 82, rev: 48, cho: 20 },
+    { ch: 8, item: kit1, drum: true, vol: stemMix?.[8]?.volume ?? 112, pan: stemMix?.[8]?.pan ?? 64, rev: stemMix?.[8]?.reverb ?? 20, cho: 4 },
+    { ch: 9, item: kit2, drum: true, vol: stemMix?.[9]?.volume ?? 98, pan: stemMix?.[9]?.pan ?? 66, rev: stemMix?.[9]?.reverb ?? 28, cho: 8 },
+    { ch: 10, item: bass, drum: false, vol: stemMix?.[10]?.volume ?? 108, pan: stemMix?.[10]?.pan ?? 64, rev: stemMix?.[10]?.reverb ?? 14, cho: 0 },
+    { ch: 11, item: ch1, drum: false, vol: stemMix?.[11]?.volume ?? 92, pan: stemMix?.[11]?.pan ?? 44, rev: stemMix?.[11]?.reverb ?? 44, cho: 22 },
+    { ch: 12, item: ch2, drum: false, vol: stemMix?.[12]?.volume ?? 96, pan: stemMix?.[12]?.pan ?? 78, rev: stemMix?.[12]?.reverb ?? 48, cho: 18 },
+    { ch: 13, item: pad, drum: false, vol: stemMix?.[13]?.volume ?? 76, pan: stemMix?.[13]?.pan ?? 64, rev: stemMix?.[13]?.reverb ?? 72, cho: 42 },
+    { ch: 14, item: ph1, drum: false, vol: stemMix?.[14]?.volume ?? 90, pan: stemMix?.[14]?.pan ?? 46, rev: stemMix?.[14]?.reverb ?? 56, cho: 24 },
+    { ch: 15, item: ph2, drum: false, vol: stemMix?.[15]?.volume ?? 84, pan: stemMix?.[15]?.pan ?? 82, rev: stemMix?.[15]?.reverb ?? 48, cho: 20 },
   ];
 
   const channels: ChannelSetup[] = entries.map((e) => {
     const isMega =
       !e.drum &&
-      ("voice_type" in e.item && String(e.item.voice_type) === "MegaVoice" ||
+      (("voice_type" in e.item && String(e.item.voice_type) === "MegaVoice") ||
         Boolean(getMegaVoiceMap(e.item.msb, e.item.lsb, e.item.pc_midi)));
     return {
       channel: e.ch,
@@ -1341,11 +1384,11 @@ export function smartSuggestVoices(
       msb: e.item.msb,
       lsb: e.item.lsb,
       pc_midi: e.item.pc_midi,
-      volume: e.vol,
-      pan: e.pan,
+      volume: clamp7(e.vol),
+      pan: clamp7(e.pan),
       expression: 127,
-      reverb: e.rev,
-      chorus: e.cho,
+      reverb: clamp7(e.rev),
+      chorus: clamp7(e.cho),
       variation: 0,
       voice_name: e.item.name,
       is_drum: e.drum,
@@ -1410,7 +1453,7 @@ export function smartSuggestVoices(
     ots_presets: createDefaultOtsPresets(),
     effects,
     style_dynamics: isIndian ? 104 : isEdm ? 112 : 98,
-    advisor_source: "client_catalog_preset",
+    advisor_source: hasExtractedMix ? "db_verified+stem_mix" : "db_verified_catalog",
   };
 }
 

@@ -409,6 +409,120 @@
   line-height: 1.3;
 }
 
+.wz-hero-panel {
+  border-color: rgba(56, 189, 248, 0.4);
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.08) 0%, var(--bg-panel) 100%);
+}
+
+.wz-source-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.wz-source-grid > :last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 720px) {
+  .wz-wide .wz-source-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .wz-wide .wz-source-grid > :last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
+
+.wz-source-card-recording {
+  border-color: rgba(244, 63, 94, 0.65);
+  background: var(--tint-rose);
+}
+
+.wz-rec-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-rose);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.wz-rec-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--accent-rose);
+  animation: wz-pulse 1s ease-in-out infinite;
+}
+
+@keyframes wz-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+.wz-url-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.wz-input-hint {
+  font-size: 10px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.wz-empty-state {
+  text-align: center;
+  align-items: center;
+  padding: 18px 14px;
+  border-style: dashed;
+  border-color: var(--border-strong);
+}
+
+.wz-empty-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-emerald);
+}
+
+.wz-meter-track {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  min-width: 44px;
+}
+
+.wz-meter-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.06s linear;
+}
+
+.wz-engine-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  background: var(--tint-emerald);
+  color: var(--accent-emerald);
+  align-self: flex-start;
+  max-width: 100%;
+}
+
+.wz-engine-pill.wz-engine-backend {
+  border-color: rgba(56, 189, 248, 0.45);
+  background: var(--tint-cyan);
+  color: var(--accent-cyan);
+}
+
 /* Waveform Canvas */
 .wz-waveform-box {
   display: flex;

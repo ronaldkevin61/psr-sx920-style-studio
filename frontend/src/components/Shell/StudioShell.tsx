@@ -22,6 +22,7 @@ export interface StudioShellProps {
   onOpenSettings: () => void;
   midiState: WebMidiState;
   audioState: AudioEngineState;
+  backendConnected?: boolean;
   toastMessage?: string | null;
   children: ReactNode;
 }
@@ -46,6 +47,7 @@ export function StudioShell({
   onOpenSettings,
   midiState,
   audioState,
+  backendConnected = false,
   toastMessage,
   children,
 }: StudioShellProps) {
@@ -83,6 +85,10 @@ export function StudioShell({
             ? "ERR"
             : "AUDIO";
 
+  const aiModeLabel = backendConnected ? "Full AI Backend" : "On-Device AI (Free)";
+  const aiModeShort = backendConnected ? "FULL" : "AI";
+  const aiModeTone = backendConnected ? "is-cyan" : "is-emerald";
+
   return (
     <div className="studio-viewport">
       <div className={`studio-shell${isWideEditor ? " is-wide" : ""}`}>
@@ -98,6 +104,18 @@ export function StudioShell({
           </div>
 
           <div className="studio-header-actions">
+            <button
+              id="pill-ai-mode"
+              type="button"
+              className={`status-pill ${aiModeTone}`}
+              onClick={onOpenSettings}
+              aria-label={aiModeLabel}
+              title={aiModeLabel}
+            >
+              <span className="status-dot" aria-hidden="true" />
+              <span className="status-pill-label">{aiModeShort}</span>
+            </button>
+
             <button
               id="pill-midi-status"
               type="button"
@@ -142,7 +160,7 @@ export function StudioShell({
               className="header-icon-btn"
               onClick={onOpenSettings}
               aria-label="Open Studio Settings"
-              title="Settings"
+              title={`Settings · ${aiModeLabel}`}
             >
               <Settings size={15} />
             </button>

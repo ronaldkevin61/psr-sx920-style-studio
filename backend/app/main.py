@@ -683,6 +683,21 @@ def create_app(
     async def get_project(request: Request, project_id: str) -> dict[str, Any]:
         return _load_project_or_404(_get_store(request), project_id)
 
+    @app.get("/api/projects/{project_id}/audio.wav")
+    async def get_project_audio_wav(request: Request, project_id: str) -> FileResponse:
+        store = _get_store(request)
+        project = _load_project_or_404(store, project_id)
+        wav_path = project.get("audio_wav_path")
+        if not wav_path:
+            raise HTTPException(status_code=404, detail="Project has no ingested audio WAV yet.")
+        source_dir = (store.project_dir(project_id) / "source").resolve()
+        target = Path(wav_path).resolve()
+        if not target.is_relative_to(source_dir) or target.suffix.lower() != ".wav":
+            raise HTTPException(status_code=403, detail="Invalid project audio path.")
+        if not target.is_file():
+            raise HTTPException(status_code=404, detail="Project audio WAV file not found.")
+        return FileResponse(path=str(target), media_type="audio/wav", filename="audio.wav")
+
     @app.delete("/api/projects/{project_id}")
     async def delete_project(request: Request, project_id: str) -> dict[str, Any]:
         store = _get_store(request)

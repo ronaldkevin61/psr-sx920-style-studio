@@ -177,10 +177,10 @@ export function LibraryView({
   return (
     <div className="lib-layout">
       <div className="lib-col">
-        {/* Verified Built-In Samples */}
-        <section className="console-panel" aria-label="Built-in Sample Styles">
+        {/* Factory Reference Styles */}
+        <section className="console-panel" aria-label="Factory Reference Styles">
           <div className="console-panel-head">
-            <span className="console-label">Verified Sample Styles</span>
+            <span className="console-label">Factory Reference Styles</span>
             <span className="ui-badge is-emerald">SFF2 Ready</span>
           </div>
 
@@ -294,7 +294,7 @@ export function LibraryView({
 
           {!backendConnected ? (
             <div className="empty-state">
-              Static Mobile Mode active. Connect a Python AI Backend in Settings to manage server-side projects.
+              On-Device AI (Free) active. Connect a Python AI Backend (or free Colab GPU) in Settings to manage server-side projects.
             </div>
           ) : projects.length === 0 ? (
             <div className="empty-state">
@@ -352,7 +352,7 @@ export function LibraryView({
 
           {!activeStyle ? (
             <div className="empty-state">
-              Load a sample style or import a `.sty` / `.mid` file to export.
+              Load a factory reference style or import a `.sty` / `.mid` file to export.
             </div>
           ) : (
             <>
@@ -430,7 +430,7 @@ export function LibraryView({
 
           {!report ? (
             <div className="empty-state">
-              Tap Validate on any sample or active style to inspect chunks, bar alignment, CASM coverage, OTSc count, and MegaVoice safety.
+              Tap Validate on any factory reference or active style to inspect chunks, bar alignment, CASM coverage, OTSc count, and MegaVoice safety.
             </div>
           ) : (
             <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
