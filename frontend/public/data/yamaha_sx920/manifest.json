@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0.0",
+  "device": "Yamaha PSR-SX920",
+  "generated_at": "2026-12-25T15:56:23.450167+00:00",
+  "voices_scope": "melodic_only_drum_kits_in_drum_kits_json",
+  "drum_kit_note_inheritance": "Cells marked ':Same as StandardKit' (light gray legend fill) inherit StandardKit1 (127-0-1) mapping with inherited_from_standard_kit=true. Cells marked ':No Sound' are omitted from notes dict.",
+  "sources": {
+    "main_xlsx": {
+      "url": "https://data.yamaha.com/download/files/2941137",
+      "description": "PSR-SX920 / SX720+ / SX720 Data List (EN, 41 sheets)",
+      "cache_file": "psrsx920_sx720+_sx720_en_dl_b0.xlsx",
+      "archive_bytes": 1145690,
+      "archive_sha256": "0949e387d69c5390ec08135cd2ea096e096bdd259a5cab8f5de0f4aa4cf3ebe7",
+      "inner_file": "psrsx920_sx720+_sx720_en_dl_b0.xlsx",
+      "inner_bytes": 1284255,
+      "inner_sha256": "b43faafeccf552438475ee193a50cef7dab2830353ae30f3d9f9dce8f345a95b"
+    },
+    "additional_xlsx": {
+      "url": "https://data.yamaha.com/download/files/2941159",
+      "description": "PSR-SX920 / SX720+ / SX720 Additional Data List (EN/DE/FR/ES, 4 sheets)",
+      "cache_file": "psrsx920_sx720+_sx720_additional_dl_en_de_fr_es_b0.xlsx",
+      "archive_bytes": 26258,
+      "archive_sha256": "9732a80f3b30779fdabe038f5a590d43f033969718f103bb3b94b53343ed746c",
+      "inner_file": "psrsx920_sx720+_sx720_additional_dl_en_de_fr_es_b0.xlsx",
+      "inner_bytes": 30636,
+      "inner_sha256": "2c73e754fc64a64f326f9eac5ca6f7f7c4ec7e2247d19dbca38af252564e1c84"
+    },
+    "voicelist_msts_zip": {
+      "url": "https://data.yamaha.com/download/files/2323863",
+      "description": "Yamaha PSR-SX920 Voice List (MIDI Song to Style parse file)",
+      "cache_file": "Yamaha_PSR-SX920_VoiceList.zip",
+      "archive_bytes": 19388,
+      "archive_sha256": "e7b7ea2b3734627cb71cb6b101d8a82c572097f429a6fd27874e6db40dd95c9e",
+      "inner_file": "Yamaha PSR-SX920.txt",
+      "inner_bytes": 76595,
+      "inner_sha256": "d0a99b47cc2339d9619a9694cea1d20f10b4dd036dbcf61b0aee3d29ce17336e"
+    },
+    "voicelist_cubase_zip": {
+      "url": "https://data.yamaha.com/download/files/2316459",
+      "description": "Yamaha PSR-SX920 Voice List (Cubase Patch Name Script)",
+      "cache_file": "Yamaha_PSR-SX920.zip",
+      "archive_bytes": 19816,
+      "archive_sha256": "903bc6a422eabc585c2ec3d6bbc383375c22927f10f8c401d16ccb920281ab7a",
+      "inner_file": "Yamaha PSR-SX920.txt",
+      "inner_bytes": 76583,
+      "inner_sha256": "1c818f9e0f3b5154813453cbc0d5ddd53f8ea66256111b859c70af798b5750f2"
+    }
+  },
+  "main_workbook_total_sheets": 41,
+  "additional_workbook_total_sheets": 4,
+  "sheets_parsed_main": [
+    "Voice List SX920",
+    "MegaVoice Map SX920",
+    "S.Art2 Art+ Articulation SX920",
+    "Drum&SFX Kit List SX920",
+    "Style List 920",
+    "Multi Pad Bank List SX920",
+    "EFX Type List Reverb Block 920",
+    "EFX Type List Chorus Block 920",
+    "Variation&Insertion Block 920",
+    "Effect Parameter List SX920",
+    "Effect Data Assign Table SX920",
+    "KBD Harmony&Arpeggio Type SX920",
+    "VH (Vocal Harmony Type) SX920",
+    "VH (Chordal Type) SX920",
+    "VH (Vocal Effect) SX920",
+    "VH (Parameters) SX920",
+    "VH (Carrier) SX920",
+    "VH VocalEffect Param SX920",
+    "Parameter Chart",
+    "MIDI Data Format BackgroundInfo",
+    "MIDI Channel Message (1)",
+    "MIDI Channel Message (2)",
+    "XG Parameter Change Table",
+    "System Exclusive Messages (1)",
+    "System Exclusive Messages (2)",
+    "Song Meta Event",
+    "Song System Exclusive Message",
+    "MIDI Implementation Chart"
+  ],
+  "sheets_parsed_additional": [
+    "Voice List",
+    "Style List",
+    "Multi Pad Bank List"
+  ],
+  "sheets_skipped_main": {
+    "Contents": "Table of contents",
+    "Voice List SX720+_SX720": "SX720+/SX720 variant sheet",
+    "MegaVoice Map SX720+_SX720": "SX720+/SX720 variant sheet",
+    "S.Art+Articulation SX720+_SX720": "SX720+/SX720 variant sheet",
+    "Drum&SFX Kit List SX720+_SX720": "SX720+/SX720 variant sheet",
+    "Style List 720+_SX720": "SX720+/SX720 variant sheet",
+    "Multi Pad BankList SX720+_SX720": "SX720+/SX720 variant sheet",
+    "EFXTypeListReverbBlock 720+_720": "SX720+/SX720 variant sheet",
+    "EFXTypeListChorusBlock 720+_720": "SX720+/SX720 variant sheet",
+    "Variation&InsertionBlk 720+_720": "SX720+/SX720 variant sheet",
+    "Effect Parameter List 720+_720": "SX720+/SX720 variant sheet",
+    "EffectDataAssignTable 720+_720": "SX720+/SX720 variant sheet",
+    "KBD Hrmny&Arp Type SX720+_SX720": "SX720+/SX720 variant sheet"
+  },
+  "sheets_skipped_additional": {
+    "Contents": "Table of contents"
+  },
+  "sheet_record_counts": {
+    "Voice List SX920": 1650,
+    "Voice List SX920 (melodic)": 1587,
+    "Voice List SX920 (drum_kits_meta)": 63,
+    "Additional Data List: Voice List": 97,
+    "Additional Data List: Voice List (melodic)": 80,
+    "Additional Data List: Voice List (drum_kits)": 17,
+    "Drum&SFX Kit List SX920": 63,
+    "drum_kits_total_with_additional": 80,
+    "MegaVoice Map SX920": 82,
+    "S.Art2 Art+ Articulation SX920": 27,
+    "EFX Type List Reverb Block 920": 60,
+    "EFX Type List Chorus Block 920": 108,
+    "Variation&Insertion Block 920": 360,
+    "Effect Parameter List SX920": 1070,
+    "Effect Data Assign Table SX920": 42,
+    "Style List 920": 575,
+    "Additional Data List: Style List": 79,
+    "Multi Pad Bank List SX920": 500,
+    "Additional Data List: Multi Pad Bank List": 35,
+    "KBD Harmony&Arpeggio Type SX920": 246,
+    "VH (Vocal Harmony Type) SX920": 75,
+    "VH (Chordal Type) SX920": 41,
+    "VH (Vocal Effect) SX920": 24,
+    "VH (Parameters) SX920": 79,
+    "VH (Carrier) SX920": 20,
+    "VH VocalEffect Param SX920": 118,
+    "Parameter Chart": 626,
+    "MIDI Data Format BackgroundInfo": 128,
+    "MIDI Channel Message (1)": 55,
+    "MIDI Channel Message (2)": 32,
+    "XG Parameter Change Table": 467,
+    "System Exclusive Messages (1)": 12,
+    "System Exclusive Messages (2)": 19,
+    "Song Meta Event": 11,
+    "Song System Exclusive Message": 16,
+    "MIDI Implementation Chart": 41
+  },
+  "counts": {
+    "voices": 2403,
+    "drum_kits": 89,
+    "drum_kits_with_note_maps": 63,
+    "megavoice_maps": 82,
+    "s_art2_voices": 12,
+    "s_art_plus_voices": 15,
+    "effects_reverb": 60,
+    "effects_chorus": 108,
+    "effects_variation_insertion": 360,
+    "effect_parameter_groups": 106,
+    "effect_data_assign_tables": 42,
+    "styles": 654,
+    "multipad_banks": 535,
+    "kbd_harmony_and_arpeggio": 246,
+    "vh_vocal_harmony_types": 75,
+    "vh_chordal_types": 41,
+    "vh_vocal_effects": 24,
+    "vh_parameters": 79,
+    "vh_carriers": 20,
+    "vh_vocal_effect_param_groups": 13,
+    "midi_parameter_chart": 626,
+    "midi_channel_messages": 55,
+    "midi_nrpn_rpn": 32,
+    "midi_xg_parameters": 467,
+    "midi_sysex_1": 12,
+    "midi_sysex_2": 19,
+    "midi_song_meta_events": 11,
+    "midi_song_sysex_messages": 16,
+    "midi_implementation_chart": 41
+  },
+  "cross_validation": {
+    "msts_and_cubase_entries_identical": true,
+    "txt_total_entries": 2395,
+    "txt_unique_tuples": 2395,
+    "excel_unique_tuples": 1747,
+    "matched_before_merge": 1650,
+    "match_rate_before_merge_pct": 68.8935,
+    "txt_only_count": 745,
+    "txt_only_by_group": {
+      "GM&XG": 480,
+      "GM2": 265
+    },
+    "txt_only_sample": [
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 0,
+        "pc_midi": 0,
+        "pc_display": 1,
+        "name": "GMXG GrandPiano"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 1,
+        "pc_midi": 0,
+        "pc_display": 1,
+        "name": "GMXG GrandPiano KSP"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 18,
+        "pc_midi": 0,
+        "pc_display": 1,
+        "name": "GMXG MellowGrandPiano"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 40,
+        "pc_midi": 0,
+        "pc_display": 1,
+        "name": "GMXG PianoStrings"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 41,
+        "pc_midi": 0,
+        "pc_display": 1,
+        "name": "GMXG Dream"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 0,
+        "pc_midi": 1,
+        "pc_display": 2,
+        "name": "GMXG BrightPiano"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 1,
+        "pc_midi": 1,
+        "pc_display": 2,
+        "name": "GMXG BrightPiano KSP"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 0,
+        "pc_midi": 2,
+        "pc_display": 3,
+        "name": "GMXG El.GrandPiano"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 1,
+        "pc_midi": 2,
+        "pc_display": 3,
+        "name": "GMXG El.GrandPiano KSP"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 32,
+        "pc_midi": 2,
+        "pc_display": 3,
+        "name": "GMXG DetunedCP80"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 40,
+        "pc_midi": 2,
+        "pc_display": 3,
+        "name": "GMXG LayeredCP1"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 41,
+        "pc_midi": 2,
+        "pc_display": 3,
+        "name": "GMXG LayeredCP2"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 0,
+        "pc_midi": 3,
+        "pc_display": 4,
+        "name": "GMXG Honkytonk"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 1,
+        "pc_midi": 3,
+        "pc_display": 4,
+        "name": "GMXG Honkytonk KSP"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 0,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG ElectricPiano1"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 1,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG ElectricPiano1 KSP"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 0,
+        "pc_midi": 5,
+        "pc_display": 6,
+        "name": "GMXG ElectricPiano2"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 1,
+        "pc_midi": 5,
+        "pc_display": 6,
+        "name": "GMXG ElectricPiano2 KSP"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 18,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG MellowElectricPiano"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 32,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG ChorusEP1"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 32,
+        "pc_midi": 5,
+        "pc_display": 6,
+        "name": "GMXG ChorusEP2"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 40,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG HardElectricPiano"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 45,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG VXfadeEl.Piano1"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 45,
+        "pc_midi": 5,
+        "pc_display": 6,
+        "name": "GMXG VXfadeEl.Piano2"
+      },
+      {
+        "level": 3,
+        "g1": "GM&XG",
+        "g2": "Piano",
+        "msb": 0,
+        "lsb": 64,
+        "pc_midi": 4,
+        "pc_display": 5,
+        "name": "GMXG 60sElectricPiano"
+      }
+    ],
+    "merged_from_txt_voices": 736,
+    "merged_from_txt_kits": 9,
+    "matched_after_merge": 2395,
+    "match_rate_after_merge_pct": 100.0,
+    "excel_only_unique_tuples_count": 97,
+    "excel_only_sample": [
+      {
+        "msb": 8,
+        "lsb": 33,
+        "pc_midi": 124,
+        "name": "HonestLead JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 38,
+        "pc_midi": 123,
+        "name": "HypedUp! JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 39,
+        "pc_midi": 123,
+        "name": "SynthShaabi JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 41,
+        "pc_midi": 46,
+        "name": "SecCelloAccomp SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 43,
+        "pc_midi": 15,
+        "name": "QanoonLive JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 44,
+        "pc_midi": 43,
+        "name": "WatariyatLead SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 44,
+        "pc_midi": 104,
+        "name": "Wtar JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 45,
+        "pc_midi": 21,
+        "name": "LeadOud JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 45,
+        "pc_midi": 43,
+        "name": "WatariyatLead2 SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 46,
+        "pc_midi": 15,
+        "name": "QanoonLvTrmFast JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 46,
+        "pc_midi": 43,
+        "name": "Watariyat SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 47,
+        "pc_midi": 48,
+        "name": "Yayli JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 48,
+        "pc_midi": 43,
+        "name": "SecViolin SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 48,
+        "pc_midi": 48,
+        "name": "GroupYayli JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 50,
+        "pc_midi": 21,
+        "name": "LeadOudTremolo JS"
+      },
+      {
+        "msb": 8,
+        "lsb": 50,
+        "pc_midi": 48,
+        "name": "WatariyatOctLd SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 51,
+        "pc_midi": 43,
+        "name": "YaylarMarcato SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 51,
+        "pc_midi": 44,
+        "name": "StringsOctave2 SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 52,
+        "pc_midi": 48,
+        "name": "SecViolinTrm SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 53,
+        "pc_midi": 48,
+        "name": "SecViolaTrm SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 54,
+        "pc_midi": 48,
+        "name": "SecCelloTrm SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 57,
+        "pc_midi": 77,
+        "name": "Nay"
+      },
+      {
+        "msb": 8,
+        "lsb": 58,
+        "pc_midi": 43,
+        "name": "WatariyatOct2 SW"
+      },
+      {
+        "msb": 8,
+        "lsb": 58,
+        "pc_midi": 77,
+        "name": "NayVibrato JS"
+      },
+      {
+        "msb": 49,
+        "lsb": 2,
+        "pc_midi": 12,
+        "name": "BouzoukiPluck"
+      }
+    ],
+    "msts_header": "[midi song to style parse file]",
+    "cubase_header": "[cubase parse file]"
+  },
+  "output_file_bytes": {
+    "voices.json": 934145,
+    "drum_kits.json": 1322676,
+    "megavoice_maps.json": 174949,
+    "sart_articulations.json": 18228,
+    "effects.json": 771864,
+    "styles_and_multipads.json": 184352,
+    "harmony_and_vh.json": 137961,
+    "midi_protocol.json": 890147
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "s_art2": [
+    {
+      "id": "sart2_8_64_49_jazzviolin",
+      "category": "Strings",
+      "name": "JazzViolin",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 64,
+      "pc_display": 49,
+      "pc_midi": 48,
+      "bank_label": "MSB 008 / LSB 064 / PC 049",
+      "key_on": {
+        "art1": "Bend F",
+        "art2": "Grace up",
+        "art3": "Pizzicato"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Bend F",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "Bend F"
+      }
+    },
+    {
+      "id": "sart2_8_65_49_celticviolin",
+      "category": "Strings",
+      "name": "CelticViolin",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 65,
+      "pc_display": 49,
+      "pc_midi": 48,
+      "bank_label": "MSB 008 / LSB 065 / PC 049",
+      "key_on": {
+        "art1": "Grace up",
+        "art2": "Bend F",
+        "art3": "Pizzicato"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Bend F",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "-",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_64_66_softtrumpet",
+      "category": "Brass",
+      "name": "SoftTrumpet",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 64,
+      "pc_display": 66,
+      "pc_midi": 65,
+      "bank_label": "MSB 008 / LSB 064 / PC 066",
+      "key_on": {
+        "art1": "Bend S",
+        "art2": "Gliss",
+        "art3": "Bend F"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend F"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "Bend F"
+      }
+    },
+    {
+      "id": "sart2_8_65_66_classictrumpet",
+      "category": "Brass",
+      "name": "ClassicTrumpet",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 65,
+      "pc_display": 66,
+      "pc_midi": 65,
+      "bank_label": "MSB 008 / LSB 065 / PC 066",
+      "key_on": {
+        "art1": "Bend S",
+        "art2": "Gliss",
+        "art3": "Bend F"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend F"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "-",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_66_81_tenorsax",
+      "category": "Woodwind",
+      "name": "TenorSax",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 66,
+      "pc_display": 81,
+      "pc_midi": 80,
+      "bank_label": "MSB 008 / LSB 066 / PC 081",
+      "key_on": {
+        "art1": "Bend F",
+        "art2": "Bend M",
+        "art3": "Gliss"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend S"
+      },
+      "hi_velocity": "Growl",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_64_83_funktenorsax",
+      "category": "Woodwind",
+      "name": "FunkTenorSax",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 64,
+      "pc_display": 83,
+      "pc_midi": 82,
+      "bank_label": "MSB 008 / LSB 064 / PC 083",
+      "key_on": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend M"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend S"
+      },
+      "hi_velocity": "Growl",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_65_83_poptenorsax",
+      "category": "Woodwind",
+      "name": "PopTenorSax",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 65,
+      "pc_display": 83,
+      "pc_midi": 82,
+      "bank_label": "MSB 008 / LSB 065 / PC 083",
+      "key_on": {
+        "art1": "Grace up",
+        "art2": "Bend M",
+        "art3": "Gliss"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Bend S",
+        "art3": "Gliss"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_64_85_popsopranosax",
+      "category": "Woodwind",
+      "name": "PopSopranoSax",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 64,
+      "pc_display": 85,
+      "pc_midi": 84,
+      "bank_label": "MSB 008 / LSB 064 / PC 085",
+      "key_on": {
+        "art1": "Bend M",
+        "art2": "Gliss",
+        "art3": "Grace up"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend M"
+      },
+      "hi_velocity": "Growl",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_65_85_balladsopranosax",
+      "category": "Woodwind",
+      "name": "BalladSopranoSax",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 65,
+      "pc_display": 85,
+      "pc_midi": 84,
+      "bank_label": "MSB 008 / LSB 065 / PC 085",
+      "key_on": {
+        "art1": "Grace down",
+        "art2": "Bend M",
+        "art3": "Bend F"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Bend M",
+        "art3": "Gliss"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Grace up",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_64_93_balladclarinet",
+      "category": "Woodwind",
+      "name": "BalladClarinet",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 64,
+      "pc_display": 93,
+      "pc_midi": 92,
+      "bank_label": "MSB 008 / LSB 064 / PC 093",
+      "key_on": {
+        "art1": "Bend M",
+        "art2": "Gliss",
+        "art3": "Grace up"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Bend F"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend F",
+        "i_joint": "Gliss",
+        "i_tail": "Bend F"
+      }
+    },
+    {
+      "id": "sart2_8_65_93_clarinet",
+      "category": "Woodwind",
+      "name": "Clarinet",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 65,
+      "pc_display": 93,
+      "pc_midi": 92,
+      "bank_label": "MSB 008 / LSB 065 / PC 093",
+      "key_on": {
+        "art1": "Bend M",
+        "art2": "Gliss",
+        "art3": "Grace up"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Gliss"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Grace",
+        "i_joint": "Gliss",
+        "i_tail": "-"
+      }
+    },
+    {
+      "id": "sart2_8_66_93_romanceclarinet",
+      "category": "Woodwind",
+      "name": "RomanceClarinet",
+      "voice_type": "S.Art2",
+      "msb": 8,
+      "lsb": 66,
+      "pc_display": 93,
+      "pc_midi": 92,
+      "bank_label": "MSB 008 / LSB 066 / PC 093",
+      "key_on": {
+        "art1": "Bend M",
+        "art2": "Gliss",
+        "art3": "Grace up"
+      },
+      "key_off": {
+        "art1": "Bend F",
+        "art2": "Gliss",
+        "art3": "Gliss"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "auto_articulation": {
+        "i_bend": "Bend M",
+        "i_joint": "Gliss",
+        "i_tail": "Bend F"
+      }
+    }
+  ],
+  "s_art_plus": [
+    {
+      "id": "sartplus_12_1_50_kinostrings",
+      "category": "Strings",
+      "name": "KinoStrings",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 1,
+      "pc_display": 50,
+      "pc_midi": 49,
+      "bank_label": "MSB 012 / LSB 001 / PC 050",
+      "key_on": {
+        "art1": "Spiccato",
+        "art2": "Pizzicato",
+        "art3": "-"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "Tremolo"
+      }
+    },
+    {
+      "id": "sartplus_12_0_50_seattlestrings",
+      "category": "Strings",
+      "name": "SeattleStrings",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 50,
+      "pc_midi": 49,
+      "bank_label": "MSB 012 / LSB 000 / PC 050",
+      "key_on": {
+        "art1": "Spiccato",
+        "art2": "Pizzicato",
+        "art3": "-"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "Tremolo"
+      }
+    },
+    {
+      "id": "sartplus_12_0_60_pophorns",
+      "category": "Brass",
+      "name": "PopHorns",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 60,
+      "pc_midi": 59,
+      "bank_label": "MSB 012 / LSB 000 / PC 060",
+      "key_on": {
+        "art1": "Doit",
+        "art2": "Fall",
+        "art3": "-"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "-",
+        "wave_cycle": "-",
+        "evc_js_plus": "Shake"
+      }
+    },
+    {
+      "id": "sartplus_12_0_1_concertguitar",
+      "category": "A.Guitar",
+      "name": "ConcertGuitar",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 1,
+      "pc_midi": 0,
+      "bank_label": "MSB 012 / LSB 000 / PC 001",
+      "key_on": {
+        "art1": "Harmonics",
+        "art2": "Mute",
+        "art3": "Body Tap"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_0_2_steelacousticfinger",
+      "category": "A.Guitar",
+      "name": "SteelAcousticFinger",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 2,
+      "pc_midi": 1,
+      "bank_label": "MSB 012 / LSB 000 / PC 002",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Mute",
+        "art3": "Body Tap"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "Pick"
+      }
+    },
+    {
+      "id": "sartplus_12_0_8_50svintagefull",
+      "category": "E.Guitar",
+      "name": "50sVintageFull",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 8,
+      "pc_midi": 7,
+      "bank_label": "MSB 012 / LSB 000 / PC 008",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Mute",
+        "art3": "Scratch Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_0_9_50svintagesolo",
+      "category": "E.Guitar",
+      "name": "50sVintageSolo",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 9,
+      "pc_midi": 8,
+      "bank_label": "MSB 012 / LSB 000 / PC 009",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Mute",
+        "art3": "Slide Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "Harmonics"
+      }
+    },
+    {
+      "id": "sartplus_12_1_8_60sshadowlead",
+      "category": "E.Guitar",
+      "name": "60sShadowLead",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 1,
+      "pc_display": 8,
+      "pc_midi": 7,
+      "bank_label": "MSB 012 / LSB 001 / PC 008",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Mute",
+        "art3": "Scratch Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_1_9_60srockhero",
+      "category": "E.Guitar",
+      "name": "60sRockHero",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 1,
+      "pc_display": 9,
+      "pc_midi": 8,
+      "bank_label": "MSB 012 / LSB 001 / PC 009",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Mute",
+        "art3": "Slide Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "Harmonics"
+      }
+    },
+    {
+      "id": "sartplus_12_0_18_vintageroundfinger",
+      "category": "Bass",
+      "name": "VintageRoundFinger",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 18,
+      "pc_midi": 17,
+      "bank_label": "MSB 012 / LSB 000 / PC 018",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Harmonics",
+        "art3": "Slide Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_0_19_vintageroundpick",
+      "category": "Bass",
+      "name": "VintageRoundPick",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 19,
+      "pc_midi": 18,
+      "bank_label": "MSB 012 / LSB 000 / PC 019",
+      "key_on": {
+        "art1": "Dead",
+        "art2": "Mute",
+        "art3": "Slide Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_1_18_activebassfinger",
+      "category": "Bass",
+      "name": "ActiveBassFinger",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 1,
+      "pc_display": 18,
+      "pc_midi": 17,
+      "bank_label": "MSB 012 / LSB 001 / PC 018",
+      "key_on": {
+        "art1": "Slap",
+        "art2": "Mute",
+        "art3": "Slide Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_1_19_activebasspick",
+      "category": "Bass",
+      "name": "ActiveBassPick",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 1,
+      "pc_display": 19,
+      "pc_midi": 18,
+      "bank_label": "MSB 012 / LSB 001 / PC 019",
+      "key_on": {
+        "art1": "Harmonics",
+        "art2": "Mute",
+        "art3": "Slide Noise"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "-",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_1_56_do_be_do_belegato_sw",
+      "category": "Choir",
+      "name": "Do-Be-Do-BeLegato SW",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 1,
+      "pc_display": 56,
+      "pc_midi": 55,
+      "bank_label": "MSB 012 / LSB 001 / PC 056",
+      "key_on": {
+        "art1": "Wah",
+        "art2": "Vocal Effect1",
+        "art3": "Vocal Effect2"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "1",
+        "evc_js_plus": "-"
+      }
+    },
+    {
+      "id": "sartplus_12_0_56_shoo_bee_doo_bah2leg_sw",
+      "category": "Choir",
+      "name": "Shoo-Bee-Doo-Bah2Leg SW",
+      "voice_type": "S.Art+",
+      "msb": 12,
+      "lsb": 0,
+      "pc_display": 56,
+      "pc_midi": 55,
+      "bank_label": "MSB 012 / LSB 000 / PC 056",
+      "key_on": {
+        "art1": "Ooh",
+        "art2": "Vocal Effect1",
+        "art3": "Vocal Effect2"
+      },
+      "key_off": {
+        "art1": "-",
+        "art2": "-",
+        "art3": "-"
+      },
+      "hi_velocity": "-",
+      "source_sheet": "S.Art2 Art+ Articulation SX920",
+      "articulation": {
+        "legato": "1",
+        "wave_cycle": "1",
+        "evc_js_plus": "-"
+      }
+    }
+  ]
+}
