@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/.venv/
+.venv/
+
+# Temp / downloaded raw archives cache
+.cache/
+tmp/
+*.zip
+*.xlsx
+
+# Node / Frontend (future phases)
+node_modules/
+dist/
+.vite/
+
+# Audio / large scratch outputs
+*.wav
+*.mp3
+*.flac
+*.m4a
+backend/storage/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db

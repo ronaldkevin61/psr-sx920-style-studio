@@ -1,0 +1,11 @@
+[project]
+name = "psr-sx920-style-studio-backend"
+version = "0.1.0"
+description = "Backend engine for PSR-SX920 Style Studio (Yamaha SFF2/CASM/OTSc codec, validator, and AI pipeline)"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
